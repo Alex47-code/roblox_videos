@@ -1,0 +1,177 @@
+import json, sys, numpy as np, soundfile as sf
+from zstories import STORIES, ORDER
+
+SR = 24000
+rng = np.random.default_rng(7)
+
+def lowpass(x, n):
+    return np.convolve(x, np.ones(n) / n, mode="same")
+
+def add(buf, y, t0, vol=1.0):
+    j = int(t0 * SR)
+    if j >= len(buf) or j < 0:
+        return
+    y = y[:len(buf) - j]
+    buf[j:j + len(y)] += y * vol
+
+def tt(dur):
+    return np.arange(int(dur * SR)) / SR
+
+def groan(dur=2.2):
+    t = tt(dur)
+    f = 85 + 25 * np.sin(2 * np.pi * 0.8 * t) + 10 * np.sin(2 * np.pi * 5.3 * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    y = np.sign(np.sin(ph)) * 0.5 + np.sin(ph * 2) * 0.3 + rng.standard_normal(len(t)) * 0.15
+    y = lowpass(y, 14)
+    env = np.sin(np.pi * t / dur) ** 0.7 * (0.7 + 0.3 * np.sin(2 * np.pi * 3 * t))
+    return y * env
+
+def crack():
+    t = tt(0.5)
+    y = rng.standard_normal(len(t)) * np.exp(-t / 0.05)
+    y += np.sin(2 * np.pi * 120 * t) * np.exp(-t / 0.12) * 0.8
+    return lowpass(y, 3)
+
+def heartbeat(n=6, gap=0.75):
+    out = np.zeros(int((n * gap + 0.5) * SR))
+    for i in range(n):
+        for k, off in enumerate((0, 0.18)):
+            t = tt(0.25)
+            y = np.sin(2 * np.pi * 52 * t) * np.exp(-t / 0.06) * (1.0 if k == 0 else 0.7)
+            add(out, y, i * gap + off)
+    return out
+
+def sting():
+    t = tt(3.0)
+    y = np.zeros(len(t))
+    for f in (110, 116.5, 155.6, 233, 246.9):
+        y += np.sin(2 * np.pi * f * t + np.sin(2 * np.pi * 4 * t) * 0.5)
+    y += lowpass(rng.standard_normal(len(t)), 6) * 1.2
+    env = np.minimum(t / 0.03, 1) * np.exp(-t / 1.1)
+    hit = np.sin(2 * np.pi * 45 * t) * np.exp(-t / 0.35) * 3
+    return (y * env + hit) / 3
+
+def knock(n=3):
+    out = np.zeros(int(1.6 * SR))
+    for i in range(n):
+        t = tt(0.2)
+        y = np.sin(2 * np.pi * 180 * t) * np.exp(-t / 0.03) + rng.standard_normal(len(t)) * np.exp(-t / 0.01) * 0.6
+        add(out, y, i * 0.32)
+    return out
+
+def cough():
+    out = np.zeros(int(1.2 * SR))
+    for i in range(3):
+        t = tt(0.22)
+        y = lowpass(rng.standard_normal(len(t)), 5) * np.exp(-t / 0.07) * np.minimum(t / 0.01, 1)
+        add(out, y, i * 0.28, 0.8)
+    return out
+
+def creak():
+    t = tt(1.4)
+    fr = 300 + 120 * np.sin(2 * np.pi * 2.1 * t) + 60 * np.sin(2 * np.pi * 9 * t)
+    ph = 2 * np.cumsum(fr) * np.pi / SR
+    y = np.sign(np.sin(ph)) * 0.3 + np.sin(ph * 2) * 0.3
+    return lowpass(y * np.sin(np.pi * t / 1.4), 6)
+
+def hiss():
+    t = tt(3.0)
+    y = rng.standard_normal(len(t)) * 0.6
+    y = y - lowpass(y, 8)
+    return y * np.minimum(t / 0.1, 1) * np.exp(-t / 2)
+
+def steps(n=14, gap=0.22):
+    out = np.zeros(int((n * gap + 0.3) * SR))
+    for i in range(n):
+        m = int(0.06 * SR)
+        add(out, rng.standard_normal(m) * np.exp(-np.arange(m) / (0.012 * SR)), i * gap, 0.7)
+    return out
+
+def birds():
+    out = np.zeros(int(4 * SR))
+    for i in range(7):
+        t = tt(0.18)
+        f = 2800 + 900 * np.sin(2 * np.pi * 14 * t)
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * t / 0.18)
+        add(out, y, 0.2 + i * 0.5 + rng.uniform(0, 0.2), 0.25)
+    return out
+
+def tick(n=6):
+    out = np.zeros(int((n + 0.5) * SR))
+    for i in range(n):
+        t = tt(0.05)
+        add(out, np.sin(2 * np.pi * 2000 * t) * np.exp(-t / 0.008), i * 0.5)
+    return out
+
+SFX = dict(groan=(groan, 0.35), crack=(crack, 0.6), heartbeat=(heartbeat, 0.7), sting=(sting, 0.55), knock=(knock, 0.6),
+           cough=(cough, 0.5), creak=(creak, 0.25), hiss=(hiss, 0.2), steps=(steps, 0.3), birds=(birds, 1.0), tick=(tick, 0.25))
+
+def note(freq, dur=2.5):
+    t = tt(dur)
+    y = (np.sin(2 * np.pi * freq * t) * np.exp(-t / 0.9) + 0.4 * np.sin(2 * np.pi * freq * 2.0 * t) * np.exp(-t / 0.4)
+         + 0.15 * np.sin(2 * np.pi * freq * 5.4 * t) * np.exp(-t / 0.12))
+    return y * np.minimum(t / 0.003, 1)
+
+def build(sid):
+    st = STORIES[sid]
+    tl = json.load(open(f"timeline_{sid}.json"))
+    total = sum(s["T"] for s in tl)
+    N = int(total * SR) + SR
+    vo = np.zeros(N); mus = np.zeros(N); sfx = np.zeros(N)
+    starts = {}; acc = 0.0; S = {}
+    for s in tl:
+        starts[s["sid"]] = acc; S[s["sid"]] = s
+        for (a, b), f in zip(s["L"], s["files"]):
+            x, _ = sf.read(f)
+            add(vo, x, acc + a)
+        acc += s["T"]
+    t = np.arange(N) / SR
+    # dark drone + wind for all
+    pad = np.zeros(N)
+    root = 55 if st["music"] == "sad" else 49
+    for mult, amp in ((1, 1.0), (1.5, 0.5), (2, 0.5), (2.38 if st["music"] == "sad" else 2.12, 0.3)):
+        f = root * mult
+        pad += amp * np.sin(2 * np.pi * f * t + np.sin(2 * np.pi * 0.07 * t) * 2) * (0.75 + 0.25 * np.sin(2 * np.pi * 0.11 * t + f))
+    wind = lowpass(rng.standard_normal(N), 400) * 6 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.05 * t))
+    mus += pad * 0.04 + wind * 0.05
+    if st["music"] == "sad":
+        mel = [0, 3, 7, 12, 10, 7, 3, 5, 3, 0, -2, 0, None, 3, 7, 8, 7, 5, 3, 2, 0, None, None, None]
+        tt0 = 0.4; i = 0
+        while tt0 < total - 3:
+            m = mel[i % len(mel)]
+            if m is not None:
+                add(mus, note(440 * 2 ** (m / 12)), tt0, 0.06)
+            tt0 += 0.62; i += 1
+    else:
+        # low pulsing synth bass, horror style
+        tt0 = 0.4; i = 0
+        pat = [0, None, 0, None, 1, None, 0, None]
+        while tt0 < total - 3:
+            p = pat[i % len(pat)]
+            if p is not None:
+                d = tt(0.6)
+                f = 55 * (2 ** ((p * 1) / 12))
+                y = (np.sin(2 * np.pi * f * d) + 0.4 * np.sign(np.sin(2 * np.pi * f * d))) * np.exp(-d / 0.25) * np.minimum(d / 0.01, 1)
+                add(mus, lowpass(y, 10), tt0, 0.14)
+            tt0 += 0.4; i += 1
+        # high eerie tone
+        mus += np.sin(2 * np.pi * 880 * t + 3 * np.sin(2 * np.pi * 0.3 * t)) * 0.006
+    for name, scn, li, off in st["sfx"]:
+        fn, vol = SFX[name]
+        add(sfx, fn(), starts[scn] + S[scn]["L"][li][0] + off, vol)
+    envv = lowpass(np.abs(vo), 2400)
+    duck = 1 - 0.45 * np.clip(envv / 0.03, 0, 1)
+    mix = vo + mus * duck + sfx * (1 - 0.3 * np.clip(envv / 0.03, 0, 1))
+    end = int(total * SR)
+    mix = mix[:end]
+    fo = int(1.5 * SR)
+    mix[-fo:] *= np.linspace(1, 0, fo)
+    mix /= max(1e-6, np.abs(mix).max()) / 0.89
+    sf.write(f"audio_{sid}.wav", mix, SR)
+    # report levels
+    vrms = np.sqrt((vo[:end] ** 2).mean());
+    print(sid, round(total, 1), "peak-normalised")
+
+if __name__ == "__main__":
+    for sid in (sys.argv[1:] or ORDER):
+        build(sid)
