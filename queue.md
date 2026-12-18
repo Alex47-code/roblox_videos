@@ -44,3 +44,14 @@ TikTok refuses GitHub-hosted URLs via Windsor, so Alejandro posts to TikTok by h
 
 - 04_the_lottery.mp4: scheduled 2026-12-19 13:00 Madrid on YouTube (Buffer post 6b25943b54df89886e5dcf3a) and Instagram (6b25943b56327681b0be4a2e). Buffer asset 6b25942e7f0016c606ca3b52.
 - 05_333.mp4: scheduled 2026-12-20 13:00 Madrid on YouTube (6b25943b3371caceac4f7fa2) and Instagram (6b25943c1b94594abeaf83c4). Buffer asset 6b25942f194d4ad520ff17fe.
+
+## TikTok via Buffer — CONFIRMED (2026-12-18)
+
+Alejandro confirmed Buffer's "robox_stories675" is his TikTok: robox_stories675 is the @username and robox_stories67 the display name. Post TikTok via Buffer channel 6b259320b77058c040162c4f (isAiGenerated true). No more manual TikTok posting.
+Scheduled on TikTok (Buffer post ids):
+- 01_the_red_bracelet: 2026-12-18 21:40 (6b25952556327681b0bea6d4)
+- 04_the_lottery: 2026-12-19 13:00 (6b25952556327681b0bea6e7)
+- 03_immune: 2026-12-19 19:00 (6b25952656327681b0bea70a)
+- 05_333: 2026-12-20 13:00 (6b2595263371caceac4febc1)
+- 02_what_they_think: 2026-12-20 19:00 (6b25952656327681b0bea7bf)
+Buffer free plan allows 10 scheduled posts at a time; 9 were in use on 2026-12-18 21:19. Schedule at most a day ahead.
