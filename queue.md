@@ -12,6 +12,8 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 
 ## Approved, pending (upload in this order, one per day)
 
+Note 2026-12-18 12:45 Madrid (manual run): 03 NOT uploaded — today's Windsor upload was already used by 02 at 09:20 Madrid. Next upload window opens 2026-12-19 09:00 Madrid (midnight Pacific).
+
 | # | File | Title |
 |---|------|-------|
 | 3 | 03_immune.mp4 | Zombies won't attack me. There's a catch... 🧟‍♂️ #shorts |
