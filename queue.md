@@ -23,3 +23,20 @@ Note 2026-12-18 12:45 Madrid (manual run): 03 NOT uploaded — today's Windsor u
 ## Proposed (waiting for Alejandro's ok)
 
 _(none)_
+
+## Descriptions (used for YouTube, Instagram and TikTok captions)
+
+- 01_the_red_bracelet.mp4: Only one bracelet per family… who would you give it to? 🔴🧟 / Comment if you want a Part 2 👇 / #zombie #zombieapocalypse #storytime #horrorstory #animation #plottwist #shorts
+- 02_what_they_think.mp4: Some of them still remember who they were 🥺🧟 / Comment if you want a Part 2 👇 / #zombie #storytime #sadstory #zombieapocalypse #animation #emotional #shorts
+- 03_immune.mp4: Would you rather be bitten… or be the carrier? 🧟‍♂️ / Comment if you want a Part 2 👇 / #zombie #zombieapocalypse #storytime #plottwist #horrorstory #animation #shorts
+- 04_the_lottery.mp4: Would you take your sister's place? 🌕 / Comment if you want a Part 2 👇 / #zombie #zombieapocalypse #storytime #plottwist #mystery #animation #shorts
+- 05_333.mp4: Never look out your window at 3:33 ⏰🧟 / Comment if you want a Part 2 👇 / #zombie #creepy #horrorstory #storytime #mystery #animation #shorts
+(New videos: add their description here when they are approved.)
+
+## Instagram
+
+- 01_the_red_bracelet.mp4: posted 2026-12-18 15:33, media id 17971025942981072
+
+## TikTok
+
+TikTok refuses GitHub-hosted URLs via Windsor, so Alejandro posts to TikTok by hand. The daily task sends him the MP4 and a ready-to-paste caption (description with #fyp instead of #shorts).
