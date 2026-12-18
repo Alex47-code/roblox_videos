@@ -17,8 +17,6 @@ Note 2026-12-18 12:45 Madrid (manual run): 03 NOT uploaded — today's Windsor u
 | # | File | Title |
 |---|------|-------|
 | 3 | 03_immune.mp4 | Zombies won't attack me. There's a catch... 🧟‍♂️ #shorts |
-| 4 | 04_the_lottery.mp4 | Every full moon, we sacrifice one person... 🌕 #shorts |
-| 5 | 05_333.mp4 | Every night at 3:33, the zombies stop... ⏰🧟 #shorts |
 
 ## Proposed (waiting for Alejandro's ok)
 
@@ -41,3 +39,8 @@ _(none)_
 ## TikTok
 
 TikTok refuses GitHub-hosted URLs via Windsor, so Alejandro posts to TikTok by hand. The daily task sends him the MP4 and a ready-to-paste caption (description with #fyp instead of #shorts).
+
+## Buffer (slot 13:00, YouTube + Instagram)
+
+- 04_the_lottery.mp4: scheduled 2026-12-19 13:00 Madrid on YouTube (Buffer post 6b25943b54df89886e5dcf3a) and Instagram (6b25943b56327681b0be4a2e). Buffer asset 6b25942e7f0016c606ca3b52.
+- 05_333.mp4: scheduled 2026-12-20 13:00 Madrid on YouTube (6b25943b3371caceac4f7fa2) and Instagram (6b25943c1b94594abeaf83c4). Buffer asset 6b25942f194d4ad520ff17fe.
