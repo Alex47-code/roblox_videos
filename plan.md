@@ -224,3 +224,111 @@ Tentative calendar (Madrid time; reordered by data):
 
 ## Compilation — "Zombie World: 5 stories" (no new script; applies directly per rules)
 - Joins approved videos 01-05 into one ~4 min horizontal video (1920x1080, story centred on a blurred background, chapter titles between stories). YouTube type regularVideo, title "5 Zombie Stories With Twists You Won't See Coming 🧟 (Zombie World compilation)". Counts toward watch hours. Target Sun 27.
+
+---
+
+# DOOMSDAY WEEK — calendar change requested by Alejandro 2026-12-20 00:57
+
+Alejandro asked to use the Avengers: Doomsday release this week. The D-stories below REPLACE the N-stories in this week's 13:00 slots; the N-stories stay approved and move to next week (N3 Santa stays on Thu 24, seasonal). Part 2s at 19:00 are unchanged.
+
+VISUAL RULES FOR D-STORIES (mandatory): only our own original blocky characters and generic backgrounds (cinema, town, portals, text cards). NEVER draw or imitate Marvel characters, costumes, logos, posters, title fonts or footage, and never use Marvel music. The narration may name the film and its characters only to talk about it. No major plot spoilers. Facts in D3 were checked on 2026-12-20; do not add new facts without a source.
+
+D-stories need Alejandro's ok like any other. Until they show [x] approved, use the old calendar (N1 on Mon 21, etc.).
+
+New calendar (Madrid time):
+| Day | 13:00 (Buffer: YT + IG + TikTok) | 19:00 (Windsor) |
+|---|---|---|
+| Mon 21 | D2 Everybody Went Except Me | P2-B What They Think Part 2 (YT only) |
+| Tue 22 | D3 Doomsday in 60 Seconds | D1 Spoil It, You Vanish — Part 1 (YT; IG task; TikTok via Buffer) |
+| Wed 23 | D5 Every Version of Me Moved In — Part 1 | D1-P2 Spoil It, You Vanish — Part 2 (YT only) |
+| Thu 24 | N3 Santa Skips Our House | P2-D Lottery Part 2 (if qualified) |
+| Fri 25 | D7 Surviving a Packed Doomsday Screening | P2-C Immune Part 2 (if qualified) |
+| Sat 26 | N8 Soulmate Timer | P2-E 3:33 Part 2 (if qualified) |
+| Sun 27 | Compilation "Zombie World" | spare / best Part 2 |
+
+## D1 — Spoil It, You Vanish (Part 1)  [ ] approved
+- Part 1 (all platforms). Voice am_puck, music dark-comedy, palette school daylight → night street.
+- Title: Spoil Avengers: Doomsday and you vanish at midnight 😶 #shorts
+- Description: Would you have nodded? 😶 / Part 2 is coming on this channel, subscribe! / #avengersdoomsday #storytime #inthistown #plottwist #shorts — Tags: avengers doomsday, in this town, storytime, no spoilers
+- Script:
+  - hook: "In this town, if you spoil Avengers: Doomsday, you vanish at midnight." / "Nobody knows who made the rule. It just works."
+  - leo: "My best friend Leo saw it on opening night." / "The next morning, he came to school with tape over his mouth."
+  - bribes: "People begged him. They offered money, pizza, a whole year of homework." / "Someone even offered him their dog. Leo just shook his head."
+  - trick: "At lunch, Max tried to trick him. He whispered, just nod. Does everyone make it out alive?" / "Leo's head moved. Barely."
+  - silence: "The whole cafeteria went silent. Did that count?" / "We waited all day for midnight."
+  - window: "At eleven fifty-nine, I looked out my window." / "Leo was standing in the street, holding a sign with one word on it."
+  - gone: "Before I could read it, the clock hit midnight." / "And the street was empty."
+  - END CARD: "PART 2 ON YOUTUBE"
+
+## D1-P2 — Spoil It, You Vanish (Part 2)  [ ] approved
+- Part 2 of D1. YouTube only.
+- Title: Spoil Doomsday, you vanish, Part 2: BEHIND 😨 #shorts
+- Description: What would you do? 😨 / Part 2 of "Spoil Avengers: Doomsday and you vanish at midnight". Comment BEHIND for Part 3! / #avengersdoomsday #storytime #mystery #shorts
+- Script:
+  - hook: "Part two. Leo vanished at midnight, holding a sign." / "The next morning, the sign was on my doorstep."
+  - sign: "It said one word. Behind."
+  - school: "At school, nobody remembered Leo. His desk was gone. His name was gone."
+  - max: "Only Max remembered. And Max looked terrified."
+  - confess: "He said, Leo didn't spoil anything. I did. I asked the question."
+  - behind: "Then Max went pale, and pointed over my shoulder." / "Behind."
+  - END CARD: "Part 3? Comment BEHIND"
+
+## D2 — Everybody Went Except Me (standalone, deadpan comedy)  [ ] approved
+- Standalone (all platforms). Voice am_michael, flat deadpan delivery (speed 1.0), music light, palette sunny town.
+- Title: Everyone in my town saw Avengers: Doomsday except me 🧦 #shorts
+- Description: Should I watch it or keep sorting socks? 🧦 / More stories on this channel! / #avengersdoomsday #comedy #storytime #relatable #shorts
+- Script:
+  - hook: "In this town, everybody went to see Avengers: Doomsday this weekend." / "Except me."
+  - family: "My mom went. My dad went. My grandma went twice."
+  - dog: "My dog went. I still don't know how."
+  - cinema: "The cinema sold out so hard, they sold tickets to the parking lot." / "People watched it through the window."
+  - mayor: "The mayor closed City Hall for two days."
+  - teacher: "My teacher cancelled homework because, quote, I need time to process."
+  - socks: "Me? I stayed home and sorted my socks. By color. Then by mood."
+  - whisper: "Now when I walk down the street, people stop, look at me, and whisper," / "he doesn't know."
+  - know: "Know what? What happened? Somebody tell me." / "Actually, no. Don't."
+  - END CARD: "Watch it or keep sorting socks?"
+
+## D3 — Avengers: Doomsday in 60 Seconds (standalone, explainer, no spoilers)  [ ] approved
+- Standalone (all platforms). Voice af_heart, upbeat, palette cinema red/gold. Visuals: our narrator in a cinema seat with popcorn, big text cards, generic portal graphics. No Marvel imagery.
+- Title: Avengers: Doomsday explained in 60 seconds (no spoilers) 🍿 #shorts
+- Description: Seen it? Rate it 1 to 10 👇 / More on this channel! / #avengersdoomsday #marvel #moviefacts #nospoilers #shorts
+- Facts checked 2026-12-20: release Dec 18 2026; directed by the Russo brothers; Robert Downey Jr. plays Doctor Doom; crossover with Fantastic Four, Thunderbolts and original X-Men; Avengers: Secret Wars set for Dec 17 2027; first Avengers film rated "rotten" on Rotten Tomatoes at release; opened the same weekend as Dune: Part Three ("Dunesday").
+- Script:
+  - hook: "Avengers: Doomsday in sixty seconds. No spoilers."
+  - release: "It hit cinemas on December eighteenth, directed by the Russo brothers, the duo behind Infinity War and Endgame."
+  - doom: "The big shock: Robert Downey Junior is back. But not as Iron Man. He plays the villain, Doctor Doom."
+  - crossover: "It's the biggest crossover yet. The Avengers, the Fantastic Four, the Thunderbolts, and even the original X-Men."
+  - part: "And it's only part one. The story continues in Avengers: Secret Wars, planned for December twenty twenty-seven."
+  - critics: "Critics are split. It became the first Avengers movie ever rated rotten on Rotten Tomatoes at release."
+  - dune: "It also opened the same weekend as Dune: Part Three, so fans are calling it Dunesday."
+  - END CARD: "Seen it? Rate it 1 to 10"
+
+## D5 — Every Version of Me Moved In (Part 1, original multiverse story)  [ ] approved
+- Part 1 (all platforms). Voice am_fenrir, music mysterious, palette purple cracked sky. Original story inspired by the multiverse buzz; does not claim to be about the film.
+- Title: Every version of me from the multiverse moved in 😳 #shorts
+- Description: Which version of you would show up? 😳 / Part 2 is coming on this channel, subscribe! / #multiverse #storytime #inthisworld #plottwist #shorts
+- Script:
+  - hook: "In this world, every time the multiverse cracks, another version of you moves into your house."
+  - sky: "Last week, the sky over our town split open like glass."
+  - knock: "That night, someone knocked. It was me. Older. With a scar and a robot arm."
+  - warning: "He said, I'm from a world where we lost. Don't make my mistakes."
+  - more: "The next night, another me arrived. Then another. A rich one. A cowboy one." / "One who was a cat, somehow."
+  - bathroom: "Soon there were eleven of me fighting over the bathroom."
+  - whisper: "Then the older me pulled me aside and whispered, count again."
+  - count: "I counted. Eleven versions, plus me. Twelve chairs at dinner." / "But only eleven shadows."
+  - END CARD: "PART 2 ON YOUTUBE"
+
+## D7 — How to Survive a Packed Doomsday Screening (standalone comedy)  [ ] approved
+- Standalone (all platforms). Voice af_bella, music light, palette dark cinema with screen glow.
+- Title: How to survive a packed Avengers: Doomsday screening 🍿 #shorts
+- Description: What's your cinema rule? 👇 / More stories on this channel! / #avengersdoomsday #cinema #comedy #relatable #shorts
+- Script:
+  - hook: "How to survive watching Avengers: Doomsday in a packed cinema."
+  - rule1: "Rule one. Never sit next to the guy who explains every cameo out loud."
+  - rule2: "Rule two. Bring tissues. Not for you. For the grown man next to you."
+  - rule3: "Rule three. If someone gasps behind you, do not turn around." / "You'll see their phone. And the spoiler."
+  - rule4: "Rule four. Buy double snacks. Your friends will just try one."
+  - rule5: "Rule five. Don't run out when the credits start. Real fans wait until the very end. Just in case."
+  - rule6: "And rule six. On the way out, don't say a word." / "Someone in that line hasn't seen it yet."
+  - END CARD: "What's your cinema rule?"
