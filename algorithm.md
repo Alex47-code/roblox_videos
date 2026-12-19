@@ -9,6 +9,7 @@ Last full research: 2026-12-19. Next weekly re-check: 2026-12-26.
 - YouTube title < ~60 chars, topic word early, Part number for series, ends #shorts. Description: hook question first line, Part 2 / subscribe line, 3-5 hashtags (1 broad + niche). Tags: 3-6 topic keywords. No AI label on YouTube.
 - Instagram: reel + share to feed, isAiGenerated true, caption ends #reels. TikTok: isAiGenerated true, caption ends #fyp. Never write a bare "@robox…" handle on IG/TikTok.
 - Volume: max 2 YouTube videos/day.
+- Theme mix (Alejandro 2026-12-19): not a zombie-only channel. Zombies = one recurring series (~1/3 of weekly plan), the rest varied genres. Track views per genre and adjust.
 
 ## Platform research log
 

@@ -1,5 +1,9 @@
 # Content plan — week of 2026-12-20 to 2026-12-27 (sent to Alejandro 2026-12-19)
 
+APPROVED by Alejandro 2026-12-19 ("Ok") — all 14 stories. Conditional Part 2s (03/04/05) still follow the 48 h median rule.
+
+Standing direction (Alejandro, 2026-12-19): future plans should include plenty of NON-zombie stories; the channel does not need to centre on one theme. Keep zombies as one recurring series among several; weekly mix target ~1/3 zombie (mostly Part 2s of the best performers), ~2/3 other genres (mystery, comedy, wholesome, romance, fantasy, seasonal). Compare views per genre in algorithm.md and shift the mix by data.
+
 Rules: only stories with **[x] approved** get rendered and published. Narration must match the approved script word for word (titles, hashtags, timing may be tuned per algorithm.md without asking).
 Platforms: Part 1 / standalone → YouTube + Instagram + TikTok (funnel captions). Part 2+ → YouTube only.
 Length targets: TikTok-bound ~170-190 words (≈61-68 s at our voice pace of ~2.8 words/s). YouTube-only Part 2s ~110-140 words (≈40-50 s).
@@ -21,7 +25,7 @@ Tentative calendar (Madrid time; reordered by data):
 
 ---
 
-## P2-A — The Red Bracelet, Part 2  [ ] approved
+## P2-A — The Red Bracelet, Part 2  [x] approved
 - Part: Part 2 of 01 The Red Bracelet. Platforms: YouTube only. Voice am_michael, music sad, palette cold blue night.
 - Title: Red Bracelet Part 2: my brother is one of them 🔴 #shorts
 - Description: Would you hide him… or tell the guards? 🔴🧟 / This is Part 2 of "Zombies won't touch you if you wear a red bracelet". Part 1 is on the channel. Subscribe for Part 3! / #zombie #zombieapocalypse #storytime #plottwist #shorts — Tags: zombie story, zombie apocalypse, red bracelet, animated story, plot twist
@@ -34,7 +38,7 @@ Tentative calendar (Madrid time; reordered by data):
   - wait: "Last night, the whole horde stopped at our gate. Silent." / "Like someone told them to wait."
   - END CARD: "Would you hide him… or tell the guards?"
 
-## P2-B — What They Think, Part 2  [ ] approved
+## P2-B — What They Think, Part 2  [x] approved
 - Part: Part 2 of 02 What They Think. YouTube only. Voice af_heart, music sad, palette warm dusk orange.
 - Title: I hear zombie thoughts, Part 2: Dad came back 🥺 #shorts
 - Description: Would you open the gate? 🥺🧟 / Part 2 of "I can hear what zombies are thinking". Part 1 is on the channel — subscribe for the ending! / #zombie #sadstory #storytime #zombieapocalypse #shorts — Tags: zombie story, sad story, animated story, storytime
@@ -47,7 +51,7 @@ Tentative calendar (Madrid time; reordered by data):
   - guns: "Then the guards raised their rifles." / "And I had three seconds to decide."
   - END CARD: "Would you open the gate?"
 
-## P2-C — Immune, Part 2  [ ] approved  (conditional)
+## P2-C — Immune, Part 2  [x] approved  (conditional)
 - Part: Part 2 of 03 Immune. YouTube only. Voice am_puck, music dark, palette grey snow.
 - Title: I'm the zombie carrier, Part 2: so is she 🧟‍♂️ #shorts
 - Description: Would you go to the dam? 🧟‍♂️ / Part 2 of "Zombies won't attack me. There's a catch". Part 1 is on the channel — subscribe for Part 3! / #zombie #zombieapocalypse #storytime #mystery #shorts — Tags: zombie story, zombie carrier, animated story, mystery
@@ -59,7 +63,7 @@ Tentative calendar (Madrid time; reordered by data):
   - doubt: "But something was wrong. The voice sounded like it was reading." / "And behind it, very quietly, someone was coughing."
   - END CARD: "Would you go to the dam?"
 
-## P2-D — The Lottery, Part 2  [ ] approved  (conditional)
+## P2-D — The Lottery, Part 2  [x] approved  (conditional)
 - Part: Part 2 of 04 The Lottery. YouTube only. Voice af_bella, music dark, palette moonlit green.
 - Title: Every full moon… Part 2: why they keep us in 🌕 #shorts
 - Description: Would you go back for your sister? 🌕 / Part 2 of "Every full moon, we sacrifice one person". Part 1 is on the channel — subscribe for Part 3! / #zombie #mystery #storytime #plottwist #shorts — Tags: zombie story, mystery story, animated story, plot twist
@@ -72,7 +76,7 @@ Tentative calendar (Madrid time; reordered by data):
   - name: "And the mayor smiled, and read out a new name." / "Mine."
   - END CARD: "Would you go back for your sister?"
 
-## P2-E — 3:33, Part 2  [ ] approved  (conditional)
+## P2-E — 3:33, Part 2  [x] approved  (conditional)
 - Part: Part 2 of 05 3:33. YouTube only. Voice am_fenrir, music dark, palette red city lights.
 - Title: 3:33 Part 2: who was in my window? ⏰🧟 #shorts
 - Description: Would you open the door? ⏰ / Part 2 of "Every night at 3:33, the zombies stop". Part 1 is on the channel — subscribe for Part 3! / #zombie #creepy #horrorstory #mystery #shorts — Tags: zombie story, creepy story, animated story, mystery
@@ -84,7 +88,7 @@ Tentative calendar (Madrid time; reordered by data):
   - clock: "I looked at the clock. Three thirty-two." / "And outside, thousands of feet started walking toward my building."
   - END CARD: "Would you open the door?"
 
-## N1 — Four Wishes (trend-based: "Genie 4 Wishes", rising, tiny volume = early)  [ ] approved
+## N1 — Four Wishes (trend-based: "Genie 4 Wishes", rising, tiny volume = early)  [x] approved
 - Part: standalone. YouTube + Instagram + TikTok. Voice am_echo (new), music mystic, palette purple and gold attic.
 - Title: A genie gave me 4 wishes. Each one got worse 🧞 #shorts
 - Description: Which wish would you make first? 🧞 / #genie #storytime #plottwist #animation #shorts (IG: …#reels; TikTok: …#fyp) — Tags: genie story, three wishes, animated story, plot twist
@@ -99,7 +103,7 @@ Tentative calendar (Madrid time; reordered by data):
   - lamp: "Then everything went dark. I was inside the lamp." / "And through the glass, I watched him walk downstairs, calling my grandma in my voice."
   - END CARD: "Which wish would you make first?"
 
-## N2 — Every Word Costs a Day (trend-based: "Eye trend acting challenge", +21,800% creators week over week, still only ~220 creators = early)  [ ] approved
+## N2 — Every Word Costs a Day (trend-based: "Eye trend acting challenge", +21,800% creators week over week, still only ~220 creators = early)  [x] approved
 - Part: Part 1. YouTube + Instagram + TikTok. Voice af_nicole (new), music tense-soft, palette pale sepia village.
 - Title: In this town, every word costs a day of your life 👀 #shorts
 - Description: What would you say if you only had one sentence? 👀 / Part 2 coming on the channel — subscribe! / #mystery #storytime #inthistown #animation #shorts — Tags: mystery story, in this town, animated story, storytime
@@ -113,7 +117,7 @@ Tentative calendar (Madrid time; reordered by data):
   - blink: "Then he blinked at me, slowly." / "And closed his eyes."
   - END CARD: "What would you say with one sentence?" + "PART 2 ON YOUTUBE"
 
-## N3 — Santa Skips Our House (seasonal, publish Dec 23-24)  [ ] approved
+## N3 — Santa Skips Our House (seasonal, publish Dec 23-24)  [x] approved
 - Part: standalone, wholesome. YouTube + Instagram + TikTok. Voice af_sky (new), music warm, palette snowy red and green.
 - Title: Every Christmas, Santa skips our house. I found out why 🎄 #shorts
 - Description: Who would you want at your door this Christmas? 🎄 / #christmas #storytime #wholesome #animation #shorts — Tags: christmas story, santa story, wholesome story, animated story
@@ -128,7 +132,7 @@ Tentative calendar (Madrid time; reordered by data):
   - door: "Then, downstairs, the doorbell rang." / "And my sister screamed louder than I've ever heard her."
   - END CARD: "Who would you want at your door?"
 
-## N4 — New Year's Forgetting (seasonal, hold for Dec 30-31)  [ ] approved
+## N4 — New Year's Forgetting (seasonal, hold for Dec 30-31)  [x] approved
 - Part: Part 1. YouTube + Instagram + TikTok. Voice am_liam (new), music eerie-sparkle, palette fireworks on navy.
 - Title: At midnight on New Year's, everyone forgets one person 🎆 #shorts
 - Description: Who would you write a note about? 🎆 / Part 2 coming on the channel — subscribe! / #newyear #storytime #inthisworld #plottwist #shorts — Tags: new year story, in this world, plot twist, animated story
@@ -143,7 +147,7 @@ Tentative calendar (Madrid time; reordered by data):
   - who: "She looked up at me and whispered, who are you?"
   - END CARD: "Who would you write a note about?" + "PART 2 ON YOUTUBE"
 
-## N5 — Biscuit (emotional, gentle ending — no distress)  [ ] approved
+## N5 — Biscuit (emotional, gentle ending — no distress)  [x] approved
 - Part: standalone. YouTube + Instagram + TikTok. Voice af_heart, music soft piano, palette autumn yellow.
 - Title: My dog waited at the bus stop for 9 years 🐶 #shorts
 - Description: What's your pet's name? Tell me below 🐶 / #dog #wholesome #storytime #animation #shorts — Tags: dog story, wholesome story, animated story, storytime
@@ -158,7 +162,7 @@ Tentative calendar (Madrid time; reordered by data):
   - stay: "The vet says we have a few good months left." / "I'm staying home for every single one of them."
   - END CARD: "What's your pet's name?"
 
-## N6 — Floor 13  [ ] approved
+## N6 — Floor 13  [x] approved
 - Part: Part 1. YouTube + Instagram + TikTok. Voice am_adam (new), music eerie, palette sickly green hallway.
 - Title: My elevator has a button for floor 13. We have 12 🛗 #shorts
 - Description: Would you press the button? 🛗 / Part 2 coming on the channel — subscribe! / #mystery #creepy #storytime #animation #shorts — Tags: creepy story, mystery story, floor 13, animated story
@@ -173,7 +177,7 @@ Tentative calendar (Madrid time; reordered by data):
   - breakfast: "This morning, Mom set four plates on the table." / "And said, your sister will be down in a minute."
   - END CARD: "Would you press the button?" + "PART 2 ON YOUTUBE"
 
-## N7 — Grade Superpowers (deadpan comedy)  [ ] approved
+## N7 — Grade Superpowers (deadpan comedy)  [x] approved
 - Part: standalone. YouTube + Instagram + TikTok. Voice am_puck, music bouncy, palette bright school yellow and blue.
 - Title: In my school, your grade becomes your superpower 🤓 #shorts
 - Description: Which grade power would you want? 🤓 / #funny #school #storytime #animation #shorts — Tags: funny story, school story, superpower, animated story
@@ -188,7 +192,7 @@ Tentative calendar (Madrid time; reordered by data):
   - fly: "My new power for the week? Flying." / "I miss Gary."
   - END CARD: "Which grade power would you want?"
 
-## N8 — Soulmate Timer  [ ] approved
+## N8 — Soulmate Timer  [x] approved
 - Part: Part 1. YouTube + Instagram + TikTok. Voice af_bella, music romantic-tense, palette pink and teal.
 - Title: My soulmate timer hit zero. His said 3 days ago ❤️ #shorts
 - Description: Would you want a soulmate timer? ❤️ / Part 2 coming on the channel — subscribe! / #romance #storytime #inthisworld #plottwist #shorts — Tags: soulmate story, romance story, in this world, animated story
@@ -202,7 +206,7 @@ Tentative calendar (Madrid time; reordered by data):
   - photo: "A girl with my face. My eyes. My smile." / "He said, I met her three days ago. She told me she has a twin she's never met."
   - END CARD: "Would you want a soulmate timer?" + "PART 2 ON YOUTUBE"
 
-## N9 — The Lie Counter  [ ] approved
+## N9 — The Lie Counter  [x] approved
 - Part: standalone, bittersweet. YouTube + Instagram + TikTok. Voice af_nicole, music soft, palette kitchen morning light.
 - Title: In this world, you can see how many lies people tell 🔢 #shorts
 - Description: Would you want to see everyone's number? 🔢 / #inthisworld #storytime #emotional #animation #shorts — Tags: in this world, emotional story, animated story, storytime
