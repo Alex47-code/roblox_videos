@@ -52,3 +52,13 @@ Scheduled on TikTok (Buffer post ids):
 - 05_333: 2026-12-20 13:00 (6b2595263371caceac4febc1)
 - 02_what_they_think: 2026-12-20 19:00 (6b25952656327681b0bea7bf)
 Buffer free plan allows 10 scheduled posts at a time; 9 were in use on 2026-12-18 21:19. Schedule at most a day ahead.
+
+## Changes 2026-12-19
+- Buffer YouTube posts for 04 (6b25943b54df89886e5dcf3a) and 05 (6b25943b3371caceac4f7fa2): description changed to hook question + "Part 2 is coming on this channel — subscribe so you don't miss it!" + 5 hashtags (04: #zombie #zombieapocalypse #storytime #plottwist #shorts; 05: #zombie #creepy #horrorstory #mystery #shorts). Titles unchanged.
+- Windsor 19:00 slot on 2026-12-20 is free: next approved story from plan.md goes there (P2-A Red Bracelet Part 2 if approved; YouTube-only, so the 18:56 Instagram task must skip it).
+
+## Views log
+| Snapshot | Video | YouTube | Instagram | TikTok |
+|---|---|---|---|---|
+| 2026-12-19 09:30 | 01 the_red_bracelet | 540 | 173 | n/a (posted 12-18 21:41) |
+| 2026-12-19 09:30 | 02 what_they_think | 319 | 118 | scheduled 12-20 19:00 |
