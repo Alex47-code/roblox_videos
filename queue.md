@@ -9,14 +9,11 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 |---|------|-------|-----------------|-----------|------------|
 | 1 | 01_the_red_bracelet.mp4 | Zombies won't touch you if you wear a red bracelet... 🔴🧟 #shorts | 2026-12-17 | 2026-12-17 19:00 Madrid | WIuboyMJ5GA |
 | 2 | 02_what_they_think.mp4 | I can hear what zombies are thinking... 🧟 #shorts | 2026-12-18 | 2026-12-18 19:00 Madrid | RPoBhtcpMqM |
+| 3 | 03_immune.mp4 | Zombies won't attack me. There's a catch... 🧟‍♂️ #shorts | 2026-12-19 09:22 | 2026-12-19 19:00 Madrid (Windsor 19:00 slot) | fDjT_A-OR7k |
 
 ## Approved, pending (upload in this order, one per day)
 
-Note 2026-12-18 12:45 Madrid (manual run): 03 NOT uploaded — today's Windsor upload was already used by 02 at 09:20 Madrid. Next upload window opens 2026-12-19 09:00 Madrid (midnight Pacific).
-
-| # | File | Title |
-|---|------|-------|
-| 3 | 03_immune.mp4 | Zombies won't attack me. There's a catch... 🧟‍♂️ #shorts |
+_(none — 03 uploaded 2026-12-19. New stories come from plan.md once approved.)_
 
 ## Proposed (waiting for Alejandro's ok)
 
@@ -26,7 +23,7 @@ _(none)_
 
 - 01_the_red_bracelet.mp4: Only one bracelet per family… who would you give it to? 🔴🧟 / Comment if you want a Part 2 👇 / #zombie #zombieapocalypse #storytime #horrorstory #animation #plottwist #shorts
 - 02_what_they_think.mp4: Some of them still remember who they were 🥺🧟 / Comment if you want a Part 2 👇 / #zombie #storytime #sadstory #zombieapocalypse #animation #emotional #shorts
-- 03_immune.mp4: Would you rather be bitten… or be the carrier? 🧟‍♂️ / Comment if you want a Part 2 👇 / #zombie #zombieapocalypse #storytime #plottwist #horrorstory #animation #shorts
+- 03_immune.mp4 (YouTube version used 2026-12-19: hook line + 'Part 2 is coming on this channel — subscribe' + #zombie #zombieapocalypse #storytime #plottwist #shorts; tags: zombie story, zombie apocalypse, animated story, storytime, plot twist): Would you rather be bitten… or be the carrier? 🧟‍♂️ / Comment if you want a Part 2 👇 / #zombie #zombieapocalypse #storytime #plottwist #horrorstory #animation #shorts
 - 04_the_lottery.mp4: Would you take your sister's place? 🌕 / Comment if you want a Part 2 👇 / #zombie #zombieapocalypse #storytime #plottwist #mystery #animation #shorts
 - 05_333.mp4: Never look out your window at 3:33 ⏰🧟 / Comment if you want a Part 2 👇 / #zombie #creepy #horrorstory #storytime #mystery #animation #shorts
 (New videos: add their description here when they are approved.)
