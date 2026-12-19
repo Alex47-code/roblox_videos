@@ -8,11 +8,18 @@ Running list of trends spotted in the daily scan. Newest scan on top. "Used" = w
 |------|-------|-------|-------|----------|-------|
 | 2026-12-18 | 01 The red bracelet (WIuboyMJ5GA) | 259 | 3 | 0 | ~14 h after going public |
 | 2026-12-18 (12:45 Madrid, manual run) | 01 The red bracelet (WIuboyMJ5GA) | 293 | 4 | 0 | ~18 h public; Windsor cache (free plan, no refresh). 02 still private until 19:00. |
+| 2026-12-19 09:30 | 01 The red bracelet | YT 540 / IG 173 / TT n/a | YT 5 | 0 | 37 h public |
+| 2026-12-19 09:30 | 02 What they think | YT 319 / IG 118 | YT 8 | 0 | 15 h public, faster YT start than 01 |
 
 ## Trends
 
 | First seen (by us) | Trend first seen (source) | Source | What it is | Fit for blocky stories? | Used |
 |---|---|---|---|---|---|
+| 2026-12-19 | n/a (rising, ▲43% on Dec 16, 39 videos/day) | maketrendai.com daily chart | **Genie 4 Wishes** still listed Rising (Dec 19 chart page failed to load). | Good → planned as N1 "Four Wishes" (trend-based, still tiny volume = early). | Planned |
+| 2026-12-19 | ~2026-11-24 | virlo.ai/trends (snapshot 2026-12-19) | **Eye trend acting challenge** grew to +21,800% w/w, 219 creators — fastest-growing format and still small. | Good → planned as N2 "Every word costs a day" (speaking with eyes). | Planned |
+| 2026-12-19 | ~2026-11-22 | virlo.ai/trends | **Jamaican barber hand over face** +3,800%, 39 creators. | Poor (haircut reveal, audio). | No |
+| 2026-12-19 | Dec 2026 | epidemicsound.com (2026-12-15) | **"But I'm also" meme** (job title + extra roles) and **2026 recap templates**. | Low-medium: "recap" could become a year-end compilation title. | No |
+| 2026-12-19 | seasonal | calendar | **Christmas / New Year** story hooks. | Good → N3 Santa, N4 New Year's forgetting. | Planned |
 | 2026-12-18 (2nd scan) | n/a (rising, 7-day +43%) | maketrendai.com daily chart 2026-12-16 | **Genie 4 Wishes** — four quick cuts, each look better than the last. Tiny volume (39 videos/day) but labeled Rising. | **Good**: original premise "I found a genie, he gave me 4 wishes... each wish went worse/better" fits a 4-beat blocky story with a twist on wish 4. Early (very low volume). Best candidate for the first new video. | No (queue day) |
 | 2026-12-18 (2nd scan) | n/a (rising, ~0 volume) | maketrendai.com daily chart 2026-12-16 | **Skull Cap** — awkward bright room, hard cut to dark mood. | Medium: bright-to-dark tone switch could open a horror/mystery story. Too early to judge. | No |
 | 2026-12-18 (2nd scan) | 2026-11-07 (spiked week to Dec 15) | virlo.ai/trends, trendrundown.com | **"Tell me baby do you recognize me" glow-up** — old→new photo sequence of yourself to a sung line; 375 creators, may be near peak. | Low-medium: audio-tied; idea "would my old friends recognize me now" works as a story without the audio. Probably peaking. | No |
@@ -34,3 +41,5 @@ Running list of trends spotted in the daily scan. Newest scan on top. "Used" = w
 Notes 2026-12-18: Know Your Meme fresh/trending feeds returned stale cached copies (no Dec 2026 entries). Most new TikTok trends this week are lip-sync audio formats, which do not fit our narrated blocky style. Holiday content (Christmas audios) is high-volume but not early.
 
 Notes 2026-12-18 (2nd, manual run 12:45 Madrid): No upload this run — today's Windsor quota was already used by 02 at 09:20 Madrid (Windsor resets at midnight Pacific = 09:00 Madrid). Since the morning scan, nothing new appeared on virlo (still the Dec 17 snapshot). Most chart volume is Christmas dances and past-peak "In this town". Earliest story-friendly signal: Genie 4 Wishes (rising, tiny volume) — keep watching; if it grows in the next days it is the best premise for the first post-queue video (queue empties after 05_333, planned 2026-12-21).
+
+Notes 2026-12-19: virlo snapshot shows no trend first seen in the last 3 days (newest first-seen Dec 3); Know Your Meme fresh feed still stale (cached 2024). Best early signals remain Eye-acting and Genie 4 Wishes — both turned into original scripts in plan.md. Lip-sync/audio trends dominate and don't fit.
