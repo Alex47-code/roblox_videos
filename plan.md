@@ -233,20 +233,22 @@ Alejandro asked to use the Avengers: Doomsday release this week. The D-stories b
 
 VISUAL RULES FOR D-STORIES (mandatory): only our own original blocky characters and generic backgrounds (cinema, town, portals, text cards). NEVER draw or imitate Marvel characters, costumes, logos, posters, title fonts or footage, and never use Marvel music. The narration may name the film and its characters only to talk about it. No major plot spoilers. Facts in D3 were checked on 2026-12-20; do not add new facts without a source.
 
-D-stories need Alejandro's ok like any other. Until they show [x] approved, use the old calendar (N1 on Mon 21, etc.).
+APPROVED 2026-12-20 01:04: after seeing the D-story concepts, Alejandro said to make the best videos possible ("genera los vídeos que veas mejor posibles"), and he asked for the D8 topic himself. D1, D1-P2, D2, D3, D5, D7, D8 are approved.
+
+FORMAT FOR D-STORIES (Alejandro's reference: lore-explainer reels with one big word on screen at a time): use word-by-word captions (one word, large, centred, timed to the voice) instead of 4-word chunks, faster pacing (visual change every 2-3 s), and highly visual backgrounds.
 
 New calendar (Madrid time):
 | Day | 13:00 (Buffer: YT + IG + TikTok) | 19:00 (Windsor) |
 |---|---|---|
-| Mon 21 | D2 Everybody Went Except Me | P2-B What They Think Part 2 (YT only) |
+| Mon 21 | D8 Why Doom Killed Thousands of Starks (SPOILERS) | P2-B What They Think Part 2 (YT only) |
 | Tue 22 | D3 Doomsday in 60 Seconds | D1 Spoil It, You Vanish — Part 1 (YT; IG task; TikTok via Buffer) |
 | Wed 23 | D5 Every Version of Me Moved In — Part 1 | D1-P2 Spoil It, You Vanish — Part 2 (YT only) |
 | Thu 24 | N3 Santa Skips Our House | P2-D Lottery Part 2 (if qualified) |
 | Fri 25 | D7 Surviving a Packed Doomsday Screening | P2-C Immune Part 2 (if qualified) |
-| Sat 26 | N8 Soulmate Timer | P2-E 3:33 Part 2 (if qualified) |
+| Sat 26 | D2 Everybody Went Except Me | P2-E 3:33 Part 2 (if qualified) |
 | Sun 27 | Compilation "Zombie World" | spare / best Part 2 |
 
-## D1 — Spoil It, You Vanish (Part 1)  [ ] approved
+## D1 — Spoil It, You Vanish (Part 1)  [x] approved
 - Part 1 (all platforms). Voice am_puck, music dark-comedy, palette school daylight → night street.
 - Title: Spoil Avengers: Doomsday and you vanish at midnight 😶 #shorts
 - Description: Would you have nodded? 😶 / Part 2 is coming on this channel, subscribe! / #avengersdoomsday #storytime #inthistown #plottwist #shorts — Tags: avengers doomsday, in this town, storytime, no spoilers
@@ -260,7 +262,7 @@ New calendar (Madrid time):
   - gone: "Before I could read it, the clock hit midnight." / "And the street was empty."
   - END CARD: "PART 2 ON YOUTUBE"
 
-## D1-P2 — Spoil It, You Vanish (Part 2)  [ ] approved
+## D1-P2 — Spoil It, You Vanish (Part 2)  [x] approved
 - Part 2 of D1. YouTube only.
 - Title: Spoil Doomsday, you vanish, Part 2: BEHIND 😨 #shorts
 - Description: What would you do? 😨 / Part 2 of "Spoil Avengers: Doomsday and you vanish at midnight". Comment BEHIND for Part 3! / #avengersdoomsday #storytime #mystery #shorts
@@ -273,7 +275,7 @@ New calendar (Madrid time):
   - behind: "Then Max went pale, and pointed over my shoulder." / "Behind."
   - END CARD: "Part 3? Comment BEHIND"
 
-## D2 — Everybody Went Except Me (standalone, deadpan comedy)  [ ] approved
+## D2 — Everybody Went Except Me (standalone, deadpan comedy)  [x] approved
 - Standalone (all platforms). Voice am_michael, flat deadpan delivery (speed 1.0), music light, palette sunny town.
 - Title: Everyone in my town saw Avengers: Doomsday except me 🧦 #shorts
 - Description: Should I watch it or keep sorting socks? 🧦 / More stories on this channel! / #avengersdoomsday #comedy #storytime #relatable #shorts
@@ -289,7 +291,7 @@ New calendar (Madrid time):
   - know: "Know what? What happened? Somebody tell me." / "Actually, no. Don't."
   - END CARD: "Watch it or keep sorting socks?"
 
-## D3 — Avengers: Doomsday in 60 Seconds (standalone, explainer, no spoilers)  [ ] approved
+## D3 — Avengers: Doomsday in 60 Seconds (standalone, explainer, no spoilers)  [x] approved
 - Standalone (all platforms). Voice af_heart, upbeat, palette cinema red/gold. Visuals: our narrator in a cinema seat with popcorn, big text cards, generic portal graphics. No Marvel imagery.
 - Title: Avengers: Doomsday explained in 60 seconds (no spoilers) 🍿 #shorts
 - Description: Seen it? Rate it 1 to 10 👇 / More on this channel! / #avengersdoomsday #marvel #moviefacts #nospoilers #shorts
@@ -304,7 +306,7 @@ New calendar (Madrid time):
   - dune: "It also opened the same weekend as Dune: Part Three, so fans are calling it Dunesday."
   - END CARD: "Seen it? Rate it 1 to 10"
 
-## D5 — Every Version of Me Moved In (Part 1, original multiverse story)  [ ] approved
+## D5 — Every Version of Me Moved In (Part 1, original multiverse story)  [x] approved
 - Part 1 (all platforms). Voice am_fenrir, music mysterious, palette purple cracked sky. Original story inspired by the multiverse buzz; does not claim to be about the film.
 - Title: Every version of me from the multiverse moved in 😳 #shorts
 - Description: Which version of you would show up? 😳 / Part 2 is coming on this channel, subscribe! / #multiverse #storytime #inthisworld #plottwist #shorts
@@ -319,7 +321,7 @@ New calendar (Madrid time):
   - count: "I counted. Eleven versions, plus me. Twelve chairs at dinner." / "But only eleven shadows."
   - END CARD: "PART 2 ON YOUTUBE"
 
-## D7 — How to Survive a Packed Doomsday Screening (standalone comedy)  [ ] approved
+## D7 — How to Survive a Packed Doomsday Screening (standalone comedy)  [x] approved
 - Standalone (all platforms). Voice af_bella, music light, palette dark cinema with screen glow.
 - Title: How to survive a packed Avengers: Doomsday screening 🍿 #shorts
 - Description: What's your cinema rule? 👇 / More stories on this channel! / #avengersdoomsday #cinema #comedy #relatable #shorts
@@ -332,3 +334,20 @@ New calendar (Madrid time):
   - rule5: "Rule five. Don't run out when the credits start. Real fans wait until the very end. Just in case."
   - rule6: "And rule six. On the way out, don't say a word." / "Someone in that line hasn't seen it yet."
   - END CARD: "What's your cinema rule?"
+
+## D8 — Why Doom Says He Killed Thousands of Starks (standalone, SPOILER explainer)  [x] approved
+- Standalone (all platforms). Voice am_fenrir, fast, music tense, word-by-word captions. Big "SPOILER WARNING" text in the first second.
+- Visuals (no Marvel characters, costumes, logos or posters): our blocky narrator; a cracked mask-shaped silhouette made of plain grey blocks (not Doom's design); an endless graveyard with gravestones reading "VARIANT #1", "VARIANT #57", "VARIANT #4,000"; multiverse portals; a generic crashed escape pod with a blinking light; question-mark text cards.
+- Facts (checked 2026-12-20, from ending explainers): in the final fight Thor unmasks Doom and sees Tony Stark's face; Doom kills Thor and says he has murdered thousands of Starks; Doom says he is Victor Von Doom; Kevin Feige has repeatedly said Doom is not a Tony Stark variant; the final scene shows a pod labeled "Stark Solutions" crash-landing with a Tony Stark variant inside. The hunting idea is a FAN THEORY and must be said as one.
+- Title: SPOILERS: why Doom says he killed thousands of Starks 😨 #shorts
+- Description: Theory or truth? 👇 / ⚠️ Spoilers for Avengers: Doomsday. More on this channel! / #avengersdoomsday #doctordoom #marvel #spoilers #shorts — Tags: avengers doomsday ending explained, doctor doom, thousands of starks, marvel theory
+- Script:
+  - warning: "Spoiler warning. Avengers: Doomsday's ending, explained."
+  - unmask: "In the final fight, Thor breaks Doom's mask." / "And the face underneath looks exactly like Tony Stark."
+  - line: "Then Doom says the line everyone is talking about." / "He has killed thousands of Starks."
+  - who: "So is Doom just an evil Tony? Kevin Feige keeps saying no." / "Doom insists he is Victor Von Doom."
+  - theory: "The biggest fan theory: across the multiverse, Tony Stark is the one mind that could beat Doom." / "So Doom hunts every version of him, world by world, before he can become Iron Man."
+  - graveyard: "Picture a graveyard of Starks that never ends."
+  - pod: "But in the final scene, a pod marked Stark Solutions crash-lands." / "And inside is a Tony Stark that Doom missed."
+  - end: "Which means Secret Wars could be Doom against the one Stark who got away."
+  - END CARD: "Theory or truth?"
