@@ -1,0 +1,8 @@
+engine/__pycache__/
+engine/parts_*/
+engine/vo_*
+engine/test/
+engine/out_*.mp4
+engine/audio_*.wav
+engine/timeline_*.json
+engine/list_*.txt

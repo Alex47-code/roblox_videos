@@ -877,3 +877,6 @@ SCENE_FN = {
     "lottery": dict(hook=lo_hook, jar=lo_jar, name=lo_name, run=lo_run, town=lo_town, truth=lo_truth),
     "333": dict(hook=zz_hook, roof=zz_roof, walk=zz_walk, building=zz_building, window=zz_window, turn=zz_turn),
 }
+
+from scenes2 import SCENE_FN2
+SCENE_FN.update(SCENE_FN2)

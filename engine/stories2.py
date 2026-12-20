@@ -1,0 +1,36 @@
+# Week 2 stories (approved in plan.md). Narration must match plan.md word for word.
+# Extra keys: speed (tts), caps ("chunk" | "word"), end_q (end-card question), end_sub (small line under it),
+# hook_sub (small line under hook banner), banner_col.
+STORIES2 = {
+ "p2a": dict(
+  title="RED BRACELET", voice="am_michael", music="sad", speed=1.08,
+  hook="My brother still laughs. Zombies don't laugh.", hook_sub="THE RED BRACELET · PART 2",
+  end_q="Would you hide him... or tell the guards?", end_sub="PART 3? COMMENT BELOW",
+  scenes=[
+   ("hook",  ["Part two of The Red Bracelet. My little brother Sam has a bite that's days old.", "And he still laughs. Zombies don't laugh."]),
+   ("sleeve", ["So I told no one. I hid his arm under a long sleeve, every single day."]),
+   ("gate",  ["Then the safe zone started checking everyone at the gate. Sleeves up, one by one."]),
+   ("swap",  ["Sam pulled the red bracelet off his wrist and pushed it onto mine.", "He said, they'll let you in. Not me."]),
+   ("walk",  ["Before I could grab him, he walked out toward the horde.", "And the horde stepped aside for him. Like he was their king."]),
+   ("wait",  ["Last night, the whole horde stopped at our gate. Silent.", "Like someone told them to wait."]),
+  ],
+  sfx=[("heartbeat", "gate", 0, 0.0), ("groan", "walk", 0, 0.8), ("steps", "walk", 1, 0.0), ("sting", "wait", 1, 0.0)],
+ ),
+ "d8": dict(
+  title="THEORY OR TRUTH?", voice="am_fenrir", music="dark", speed=1.18, caps="word",
+  hook="SPOILER WARNING", hook_sub="AVENGERS: DOOMSDAY ENDING", banner_col=(255, 210, 40),
+  end_q="Theory or truth?", end_sub="TELL ME BELOW",
+  scenes=[
+   ("warning",   ["Spoiler warning. Avengers: Doomsday's ending, explained."]),
+   ("unmask",    ["In the final fight, Thor breaks Doom's mask.", "And the face underneath looks exactly like Tony Stark."]),
+   ("line",      ["Then Doom says the line everyone is talking about.", "He has killed thousands of Starks."]),
+   ("who",       ["So is Doom just an evil Tony? Kevin Feige keeps saying no.", "Doom insists he is Victor Von Doom."]),
+   ("theory",    ["The biggest fan theory: across the multiverse, Tony Stark is the one mind that could beat Doom.", "So Doom hunts every version of him, world by world, before he can become Iron Man."]),
+   ("graveyard", ["Picture a graveyard of Starks that never ends."]),
+   ("pod",       ["But in the final scene, a pod marked Stark Solutions crash-lands.", "And inside is a Tony Stark that Doom missed."]),
+   ("end",       ["Which means Secret Wars could be Doom against the one Stark who got away."]),
+  ],
+  sfx=[("sting", "warning", 0, 0.0), ("crack", "unmask", 0, 1.4), ("sting", "line", 1, 0.0), ("hiss", "theory", 0, 0.0),
+       ("crack", "pod", 0, 2.2), ("tick", "pod", 1, 0.0), ("sting", "end", 0, 1.5)],
+ ),
+}

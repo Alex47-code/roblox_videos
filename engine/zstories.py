@@ -71,3 +71,6 @@ STORIES = {
  ),
 }
 ORDER = ["bracelet", "think", "immune", "lottery", "333"]
+
+from stories2 import STORIES2
+STORIES.update(STORIES2)

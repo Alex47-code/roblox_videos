@@ -9,7 +9,7 @@ for sid in (sys.argv[1:] or ORDER):
     out = []
     for scn, lines in st["scenes"]:
         for i, l in enumerate(lines):
-            s, sr = k.create(l, voice=st["voice"], speed=1.08, lang="en-us")
+            s, sr = k.create(l, voice=st["voice"], speed=st.get("speed", 1.08), lang="en-us")
             a = np.abs(s); idx = np.where(a > 0.01)[0]
             s = s[max(0, idx[0] - 1200):min(len(s), idx[-1] + 2400)]
             fn = f"vo_{sid}/{scn}_{i}.wav"; sf.write(fn, s, sr)

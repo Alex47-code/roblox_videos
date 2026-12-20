@@ -61,6 +61,75 @@ def hook_banner(img, text, a):
         tw = d.textlength(ln, font=f)
         d.text((W / 2 - tw / 2, 150 + i * 76), ln, font=f, fill=(255, 255, 255, int(255 * a)), stroke_width=7, stroke_fill=(0, 0, 0, int(255 * a)))
 
+def wrap(d, text, f, maxw=920):
+    words = text.split(); lines = []; cur = ""
+    for w_ in words:
+        tt = (cur + " " + w_).strip()
+        if d.textlength(tt, font=f) > maxw and cur:
+            lines.append(cur); cur = w_
+        else:
+            cur = tt
+    lines.append(cur)
+    return lines
+
+def end_card2(img, st, k):
+    img.alpha_composite(Image.new("RGBA", (W, H), (8, 6, 12, 255)))
+    d = ImageDraw.Draw(img)
+    f = font(112)
+    lines = wrap(d, st["end_q"], f, 920)
+    y = 860 - len(lines) * 68
+    col = st.get("banner_col", (140, 230, 110))
+    for ln in lines:
+        tw = d.textlength(ln, font=f)
+        d.text((W / 2 - tw / 2, y), ln, font=f, fill=tuple(int(c * k) for c in col), stroke_width=6, stroke_fill=(0, 0, 0))
+        y += 136
+    k2 = clamp((k - 0.5) * 2)
+    if st.get("end_sub"):
+        f2 = font(64)
+        for ln in wrap(d, st["end_sub"], f2, 900):
+            tw = d.textlength(ln, font=f2)
+            d.text((W / 2 - tw / 2, y + 70), ln, font=f2, fill=(int(255 * k2),) * 3, stroke_width=5, stroke_fill=(0, 0, 0))
+            y += 80
+    if st.get("part1"):
+        f3 = font(78)
+        txt = "PART 2 ON YOUTUBE"
+        tw = d.textlength(txt, font=f3)
+        d.rounded_rectangle([W / 2 - tw / 2 - 40, y + 150, W / 2 + tw / 2 + 40, y + 270], radius=30, fill=(int(220 * k2), 30, 40))
+        d.text((W / 2 - tw / 2, y + 160), txt, font=f3, fill=(255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0))
+
+def hook_banner2(img, st, a):
+    d = ImageDraw.Draw(img)
+    f = font(64 if st.get("caps") != "word" else 104)
+    col = st.get("banner_col", (255, 255, 255))
+    y = 150
+    if st.get("hook_sub"):
+        f2 = font(44)
+        tw = d.textlength(st["hook_sub"], font=f2)
+        d.rounded_rectangle([W / 2 - tw / 2 - 24, y - 6, W / 2 + tw / 2 + 24, y + 66], radius=18, fill=(200, 30, 40, int(235 * a)))
+        d.text((W / 2 - tw / 2, y), st["hook_sub"], font=f2, fill=(255, 255, 255, int(255 * a)))
+        y += 100
+    for ln in wrap(d, st["hook"], f, 940):
+        tw = d.textlength(ln, font=f)
+        d.text((W / 2 - tw / 2, y), ln, font=f, fill=col + (int(255 * a),), stroke_width=8, stroke_fill=(0, 0, 0, int(255 * a)))
+        y += f.size * 1.2
+
+def word_caption(img, text, start, end, t):
+    words = text.split()
+    tot = sum(len(w_) + 2 for w_ in words)
+    tt = start; cur = words[-1]; idx = len(words) - 1
+    for i, w_ in enumerate(words):
+        dd = (end - start) * (len(w_) + 2) / tot
+        if tt <= t < tt + dd:
+            cur = w_; idx = i; break
+        tt += dd
+    d = ImageDraw.Draw(img)
+    sz = 150 if len(cur) < 8 else (120 if len(cur) < 11 else 100)
+    f = font(sz)
+    w0 = cur.upper()
+    tw = d.textlength(w0, font=f)
+    col = (255, 220, 40) if idx % 3 == 0 else (255, 255, 255)
+    d.text((W / 2 - tw / 2, 1420 - sz * 0.6), w0, font=f, fill=col, stroke_width=12, stroke_fill=(0, 0, 0))
+
 def end_card(img, title, k):
     img.alpha_composite(Image.new("RGBA", (W, H), (8, 6, 12, 255)))
     d = ImageDraw.Draw(img)
@@ -97,10 +166,17 @@ def frame(sc, i):
         g = ImageOps.grayscale(img.convert("RGB"))
         img = ImageOps.colorize(g, (40, 25, 15), (250, 225, 180)).convert("RGBA")
     img.alpha_composite(VIG)
+    ST = STORIES[sc["story"]]
     if sc["first"] and t < 3.6:
-        hook_banner(img, STORIES[sc["story"]]["hook"], 1 - clamp((t - 3.2) / 0.4))
+        if "end_q" in ST:
+            hook_banner2(img, ST, 1 - clamp((t - 3.2) / 0.4))
+        else:
+            hook_banner(img, ST["hook"], 1 - clamp((t - 3.2) / 0.4))
     for li, (s, e) in enumerate(sc["L"]):
-        if s - 0.05 <= t < e + 0.25:
+        if ST.get("caps") == "word" and s - 0.05 <= t < e + 0.15:
+            word_caption(img, sc["items"][li]["text"], s, e, t)
+            break
+        if ST.get("caps") != "word" and s - 0.05 <= t < e + 0.25:
             ch = chunks(sc["items"][li]["text"], s, e)
             g = ch[-1][2]
             for cs, ce, gg in ch:
@@ -113,7 +189,10 @@ def frame(sc, i):
         if k < 1:
             img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * k))))
         else:
-            end_card(img, STORIES[sc["story"]]["title"], clamp((t - end_t - 0.5) / 0.7))
+            if "end_q" in ST:
+                end_card2(img, ST, clamp((t - end_t - 0.5) / 0.7))
+            else:
+                end_card(img, ST["title"], clamp((t - end_t - 0.5) / 0.7))
     fin = clamp(t / 0.2); fout = clamp((sc["T"] - t) / 0.15)
     a = min(fin, fout)
     if a < 1:
