@@ -40,7 +40,15 @@ Last full research: 2026-12-19. Next weekly re-check: 2026-12-26.
 | 2026-12-19 09:30 | 01 Red Bracelet | Instagram | 173 | 21.3 s (43%) | 36.6% | reach 137, 1 share |
 | 2026-12-19 09:30 | 02 What They Think | Instagram | 118 | 15.4 s (39%) | 36.4% | reach 107 |
 | 2026-12-19 09:30 | 01 Red Bracelet | TikTok | 0 | | | posted 2026-12-18 21:41, Buffer metrics not refreshed yet |
-Channel: 3 YouTube subscribers; IG followers 0.
+| 2026-12-20 09:30 | 01 Red Bracelet | YouTube | 685 | 26 s (53.7%) | | ~63 h public, 6 likes, +1 sub |
+| 2026-12-20 09:30 | 02 What They Think | YouTube | 984 | n/a | | ~39 h, 15 likes |
+| 2026-12-20 09:30 | 04 Lottery (13:00 slot) | YouTube | 930 | n/a | | ~21 h, 7 likes |
+| 2026-12-20 09:30 | 03 Immune (19:00 slot) | YouTube | 1,043 | n/a | | ~15 h — fastest start so far |
+| 2026-12-20 09:30 | 01 / 02 / 04 / 03 | Instagram | 178 / 137 / 138 / 163 | 21.0 / 14.7 / 13.7 / 16.5 s | | reach 141 / 121 / 115 / 124 |
+| 2026-12-20 09:30 | 01, 04, 03 | TikTok | 0 / 0 / 0 | | | TikTok API (Windsor) also reports reach 0 and account unique views 0 since 12-14 → posts are probably not public or are held; asked Alejandro to check in the app |
+Channel: 3 YouTube subscribers (12-19); IG followers 0; TikTok followers 0.
+
+Reading 2026-12-20: YouTube median at this snapshot ≈ 957 views/video; every video crosses ~900 within a day, so the Shorts feed is testing us steadily. 03 (carrier twist) is the strongest start → P2-C (Immune Part 2) very likely qualifies at the 48 h check (Mon 19:00). Too early to call 13:00 vs 19:00 (only one 13:00 data point). Instagram keeps ~14-21 s average watch → hooks still lose people before the twist; this week's D-stories test word-by-word captions and faster cuts (D8, 48 s).
 
 Reading: skip rate ~36% on IG (first 3 s) → hook must be even faster (on-screen text from frame 1, first line ≤ 8 words). IG viewers stay ~40% of the video → this week we test 40-52 s scripts instead of 61-75 s (Creator Rewards is not available in Spain, so the >1 min rule pays nothing yet). Re-evaluate with YouTube retention (average_view_percentage) once Windsor returns it (needs 2-3 days).
 
@@ -48,4 +56,5 @@ Reading: skip rate ~36% on IG (first 3 s) → hook must be even faster (on-scree
 | Test | Slots | Status |
 |---|---|---|
 | T1 | 13:00 Madrid (Buffer) vs 19:00 Madrid (Windsor) | running since 2026-12-17; decide by views/video at 48 h |
+| T1 note 2026-12-20 | 04 (13:00) 930 views @21 h vs 03 (19:00) 1,043 @15 h | early, one point each — keep running |
 | T2 | 01:00 Madrid (= 19:00 US Eastern) on Wed 23 and Sat 26 via Buffer | planned |

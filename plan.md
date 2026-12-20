@@ -248,6 +248,12 @@ New calendar (Madrid time):
 | Sat 26 | D2 Everybody Went Except Me | P2-E 3:33 Part 2 (if qualified) |
 | Sun 27 | Compilation "Zombie World" | spare / best Part 2 |
 
+Production status (updated 2026-12-20 09:50):
+- P2-A → 06_red_bracelet_part2.mp4, uploaded via Windsor (6RCjmIQ4Hho), publishes Sun 20 19:00.
+- D8 → 07_doom_thousands_of_starks.mp4, scheduled in Buffer for Mon 21 13:00 (YT + IG + TikTok).
+- P2-B → 08_what_they_think_part2.mp4 rendered; upload via Windsor on Mon 21 after 09:00 for 19:00.
+- Next to render: D3 (Tue 13:00), D1 (Tue 19:00).
+
 ## D1 — Spoil It, You Vanish (Part 1)  [x] approved
 - Part 1 (all platforms). Voice am_puck, music dark-comedy, palette school daylight → night street.
 - Title: Spoil Avengers: Doomsday and you vanish at midnight 😶 #shorts

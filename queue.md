@@ -10,10 +10,17 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 1 | 01_the_red_bracelet.mp4 | Zombies won't touch you if you wear a red bracelet... 🔴🧟 #shorts | 2026-12-17 | 2026-12-17 19:00 Madrid | WIuboyMJ5GA |
 | 2 | 02_what_they_think.mp4 | I can hear what zombies are thinking... 🧟 #shorts | 2026-12-18 | 2026-12-18 19:00 Madrid | RPoBhtcpMqM |
 | 3 | 03_immune.mp4 | Zombies won't attack me. There's a catch... 🧟‍♂️ #shorts | 2026-12-19 09:22 | 2026-12-19 19:00 Madrid (Windsor 19:00 slot) | fDjT_A-OR7k |
+| 6 | 06_red_bracelet_part2.mp4 | Red Bracelet Part 2: my brother is one of them 🔴 #shorts | 2026-12-20 09:40 | 2026-12-20 19:00 Madrid (Windsor) — **PART 2, YouTube only: Instagram 18:56 task must SKIP** | 6RCjmIQ4Hho |
 
 ## Approved, pending (upload in this order, one per day)
 
-_(none — 03 uploaded 2026-12-19. New stories come from plan.md once approved.)_
+| File | Story | Part | Slot | Status |
+|---|---|---|---|---|
+| 08_what_they_think_part2.mp4 | P2-B What They Think Part 2 | **Part 2 — YouTube only (IG task must skip)** | Mon 2026-12-21 19:00 Windsor | RENDERED 2026-12-20, upload Mon after 09:00 (Windsor quota) |
+| (to render) | D3 Doomsday in 60 Seconds | standalone | Tue 22 13:00 Buffer | approved |
+| (to render) | D1 Spoil It, You Vanish | Part 1 | Tue 22 19:00 Windsor (+IG task, TikTok via Buffer) | approved |
+
+Upload metadata for 08 (from plan.md P2-B): title "I hear zombie thoughts, Part 2: Dad came back 🥺 #shorts"; description "Would you open the gate? 🥺🧟 / Part 2 of "I can hear what zombies are thinking". Part 1 is on the channel — subscribe for the ending! / #zombie #sadstory #storytime #zombieapocalypse #shorts"; tags zombie story, sad story, animated story, storytime.
 
 ## Proposed (waiting for Alejandro's ok)
 
@@ -26,6 +33,8 @@ _(none)_
 - 03_immune.mp4 (YouTube version used 2026-12-19: hook line + 'Part 2 is coming on this channel — subscribe' + #zombie #zombieapocalypse #storytime #plottwist #shorts; tags: zombie story, zombie apocalypse, animated story, storytime, plot twist): Would you rather be bitten… or be the carrier? 🧟‍♂️ / Comment if you want a Part 2 👇 / #zombie #zombieapocalypse #storytime #plottwist #horrorstory #animation #shorts
 - 04_the_lottery.mp4: Would you take your sister's place? 🌕 / Comment if you want a Part 2 👇 / #zombie #zombieapocalypse #storytime #plottwist #mystery #animation #shorts
 - 05_333.mp4: Never look out your window at 3:33 ⏰🧟 / Comment if you want a Part 2 👇 / #zombie #creepy #horrorstory #storytime #mystery #animation #shorts
+- 06_red_bracelet_part2.mp4 (YouTube only): Would you hide him… or tell the guards? 🔴🧟 / This is Part 2 of "Zombies won't touch you if you wear a red bracelet". Part 1 is on the channel. Subscribe for Part 3! / #zombie #zombieapocalypse #storytime #plottwist #shorts — tags: zombie story, zombie apocalypse, red bracelet, animated story, plot twist
+- 07_doom_thousands_of_starks.mp4 (standalone, D8): YT "Theory or truth? 👇 / ⚠️ Spoilers for Avengers: Doomsday. More stories on this channel — subscribe! / #avengersdoomsday #doctordoom #marvel #spoilers #shorts"; IG/TikTok "Why does Doom say he killed thousands of Starks? Theory or truth? 👇 ⚠️ Avengers: Doomsday spoilers / More stories on YouTube (robox-stories67) 👉 link in bio [IG] or 👉 youtube.com/@robox-stories67 [TikTok] / #avengersdoomsday #doctordoom #marvel #spoilers #reels|#fyp"
 (New videos: add their description here when they are approved.)
 
 ## Instagram
@@ -54,6 +63,10 @@ Scheduled on TikTok (Buffer post ids):
 - 02_what_they_think: 2026-12-20 19:00 (6b25952656327681b0bea7bf)
 Buffer free plan allows 10 scheduled posts at a time; 9 were in use on 2026-12-18 21:19. Schedule at most a day ahead.
 
+## Buffer 2026-12-21 13:00 — 07_doom_thousands_of_starks.mp4 (D8, standalone, 48 s)
+Title "SPOILERS: why Doom says he killed thousands of Starks 😨 #shorts". Buffer asset 6b2793fb7d05501a253c0ebc. Posts: YouTube 6b279405ba690c34a1300b5c, Instagram 6b279405c7a6e541bd2040eb, TikTok 6b279405cdca2b4c2a6f4604.
+Facts re-checked 2026-12-20 (TV Insider: "You knew one Tony Stark. I've killed thousands" + Stark Solutions ship; Nerdist: "Stark Solutions" ship crash-lands; Looper: Thor pulls off Doom's mask; Feige "not a Tony variant" widely reported pre-release).
+
 ## Changes 2026-12-19
 - Buffer YouTube posts for 04 (6b25943b54df89886e5dcf3a) and 05 (6b25943b3371caceac4f7fa2): description changed to hook question + "Part 2 is coming on this channel — subscribe so you don't miss it!" + 5 hashtags (04: #zombie #zombieapocalypse #storytime #plottwist #shorts; 05: #zombie #creepy #horrorstory #mystery #shorts). Titles unchanged.
 - Windsor 19:00 slot on 2026-12-20 is free: next approved story from plan.md goes there (P2-A Red Bracelet Part 2 if approved; YouTube-only, so the 18:56 Instagram task must skip it).
@@ -63,3 +76,7 @@ Buffer free plan allows 10 scheduled posts at a time; 9 were in use on 2026-12-1
 |---|---|---|---|---|
 | 2026-12-19 09:30 | 01 the_red_bracelet | 540 | 173 | n/a (posted 12-18 21:41) |
 | 2026-12-19 09:30 | 02 what_they_think | 319 | 118 | scheduled 12-20 19:00 |
+| 2026-12-20 09:30 | 01 the_red_bracelet (~63 h) | 685 | 178 | 0 (reach 0) |
+| 2026-12-20 09:30 | 02 what_they_think (~39 h) | 984 | 137 | scheduled 12-20 19:00 |
+| 2026-12-20 09:30 | 04 the_lottery (~21 h) | 930 | 138 | 0 (reach 0) |
+| 2026-12-20 09:30 | 03 immune (~15 h) | 1,043 | 163 | 0 (reach 0) |

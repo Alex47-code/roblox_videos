@@ -10,11 +10,15 @@ Running list of trends spotted in the daily scan. Newest scan on top. "Used" = w
 | 2026-12-18 (12:45 Madrid, manual run) | 01 The red bracelet (WIuboyMJ5GA) | 293 | 4 | 0 | ~18 h public; Windsor cache (free plan, no refresh). 02 still private until 19:00. |
 | 2026-12-19 09:30 | 01 The red bracelet | YT 540 / IG 173 / TT n/a | YT 5 | 0 | 37 h public |
 | 2026-12-19 09:30 | 02 What they think | YT 319 / IG 118 | YT 8 | 0 | 15 h public, faster YT start than 01 |
+| 2026-12-20 09:30 | 01 / 02 / 04 / 03 | YT 685 / 984 / 930 / 1,043; IG 178 / 137 / 138 / 163; TikTok 0 / – / 0 / 0 | YT 6 / 15 / 7 / 6 | 0 | TikTok reach 0 on every post (see algorithm.md) |
 
 ## Trends
 
 | First seen (by us) | Trend first seen (source) | Source | What it is | Fit for blocky stories? | Used |
 |---|---|---|---|---|---|
+| 2026-12-20 | 2026-12-18 (release) | tvinsider.com, nerdist.com, looper.com ending explainers | **Avengers: Doomsday ending talk** — Doom's "I've killed thousands" line and the Stark Solutions ship are the main post-release talking points; explainers rank on search. | Good, already in plan → D8 (Mon 13:00). | Yes (D8) |
+| 2026-12-20 | 2026-12-15 (first reactions) | theplaylist.net, gizmodo.com reaction roundups | **"Overstuffed / too many cameos"** joke about Doomsday reactions. | Medium-good: original comedy angle "a town where every person you've ever met shows up at once" (no Marvel imagery). Not proposed yet; fits D2/D7 tone. | No |
+| 2026-12-20 | 2026-10-15 | virlo.ai/trends/my-moon-my-man-couple-montage | **"My moon my man" couple montage** — only Virlo trend labelled Rising in December, but 2 months old. | Low: montage format, romance angle already covered by N8. | No |
 | 2026-12-19 | n/a (rising, ▲43% on Dec 16, 39 videos/day) | maketrendai.com daily chart | **Genie 4 Wishes** still listed Rising (Dec 19 chart page failed to load). | Good → planned as N1 "Four Wishes" (trend-based, still tiny volume = early). | Planned |
 | 2026-12-19 | ~2026-11-24 | virlo.ai/trends (snapshot 2026-12-19) | **Eye trend acting challenge** grew to +21,800% w/w, 219 creators — fastest-growing format and still small. | Good → planned as N2 "Every word costs a day" (speaking with eyes). | Planned |
 | 2026-12-19 | ~2026-11-22 | virlo.ai/trends | **Jamaican barber hand over face** +3,800%, 39 creators. | Poor (haircut reveal, audio). | No |
@@ -41,5 +45,7 @@ Running list of trends spotted in the daily scan. Newest scan on top. "Used" = w
 Notes 2026-12-18: Know Your Meme fresh/trending feeds returned stale cached copies (no Dec 2026 entries). Most new TikTok trends this week are lip-sync audio formats, which do not fit our narrated blocky style. Holiday content (Christmas audios) is high-volume but not early.
 
 Notes 2026-12-18 (2nd, manual run 12:45 Madrid): No upload this run — today's Windsor quota was already used by 02 at 09:20 Madrid (Windsor resets at midnight Pacific = 09:00 Madrid). Since the morning scan, nothing new appeared on virlo (still the Dec 17 snapshot). Most chart volume is Christmas dances and past-peak "In this town". Earliest story-friendly signal: Genie 4 Wishes (rising, tiny volume) — keep watching; if it grows in the next days it is the best premise for the first post-queue video (queue empties after 05_333, planned 2026-12-21).
+
+Notes 2026-12-20: thin day. Virlo shows no trend first seen Dec 17-20; Know Your Meme submissions blocked; SocialPilot's weekly list stops at Dec 10 (Giving Tuesday, Elf on the Shelf, Jingle Bell Rock Brazil — holiday, high volume, not early). The only fresh, accelerating topic is the Doomsday release itself, which this week's D-stories already ride. No new trend proposal added to plan.md today.
 
 Notes 2026-12-19: virlo snapshot shows no trend first seen in the last 3 days (newest first-seen Dec 3); Know Your Meme fresh feed still stale (cached 2024). Best early signals remain Eye-acting and Genie 4 Wishes — both turned into original scripts in plan.md. Lip-sync/audio trends dominate and don't fit.
