@@ -33,4 +33,18 @@ STORIES2 = {
   sfx=[("sting", "warning", 0, 0.0), ("crack", "unmask", 0, 1.4), ("sting", "line", 1, 0.0), ("hiss", "theory", 0, 0.0),
        ("crack", "pod", 0, 2.2), ("tick", "pod", 1, 0.0), ("sting", "end", 0, 1.5)],
  ),
+ "p2b": dict(
+  title="WHAT THEY THINK", voice="af_heart", music="sad", speed=1.08,
+  hook="Last night, Dad's voice said something new...", hook_sub="I HEAR ZOMBIE THOUGHTS · PART 2", banner_col=(255, 200, 120),
+  end_q="Would you open the gate?", end_sub="PART 3? COMMENT BELOW",
+  scenes=[
+   ("hook",     ["Part two. Every night, Dad's voice says goodnight to me through the noise.", "Last night, it said something new."]),
+   ("message",  ["Open the gate, kiddo. I'm not alone."]),
+   ("wall",     ["I climbed the wall. Below me, Dad stood in front of a hundred zombies.", "All of them perfectly still."]),
+   ("thoughts", ["And for the first time, I heard all of them at once.", "Not hungry. Just one word, over and over. Home."]),
+   ("families", ["They weren't attacking the safe zone.", "They were coming back to the families they left behind."]),
+   ("guns",     ["Then the guards raised their rifles.", "And I had three seconds to decide."]),
+  ],
+  sfx=[("sting", "message", 0, 0.0), ("groan", "wall", 1, 0.0), ("heartbeat", "guns", 0, 0.5), ("tick", "guns", 1, 0.4), ("sting", "guns", 1, 1.8)],
+ ),
 }

@@ -431,3 +431,119 @@ SCENE_FN2 = {
     "p2a": dict(hook=a_hook, sleeve=a_sleeve, gate=a_gate, swap=a_swap, walk=a_walk, wait=a_wait),
     "d8": dict(warning=d_warning, unmask=d_unmask, line=d_line, who=d_who, theory=d_theory, graveyard=d_graveyard, pod=d_pod, end=d_end),
 }
+
+# ============================================================ P2-B  WHAT THEY THINK PART 2 (warm dusk orange)
+from zscenes import GIRL, DAD
+
+def b_hook(img, t, T, L):
+    sky(img, "dusk")
+    top = 980
+    wall(img, top, t, gate=0, lights=False, col=(130, 100, 90))
+    ground(img, BASE + 20, (70, 50, 45))
+    character(img, "npc1", 540, top - 70, 1.0, colors=GIRL, face="smile" if t < L[1][0] else "o", look=0.3)
+    horde(img, t, 7, seed=33, speed=12, y0=BASE + 120, y1=BASE + 260, s0=0.7, s1=0.9)
+    if L[0][0] + 1.6 < t < L[1][0]:
+        bubble(img, 300, 640, "Goodnight, kiddo.", 48, col=(255, 230, 170))
+    if t > L[1][0] + 0.6:
+        bubble(img, 330, 640, "...", 80, col=(255, 190, 150))
+    return dict(zoom=1.0 + 0.1 * ease(t / T), fx=540, fy=1000)
+
+def b_message(img, t, T, L):
+    sky(img, "black")
+    d = ImageDraw.Draw(img)
+    for i in range(30):
+        x = (i * 97 + t * 40) % W; y = 300 + (i * 211) % 1300
+        d.ellipse([x - 3, y - 3, x + 3, y + 3], fill=(255, 160, 90))
+    g = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    gd = ImageDraw.Draw(g)
+    gd.ellipse([140, 520, 940, 1220], fill=(255, 140, 60, 70))
+    img.alpha_composite(g.filter(ImageFilter.GaussianBlur(60)))
+    lines = [("OPEN", 0.0), ("THE GATE,", 0.35), ("KIDDO.", 0.7), ("I'M NOT", 1.3), ("ALONE.", 1.7)]
+    for i, (w_, dt) in enumerate(lines):
+        if t > L[0][0] + dt:
+            a = clamp((t - L[0][0] - dt) / 0.25)
+            wob = 6 * math.sin(t * 5 + i)
+            big_text(img, w_, 520 + i * 150 + wob, 130, (255, 200, 140) if i < 3 else (255, 90, 80), a=a)
+    return dict(zoom=1.0 + 0.08 * ease(t / T), fx=540, fy=900, shake=3 if t > L[0][0] + 1.3 else 0)
+
+def b_wall(img, t, T, L):
+    sky(img, "dusk"); stars(img, t, seed=6, n=40, ymax=500)
+    top = 760
+    wall(img, top, t, gate=0, lights=False, col=(130, 100, 90))
+    character(img, "npc1", 540, top - 70, 0.75, colors=GIRL, face="o")
+    ground(img, BASE + 20, (60, 45, 45))
+    horde(img, t, 30, seed=71, frozen=True, y0=BASE + 60, y1=BASE + 250, s0=0.5, s1=0.85, x0=-80, x1=1160)
+    character(img, "npc1", 540, BASE + 420, 1.3, colors=DAD, face="zombie", zombie=1.0, arms="down", look=0.0)
+    if t > L[1][0]:
+        big_text(img, "STILL", 430, 140, (255, 220, 180), a=clamp((t - L[1][0]) / 0.3))
+    return dict(zoom=1.0 + 0.12 * ease(t / T), fx=540, fy=1150 if t > L[0][0] + 1.5 else 900)
+
+def b_thoughts(img, t, T, L):
+    sky(img, "dusk"); ruins(img, t, seed=17, col=(70, 50, 55), fire=False)
+    ground(img, BASE, (60, 45, 45))
+    home = t > L[1][0] + 1.4
+    horde(img, t, 16, seed=44, frozen=True, y0=BASE + 40, y1=BASE + 330, s0=0.6, s1=1.15,
+          bubble_txt=("HOME" if home else ("..." if t > L[0][0] + 0.8 else None)), bubble_from=0.0)
+    character(img, "npc1", 540, BASE + 420, 1.3, colors=DAD, face="zombie", zombie=1.0)
+    if t > L[1][0] and not home:
+        d = ImageDraw.Draw(img)
+        f = font(100)
+        txt = "HUNGRY"
+        tw = d.textlength(txt, font=f)
+        d.text((W / 2 - tw / 2, 520), txt, font=f, fill=(150, 150, 150), stroke_width=6, stroke_fill=(0, 0, 0))
+        d.line([W / 2 - tw / 2 - 20, 590, W / 2 + tw / 2 + 20, 590], fill=(255, 50, 50), width=16)
+    if home:
+        k = clamp((t - L[1][0] - 1.4) / 0.3)
+        big_text(img, "HOME", 340, int(170 * (0.7 + 0.3 * k)), (255, 210, 120))
+    return dict(zoom=1.0 + 0.1 * ease(t / T), fx=540, fy=1050)
+
+def b_families(img, t, T, L):
+    sky(img, "dusk")
+    ground(img, BASE, (110, 140, 80))
+    hs = [(40, (220, 190, 160), (150, 70, 60)), (390, (200, 200, 220), (80, 90, 130)), (740, (230, 210, 150), (120, 80, 60))]
+    for x0, wc, rc in hs:
+        house(img, x0, BASE - 40, 300, 300, wc, rc, lit=True, night=True)
+    rnd = random.Random(8)
+    fams = [("mom", 190), ("kid", 540), ("momO", 890)]
+    for who, x in fams:
+        character(img, who, x, BASE + 120, 0.75, face="sad" if t < L[1][0] else "smile", arms="down" if t < L[1][0] else "wave", walk=t * 3)
+    if t > L[1][0]:
+        a = clamp((t - L[1][0]) / 0.8)
+        for i, (who, x) in enumerate(fams):
+            c = zcolors(random.Random(i + 3))
+            character(img, "npc1", x, BASE + 380, 1.0, colors=c, zombie=1.0, face="zombie", alpha=a, look=0.0)
+    else:
+        d = ImageDraw.Draw(img)
+        f = font(64)
+        txt = "NOT AN ATTACK"
+        tw = d.textlength(txt, font=f)
+        d.text((W / 2 - tw / 2, 420), txt, font=f, fill=(255, 255, 255), stroke_width=6, stroke_fill=(0, 0, 0))
+    return dict(zoom=1.0 + 0.06 * ease(t / T), fx=540, fy=1000, sepia=t > L[1][0])
+
+def b_guns(img, t, T, L):
+    sky(img, "dusk")
+    top = 900
+    wall(img, top, t, gate=0, lights=True, col=(130, 100, 90))
+    d = ImageDraw.Draw(img)
+    GUARD = dict(shirt=(60, 75, 60), pants=(40, 45, 40), hair=(30, 30, 30), hairstyle="short")
+    raise_k = ease(clamp((t - L[0][0] - 0.6) / 0.6))
+    for gx in (200, 880):
+        character(img, "npc1", gx, top - 70, 0.75, colors=GUARD, face="flat", arms="push" if raise_k > 0.5 else "down")
+        if raise_k > 0.5:
+            d.rectangle([gx - 10, top - 255, gx + 110, top - 235] if gx < 540 else [gx - 110, top - 255, gx + 10, top - 235], fill=(30, 30, 30))
+    character(img, "npc1", 540, top - 70, 0.8, colors=GIRL, face="o")
+    ground(img, BASE + 20, (60, 45, 45))
+    horde(img, t, 18, seed=72, frozen=True, y0=BASE + 80, y1=BASE + 260, s0=0.55, s1=0.85)
+    character(img, "npc1", 540, BASE + 400, 1.2, colors=DAD, face="zombie", zombie=1.0)
+    if raise_k > 0.8:
+        g = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        gd = ImageDraw.Draw(g)
+        for gx, tx in ((300, 520), (780, 560)):
+            gd.line([gx, top - 245, tx + 30 * math.sin(t * 3), BASE + 200], fill=(255, 30, 30, 200), width=6)
+        img.alpha_composite(g)
+    if t > L[1][0] + 0.4:
+        n = max(1, 3 - int((t - L[1][0] - 0.4) / 0.7))
+        digital(img, str(n), 540, 400, 300, (255, 60, 60))
+    return dict(zoom=1.0 + 0.1 * ease(t / T), fx=540, fy=1000)
+
+SCENE_FN2["p2b"] = dict(hook=b_hook, message=b_message, wall=b_wall, thoughts=b_thoughts, families=b_families, guns=b_guns)
