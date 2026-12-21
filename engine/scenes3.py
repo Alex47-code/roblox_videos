@@ -422,9 +422,9 @@ def street_view(img, t, leo_alpha=1.0, sign=True, flash=0.0):
     d.rectangle([0, BASE + 60, W, BASE + 260], fill=(35, 35, 45))
     lamp(img, 540, BASE + 40, 1.0)
     if leo_alpha > 0.01:
-        character(img, "npc1", 420, BASE + 230, 0.9, colors=LEO, face="flat", arms="up", alpha=leo_alpha)
+        character(img, "npc1", 320, BASE + 230, 0.9, colors=LEO, face="flat", arms="up", alpha=leo_alpha)
         if sign:
-            sx, sy = 420, BASE - 150
+            sx, sy = 320, BASE - 150
             lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
             ld = ImageDraw.Draw(lay)
             block(ld, sx - 130, sy - 70, sx + 130, sy + 70, (245, 245, 235), 5)
@@ -466,7 +466,7 @@ def f_gone(img, t, T, L):
         tt = t - tz
         street_view(img, t, leo_alpha=0.0, flash=clamp(1 - tt / 0.5))
         if tt < 1.0:
-            sparkle(img, 420, BASE - 50, t, 20, (200, 230, 255), seed=9, r=200)
+            sparkle(img, 320, BASE - 50, t, 20, (200, 230, 255), seed=9, r=200)
         window_frame(img)
         digital(img, "12:00", 540, 330, 170, (255, 60, 60))
         if tt > 0.9:
