@@ -253,6 +253,12 @@ Production status (updated 2026-12-20 09:50):
 - D8 → 07_doom_thousands_of_starks.mp4, scheduled in Buffer for Mon 21 13:00 (YT + IG + TikTok).
 - P2-B → 08_what_they_think_part2.mp4 rendered; upload via Windsor on Mon 21 after 09:00 for 19:00.
 - Next to render: D3 (Tue 13:00), D1 (Tue 19:00).
+Update 2026-12-21 09:35:
+- P2-B → uploaded via Windsor (y6kv4M5JmE4), publishes Mon 21 19:00 (YouTube only).
+- D3 → 09_doomsday_in_60_seconds.mp4 (47 s), scheduled in Buffer Tue 22 13:00 (YT + IG + TikTok).
+- D1 → 10_spoil_it_you_vanish.mp4 (46 s), TikTok scheduled in Buffer Tue 22 19:00; YouTube via Windsor on Tue after 09:00; IG via the 18:56 task.
+- Next to render: D5 (Wed 13:00), D1-P2 (Wed 19:00).
+- Conditional Part 2s: P2-D (Lottery) qualifies (1,016 = median at 45 h). P2-C (Immune) 1,089 at 39 h, confirm Tue.
 
 ## D1 — Spoil It, You Vanish (Part 1)  [x] approved
 - Part 1 (all platforms). Voice am_puck, music dark-comedy, palette school daylight → night street.
@@ -357,3 +363,21 @@ Production status (updated 2026-12-20 09:50):
   - pod: "But in the final scene, a pod marked Stark Solutions crash-lands." / "And inside is a Tony Stark that Doom missed."
   - end: "Which means Secret Wars could be Doom against the one Stark who got away."
   - END CARD: "Theory or truth?"
+
+---
+
+# TREND PROPOSAL (mid-week, time-sensitive) — sent to Alejandro 2026-12-21, waiting for quick ok
+
+## T1 — The Cinema Went Insane (trend-based: "Theater going insane", template from Dec 8, still growing, story versions rare)  [ ] approved
+- Standalone, comedy-mystery. YouTube + Instagram + TikTok. Voice am_echo, music sneaky, palette cinema red with screen glow. Original characters only; the film on screen is a generic movie (no real film named).
+- Proposed slot: Fri 25 13:00 instead of D7 (D7 moves to Sun 27 19:00 spare) — or any free slot.
+- Title: The whole cinema screamed when MY face hit the screen 🍿 #shorts
+- Description: Would you stay or run? 🍿 / More stories on this channel — subscribe! / #storytime #cinema #plottwist #mystery #shorts (IG …#reels, TikTok …#fyp)
+- Script:
+  - hook: "Halfway through the movie, the screen glitched." / "And suddenly my face was up there. Fifty feet tall."
+  - crowd: "The whole cinema went insane. People screaming, phones up, popcorn everywhere."
+  - hide: "I slid down in my seat and hid behind my popcorn bucket."
+  - screen: "But the me on the screen didn't hide. He waved." / "Then he pointed straight at row F. Seat fourteen. Me."
+  - usher: "An usher in a red shirt ran down the stairs, shouting, it's him!"
+  - twist: "Everyone turned around. And every single person in that cinema had my face too."
+  - END CARD: "Would you stay or run?"

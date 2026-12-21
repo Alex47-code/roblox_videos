@@ -6,3 +6,4 @@ engine/out_*.mp4
 engine/audio_*.wav
 engine/timeline_*.json
 engine/list_*.txt
+engine/*.log
