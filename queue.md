@@ -11,14 +11,14 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 2 | 02_what_they_think.mp4 | I can hear what zombies are thinking... 🧟 #shorts | 2026-12-18 | 2026-12-18 19:00 Madrid | RPoBhtcpMqM |
 | 3 | 03_immune.mp4 | Zombies won't attack me. There's a catch... 🧟‍♂️ #shorts | 2026-12-19 09:22 | 2026-12-19 19:00 Madrid (Windsor 19:00 slot) | fDjT_A-OR7k |
 | 6 | 06_red_bracelet_part2.mp4 | Red Bracelet Part 2: my brother is one of them 🔴 #shorts | 2026-12-20 09:40 | 2026-12-20 19:00 Madrid (Windsor) — **PART 2, YouTube only: Instagram 18:56 task must SKIP** | 6RCjmIQ4Hho |
+| 8 | 08_what_they_think_part2.mp4 | I hear zombie thoughts, Part 2: Dad came back 🥺 #shorts | 2026-12-21 09:20 | 2026-12-21 19:00 Madrid (Windsor) — **PART 2, YouTube only: Instagram 18:56 task must SKIP** | y6kv4M5JmE4 |
 
 ## Approved, pending (upload in this order, one per day)
 
 | File | Story | Part | Slot | Status |
 |---|---|---|---|---|
-| 08_what_they_think_part2.mp4 | P2-B What They Think Part 2 | **Part 2 — YouTube only (IG task must skip)** | Mon 2026-12-21 19:00 Windsor | RENDERED 2026-12-20, upload Mon after 09:00 (Windsor quota) |
-| (to render) | D3 Doomsday in 60 Seconds | standalone | Tue 22 13:00 Buffer | approved |
-| (to render) | D1 Spoil It, You Vanish | Part 1 | Tue 22 19:00 Windsor (+IG task, TikTok via Buffer) | approved |
+| 09_doomsday_in_60_seconds.mp4 | D3 Doomsday in 60 Seconds (47 s) | standalone | Tue 22 13:00 Buffer (YT + IG + TikTok) | RENDERED 2026-12-21, scheduled in Buffer (see below) |
+| 10_spoil_it_you_vanish.mp4 | D1 Spoil It, You Vanish | Part 1 | Tue 22 19:00 Windsor (+IG 18:56 task, TikTok via Buffer) | rendering 2026-12-21; upload Tue after 09:00 (Windsor quota) |
 
 Upload metadata for 08 (from plan.md P2-B): title "I hear zombie thoughts, Part 2: Dad came back 🥺 #shorts"; description "Would you open the gate? 🥺🧟 / Part 2 of "I can hear what zombies are thinking". Part 1 is on the channel — subscribe for the ending! / #zombie #sadstory #storytime #zombieapocalypse #shorts"; tags zombie story, sad story, animated story, storytime.
 

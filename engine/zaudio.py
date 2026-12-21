@@ -142,6 +142,25 @@ def build(sid):
             if m is not None:
                 add(mus, note(440 * 2 ** (m / 12)), tt0, 0.06)
             tt0 += 0.62; i += 1
+    elif st["music"] in ("light", "sneaky"):
+        # plucked melody: "light" = bright major pentatonic, "sneaky" = minor pizzicato tiptoe
+        if st["music"] == "light":
+            mel = [0, 4, 7, 9, 12, 9, 7, 4, 2, 4, 7, None, 0, 4, 7, 12, 14, 12, 9, 7, None, 4, 2, None]
+            step, base, vol, bass = 0.27, 523.25, 0.05, [0, None, 7, None, 5, None, 7, None]
+        else:
+            mel = [0, None, 3, None, 0, None, 7, 6, 0, None, 3, None, 10, None, 7, None]
+            step, base, vol, bass = 0.3, 392.0, 0.055, [0, None, None, None, -2, None, None, None]
+        tt0 = 0.35; i = 0
+        while tt0 < total - 3:
+            m = mel[i % len(mel)]
+            if m is not None:
+                y = note(base * 2 ** (m / 12), 0.6)
+                add(mus, y * np.exp(-tt(0.6)[:len(y)] / 0.18), tt0, vol)
+            b = bass[i % len(bass)]
+            if b is not None:
+                d = tt(0.5); f = 110 * 2 ** (b / 12) / 2
+                add(mus, np.sin(2 * np.pi * f * d) * np.exp(-d / 0.2) * np.minimum(d / 0.01, 1), tt0, 0.12)
+            tt0 += step; i += 1
     else:
         # low pulsing synth bass, horror style
         tt0 = 0.4; i = 0

@@ -547,3 +547,6 @@ def b_guns(img, t, T, L):
     return dict(zoom=1.0 + 0.1 * ease(t / T), fx=540, fy=1000)
 
 SCENE_FN2["p2b"] = dict(hook=b_hook, message=b_message, wall=b_wall, thoughts=b_thoughts, families=b_families, guns=b_guns)
+
+from scenes3 import SCENE_FN3
+SCENE_FN2.update(SCENE_FN3)

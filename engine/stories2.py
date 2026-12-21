@@ -48,3 +48,37 @@ STORIES2 = {
   sfx=[("sting", "message", 0, 0.0), ("groan", "wall", 1, 0.0), ("heartbeat", "guns", 0, 0.5), ("tick", "guns", 1, 0.4), ("sting", "guns", 1, 1.8)],
  ),
 }
+
+# D-stories week 2 (plan.md D3, D1). Narration matches plan.md word for word.
+STORIES2.update({
+ "d3": dict(
+  title="RATE IT", voice="af_heart", music="light", speed=1.12, caps="word",
+  hook="DOOMSDAY IN 60 SECONDS", hook_sub="NO SPOILERS", banner_col=(255, 215, 60),
+  end_q="Seen it? Rate it 1 to 10", end_sub="TELL ME BELOW",
+  scenes=[
+   ("hook",      ["Avengers: Doomsday in sixty seconds. No spoilers."]),
+   ("release",   ["It hit cinemas on December eighteenth, directed by the Russo brothers, the duo behind Infinity War and Endgame."]),
+   ("doom",      ["The big shock: Robert Downey Junior is back. But not as Iron Man. He plays the villain, Doctor Doom."]),
+   ("crossover", ["It's the biggest crossover yet. The Avengers, the Fantastic Four, the Thunderbolts, and even the original X-Men."]),
+   ("part",      ["And it's only part one. The story continues in Avengers: Secret Wars, planned for December twenty twenty-seven."]),
+   ("critics",   ["Critics are split. It became the first Avengers movie ever rated rotten on Rotten Tomatoes at release."]),
+   ("dune",      ["It also opened the same weekend as Dune: Part Three, so fans are calling it Dunesday."]),
+  ],
+  sfx=[("tick", "hook", 0, 0.0), ("sting", "doom", 0, 3.6), ("crack", "critics", 0, 2.4), ("sting", "dune", 0, 3.2)],
+ ),
+ "d1": dict(
+  title="SPOIL IT", voice="am_puck", music="sneaky", speed=1.1, caps="word", part1=True,
+  hook="SPOIL IT AND YOU VANISH AT MIDNIGHT", hook_sub="IN THIS TOWN...", banner_col=(150, 225, 255),
+  end_q="Would you have nodded?",
+  scenes=[
+   ("hook",    ["In this town, if you spoil Avengers: Doomsday, you vanish at midnight.", "Nobody knows who made the rule. It just works."]),
+   ("leo",     ["My best friend Leo saw it on opening night.", "The next morning, he came to school with tape over his mouth."]),
+   ("bribes",  ["People begged him. They offered money, pizza, a whole year of homework.", "Someone even offered him their dog. Leo just shook his head."]),
+   ("trick",   ["At lunch, Max tried to trick him. He whispered, just nod. Does everyone make it out alive?", "Leo's head moved. Barely."]),
+   ("silence", ["The whole cafeteria went silent. Did that count?", "We waited all day for midnight."]),
+   ("window",  ["At eleven fifty-nine, I looked out my window.", "Leo was standing in the street, holding a sign with one word on it."]),
+   ("gone",    ["Before I could read it, the clock hit midnight.", "And the street was empty."]),
+  ],
+  sfx=[("hiss", "hook", 0, 2.6), ("sting", "trick", 1, 0.0), ("tick", "window", 0, 0.0), ("heartbeat", "window", 1, 0.0), ("sting", "gone", 1, 0.0)],
+ ),
+})
