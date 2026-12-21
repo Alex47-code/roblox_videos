@@ -18,9 +18,13 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | File | Story | Part | Slot | Status |
 |---|---|---|---|---|
 | 09_doomsday_in_60_seconds.mp4 | D3 Doomsday in 60 Seconds (47 s) | standalone | Tue 22 13:00 Buffer (YT + IG + TikTok) | RENDERED 2026-12-21, scheduled in Buffer (see below) |
-| 10_spoil_it_you_vanish.mp4 | D1 Spoil It, You Vanish | Part 1 | Tue 22 19:00 Windsor (+IG 18:56 task, TikTok via Buffer) | rendering 2026-12-21; upload Tue after 09:00 (Windsor quota) |
+| 10_spoil_it_you_vanish.mp4 | D1 Spoil It, You Vanish (46 s) | **Part 1** (IG 18:56 task SHOULD post it) | Tue 22 19:00 Windsor YouTube; TikTok already scheduled in Buffer for 19:00 | RENDERED 2026-12-21; Windsor YouTube upload Tue 22 after 09:00 (quota) |
+| (to render) | D5 Every Version of Me Moved In | Part 1 | Wed 23 13:00 Buffer (YT + IG + TikTok) | approved |
+| (to render) | D1-P2 Spoil It, You Vanish Part 2 | Part 2 — YouTube only | Wed 23 19:00 Windsor | approved |
 
-Upload metadata for 08 (from plan.md P2-B): title "I hear zombie thoughts, Part 2: Dad came back 🥺 #shorts"; description "Would you open the gate? 🥺🧟 / Part 2 of "I can hear what zombies are thinking". Part 1 is on the channel — subscribe for the ending! / #zombie #sadstory #storytime #zombieapocalypse #shorts"; tags zombie story, sad story, animated story, storytime.
+Upload metadata for 10 (D1, Windsor, Tue 22 19:00 Madrid, category 24, not for kids, no AI label): title "Spoil Avengers: Doomsday and you vanish at midnight 😶 #shorts"; description "Would you have nodded? 😶 / Part 2 is coming on this channel — subscribe so you don't miss it! / #avengersdoomsday #storytime #inthistown #plottwist #shorts"; tags avengers doomsday, in this town, storytime, no spoilers, animated story.
+
+(done) Upload metadata for 08 (from plan.md P2-B): title "I hear zombie thoughts, Part 2: Dad came back 🥺 #shorts"; description "Would you open the gate? 🥺🧟 / Part 2 of "I can hear what zombies are thinking". Part 1 is on the channel — subscribe for the ending! / #zombie #sadstory #storytime #zombieapocalypse #shorts"; tags zombie story, sad story, animated story, storytime.
 
 ## Proposed (waiting for Alejandro's ok)
 
@@ -35,6 +39,8 @@ _(none)_
 - 05_333.mp4: Never look out your window at 3:33 ⏰🧟 / Comment if you want a Part 2 👇 / #zombie #creepy #horrorstory #storytime #mystery #animation #shorts
 - 06_red_bracelet_part2.mp4 (YouTube only): Would you hide him… or tell the guards? 🔴🧟 / This is Part 2 of "Zombies won't touch you if you wear a red bracelet". Part 1 is on the channel. Subscribe for Part 3! / #zombie #zombieapocalypse #storytime #plottwist #shorts — tags: zombie story, zombie apocalypse, red bracelet, animated story, plot twist
 - 07_doom_thousands_of_starks.mp4 (standalone, D8): YT "Theory or truth? 👇 / ⚠️ Spoilers for Avengers: Doomsday. More stories on this channel — subscribe! / #avengersdoomsday #doctordoom #marvel #spoilers #shorts"; IG/TikTok "Why does Doom say he killed thousands of Starks? Theory or truth? 👇 ⚠️ Avengers: Doomsday spoilers / More stories on YouTube (robox-stories67) 👉 link in bio [IG] or 👉 youtube.com/@robox-stories67 [TikTok] / #avengersdoomsday #doctordoom #marvel #spoilers #reels|#fyp"
+- 09_doomsday_in_60_seconds.mp4 (standalone, D3): YT title "Avengers: Doomsday in 60 seconds (no spoilers) 🍿 #shorts", desc "Seen it? Rate it 1 to 10 👇 / More stories on this channel — subscribe! / #avengersdoomsday #marvel #moviefacts #nospoilers #shorts"; IG "Avengers: Doomsday in 60 seconds, no spoilers 🍿 Seen it? Rate it 1 to 10 👇 / More stories on YouTube (robox-stories67) 👉 link in bio / #avengersdoomsday #marvel #moviefacts #nospoilers #reels"; TikTok same with "More stories on YouTube 👉 youtube.com/@robox-stories67" and #fyp.
+- 10_spoil_it_you_vanish.mp4 (D1, PART 1 → YouTube + Instagram + TikTok). **Instagram caption for the 18:56 task (Tue 22):** "Would you have nodded? 😶 In this town, if you spoil Avengers: Doomsday, you vanish at midnight… / Part 2 coming on YouTube (robox-stories67) 👉 link in bio / #avengersdoomsday #storytime #inthistown #plottwist #reels". TikTok (Buffer, scheduled): same hook + "Part 2 coming on YouTube 👉 youtube.com/@robox-stories67" + #fyp. YouTube: see upload metadata above.
 (New videos: add their description here when they are approved.)
 
 ## Instagram
@@ -67,6 +73,13 @@ Buffer free plan allows 10 scheduled posts at a time; 9 were in use on 2026-12-1
 Title "SPOILERS: why Doom says he killed thousands of Starks 😨 #shorts". Buffer asset 6b2793fb7d05501a253c0ebc. Posts: YouTube 6b279405ba690c34a1300b5c, Instagram 6b279405c7a6e541bd2040eb, TikTok 6b279405cdca2b4c2a6f4604.
 Facts re-checked 2026-12-20 (TV Insider: "You knew one Tony Stark. I've killed thousands" + Stark Solutions ship; Nerdist: "Stark Solutions" ship crash-lands; Looper: Thor pulls off Doom's mask; Feige "not a Tony variant" widely reported pre-release).
 
+## Buffer 2026-12-22 13:00 — 09_doomsday_in_60_seconds.mp4 (D3, standalone, 47 s)
+Buffer asset 6b28e359e1099f1abd17d343. Posts: YouTube 6b28e36678db52723b9ae737, Instagram 6b28e36682eed0c95ffb7c4e, TikTok 6b28e36778db52723b9ae738.
+
+## Buffer 2026-12-22 19:00 — 10_spoil_it_you_vanish.mp4 (D1 Part 1) TikTok only
+Buffer asset 6b28e41b7cb49ea133e2402a. TikTok post 6b28e42178db52723b9b5b68. (YouTube via Windsor Tue 09:00+, Instagram via the 18:56 task.)
+Buffer scheduled count after this run: 7 of 10.
+
 ## Changes 2026-12-19
 - Buffer YouTube posts for 04 (6b25943b54df89886e5dcf3a) and 05 (6b25943b3371caceac4f7fa2): description changed to hook question + "Part 2 is coming on this channel — subscribe so you don't miss it!" + 5 hashtags (04: #zombie #zombieapocalypse #storytime #plottwist #shorts; 05: #zombie #creepy #horrorstory #mystery #shorts). Titles unchanged.
 - Windsor 19:00 slot on 2026-12-20 is free: next approved story from plan.md goes there (P2-A Red Bracelet Part 2 if approved; YouTube-only, so the 18:56 Instagram task must skip it).
@@ -80,3 +93,9 @@ Facts re-checked 2026-12-20 (TV Insider: "You knew one Tony Stark. I've killed t
 | 2026-12-20 09:30 | 02 what_they_think (~39 h) | 984 | 137 | scheduled 12-20 19:00 |
 | 2026-12-20 09:30 | 04 the_lottery (~21 h) | 930 | 138 | 0 (reach 0) |
 | 2026-12-20 09:30 | 03 immune (~15 h) | 1,043 | 163 | 0 (reach 0) |
+| 2026-12-21 09:25 | 01 the_red_bracelet (~87 h) | 689 | 184 (reach 146) | 0 |
+| 2026-12-21 09:25 | 02 what_they_think (~63 h) | 1,161 | 144 (reach 127) | 0 |
+| 2026-12-21 09:25 | 04 the_lottery (~45 h) | 1,016 | 155 (reach 131) | 0 |
+| 2026-12-21 09:25 | 03 immune (~39 h) | 1,089 | 550 (reach 446) | 0 |
+| 2026-12-21 09:25 | 05 333 (~21 h) | 840 | 136 (reach 127) | 0 |
+| 2026-12-21 09:25 | 06 red_bracelet_part2 (~14 h, YT only) | 201 | – | – |

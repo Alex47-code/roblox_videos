@@ -46,7 +46,14 @@ Last full research: 2026-12-19. Next weekly re-check: 2026-12-26.
 | 2026-12-20 09:30 | 03 Immune (19:00 slot) | YouTube | 1,043 | n/a | | ~15 h — fastest start so far |
 | 2026-12-20 09:30 | 01 / 02 / 04 / 03 | Instagram | 178 / 137 / 138 / 163 | 21.0 / 14.7 / 13.7 / 16.5 s | | reach 141 / 121 / 115 / 124 |
 | 2026-12-20 09:30 | 01, 04, 03 | TikTok | 0 / 0 / 0 | | | TikTok API (Windsor) also reports reach 0 and account unique views 0 since 12-14 → posts are probably not public or are held; asked Alejandro to check in the app |
+| 2026-12-21 09:25 | 01 / 02 / 04 / 03 / 05 | YouTube | 689 / 1,161 / 1,016 / 1,089 / 840 | 01: 34.6 s (57%); 02: 33.5 s (76%) | | Windsor retention only for 01 and 02 so far; 02 also +3 subs |
+| 2026-12-21 09:25 | 06 Red Bracelet Part 2 (YT only) | YouTube | 201 @ ~14 h | | | Part 2 starts at ~1/4 of a Part 1's first-day views |
+| 2026-12-21 09:25 | 01 / 02 / 04 / 03 / 05 | Instagram | 184 / 144 / 155 / 550 / 136 | 21.0 / 14.6 / 13.1 / 15.3 / 11.6 s | 38 / 42 / 41 / 35 / 45 % | 03 broke out on IG (reach 446 vs ~130): lowest skip rate (35%) |
+| 2026-12-21 09:25 | all TikTok posts | TikTok | 0 | | | still 0 views / 0 reach on every post, including those of 12-20 |
 Channel: 3 YouTube subscribers (12-19); IG followers 0; TikTok followers 0.
+
+Reading 2026-12-21: YouTube views PLATEAU after day 1: each Part 1 gets ~850-1,150 in its first ~20 h and then adds only ~5-15%. That is the Shorts "test pool" without a breakout: the hook/retention is not strong enough to be pushed to a wider audience. Best retention: 02 (40 s, 76% viewed) vs 01 (49 s, 57%) → shorter and emotional wins; keep D-stories at 45-50 s and aim for ~40 s where the script allows. Skip rate on IG correlates with reach (03: 35% skip → 3.5x reach; 05: 45% skip → lowest avg watch). → First-second hook matters most: frame 1 must show the rule/twist as text AND a character in danger or a striking image, not a scene setting. Part 2s get far less reach (06: 201 views @14 h) → Part 2 titles should work standalone (hook first, "Part 2" after), and the first line of the narration must restate the premise in ≤ 8 words.
+Channel median (01-05, 2026-12-21): 1,016. P2-D (04 Lottery) qualifies at 1,016 (= median) at 45 h; P2-C (03 Immune) at 1,089 at 39 h → both very likely qualify; confirm 03 at its 48 h point (Mon 19:00) in tomorrow's run.
 
 Reading 2026-12-20: YouTube median at this snapshot ≈ 957 views/video; every video crosses ~900 within a day, so the Shorts feed is testing us steadily. 03 (carrier twist) is the strongest start → P2-C (Immune Part 2) very likely qualifies at the 48 h check (Mon 19:00). Too early to call 13:00 vs 19:00 (only one 13:00 data point). Instagram keeps ~14-21 s average watch → hooks still lose people before the twist; this week's D-stories test word-by-word captions and faster cuts (D8, 48 s).
 
@@ -57,4 +64,5 @@ Reading: skip rate ~36% on IG (first 3 s) → hook must be even faster (on-scree
 |---|---|---|
 | T1 | 13:00 Madrid (Buffer) vs 19:00 Madrid (Windsor) | running since 2026-12-17; decide by views/video at 48 h |
 | T1 note 2026-12-20 | 04 (13:00) 930 views @21 h vs 03 (19:00) 1,043 @15 h | early, one point each — keep running |
+| T1 note 2026-12-21 | 13:00 slot: 04 1,016 @45 h, 05 840 @21 h; 19:00 slot: 02 1,161 @63 h, 03 1,089 @39 h, 01 689 @87 h | no clear winner; 19:00 has the best and the worst video → topic matters more than slot so far |
 | T2 | 01:00 Madrid (= 19:00 US Eastern) on Wed 23 and Sat 26 via Buffer | planned |
