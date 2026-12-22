@@ -88,6 +88,10 @@ Buffer asset 6b28e359e1099f1abd17d343. Posts: YouTube 6b28e36678db52723b9ae737, 
 Buffer asset 6b28e41b7cb49ea133e2402a. TikTok post 6b28e42178db52723b9b5b68. (YouTube via Windsor Tue 09:00+, Instagram via the 18:56 task.)
 Buffer scheduled count after this run: 7 of 10.
 
+## Buffer 2026-12-23 13:00 — 11_every_version_of_me.mp4 (D5, PART 1, 40 s)
+Buffer asset 6b2a34973bb9aa74b550e812. Posts: YouTube 6b2a34a1a8dc0bdb3e687c0a (title "Every version of me from the multiverse moved in 😳 #shorts", desc "Which version of you would show up? 😳 / Part 2 is coming on this channel — subscribe so you don't miss it! / #multiverse #storytime #inthisworld #plottwist #shorts"), Instagram 6b2a34a2ab866dbb53e915f1, TikTok 6b2a34a2a8dc0bdb3e687c0b (funnel captions, isAiGenerated true on IG/TikTok only).
+Buffer scheduled count after 2026-12-22 run: 7 of 10 (3 today 13:00 + TikTok today 19:00 + 3 for Wed 13:00).
+
 ## Changes 2026-12-19
 - Buffer YouTube posts for 04 (6b25943b54df89886e5dcf3a) and 05 (6b25943b3371caceac4f7fa2): description changed to hook question + "Part 2 is coming on this channel — subscribe so you don't miss it!" + 5 hashtags (04: #zombie #zombieapocalypse #storytime #plottwist #shorts; 05: #zombie #creepy #horrorstory #mystery #shorts). Titles unchanged.
 - Windsor 19:00 slot on 2026-12-20 is free: next approved story from plan.md goes there (P2-A Red Bracelet Part 2 if approved; YouTube-only, so the 18:56 Instagram task must skip it).
