@@ -142,6 +142,19 @@ def build(sid):
             if m is not None:
                 add(mus, note(440 * 2 ** (m / 12)), tt0, 0.06)
             tt0 += 0.62; i += 1
+    elif st["music"] == "mystery":
+        # slow music-box arpeggio in minor, bell-like, with a soft low pulse
+        mel = [0, 7, 12, 15, 14, 12, 7, 3, 2, 7, 11, 14, 12, 7, 3, None]
+        tt0 = 0.4; i = 0
+        while tt0 < total - 3:
+            m = mel[i % len(mel)]
+            if m is not None:
+                y = note(659.25 * 2 ** (m / 12) / 2, 1.4)
+                add(mus, y * np.exp(-tt(1.4)[:len(y)] / 0.5), tt0, 0.05)
+            if i % 8 == 0:
+                d = tt(1.2)
+                add(mus, np.sin(2 * np.pi * 55 * d) * np.exp(-d / 0.5) * np.minimum(d / 0.02, 1), tt0, 0.12)
+            tt0 += 0.38; i += 1
     elif st["music"] in ("light", "sneaky"):
         # plucked melody: "light" = bright major pentatonic, "sneaky" = minor pizzicato tiptoe
         if st["music"] == "light":

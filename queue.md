@@ -12,17 +12,25 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 3 | 03_immune.mp4 | Zombies won't attack me. There's a catch... 🧟‍♂️ #shorts | 2026-12-19 09:22 | 2026-12-19 19:00 Madrid (Windsor 19:00 slot) | fDjT_A-OR7k |
 | 6 | 06_red_bracelet_part2.mp4 | Red Bracelet Part 2: my brother is one of them 🔴 #shorts | 2026-12-20 09:40 | 2026-12-20 19:00 Madrid (Windsor) — **PART 2, YouTube only: Instagram 18:56 task must SKIP** | 6RCjmIQ4Hho |
 | 8 | 08_what_they_think_part2.mp4 | I hear zombie thoughts, Part 2: Dad came back 🥺 #shorts | 2026-12-21 09:20 | 2026-12-21 19:00 Madrid (Windsor) — **PART 2, YouTube only: Instagram 18:56 task must SKIP** | y6kv4M5JmE4 |
+| 10 | 10_spoil_it_you_vanish.mp4 | Spoil Avengers: Doomsday and you vanish at midnight 😶 #shorts | 2026-12-22 09:25 | 2026-12-22 19:00 Madrid (Windsor) — **PART 1: Instagram 18:56 task SHOULD post it** (caption below) | W5P5IlU6TkI |
 
 ## Approved, pending (upload in this order, one per day)
 
 | File | Story | Part | Slot | Status |
 |---|---|---|---|---|
-| 09_doomsday_in_60_seconds.mp4 | D3 Doomsday in 60 Seconds (47 s) | standalone | Tue 22 13:00 Buffer (YT + IG + TikTok) | RENDERED 2026-12-21, scheduled in Buffer (see below) |
-| 10_spoil_it_you_vanish.mp4 | D1 Spoil It, You Vanish (46 s) | **Part 1** (IG 18:56 task SHOULD post it) | Tue 22 19:00 Windsor YouTube; TikTok already scheduled in Buffer for 19:00 | RENDERED 2026-12-21; Windsor YouTube upload Tue 22 after 09:00 (quota) |
-| (to render) | D5 Every Version of Me Moved In | Part 1 | Wed 23 13:00 Buffer (YT + IG + TikTok) | approved |
-| (to render) | D1-P2 Spoil It, You Vanish Part 2 | Part 2 — YouTube only | Wed 23 19:00 Windsor | approved |
+| 11_every_version_of_me.mp4 | D5 Every Version of Me Moved In (~39 s) | **Part 1** | Wed 23 13:00 Buffer (YT + IG + TikTok) | RENDERED + SCHEDULED 2026-12-22 (see Buffer section) |
+| 12_spoil_it_part2.mp4 | D1-P2 Spoil It, You Vanish Part 2 (~27 s) | Part 2 — YouTube only (IG 18:56 task must SKIP) | Wed 23 19:00 Windsor | RENDERED 2026-12-22; Windsor upload Wed 23 after 09:00 |
+| (to render) | N3 Santa Skips Our House | standalone | Thu 24 13:00 Buffer (YT + IG + TikTok) | approved |
+| (to render) | D2 Everybody Went Except Me | standalone (trend: "In my hood / in this town… except me") | Thu 24 19:00 Windsor YT; IG via 18:56 task; TikTok via Buffer 19:00 | approved — moved up from Sat 26 on 2026-12-22 (trend timing) |
+| (to render) | D7 Surviving a Packed Doomsday Screening | standalone | Fri 25 13:00 Buffer | approved |
+| (to render) | P2-C Immune Part 2 | Part 2 — YouTube only | Fri 25 19:00 Windsor | approved, QUALIFIED (03: 1,319 views > median 1,118) |
+| (to render) | N1 Four Wishes | standalone | Sat 26 13:00 Buffer | approved (moved from next week to fill D2's old slot) |
+| (to render) | P2-D Lottery Part 2 | Part 2 — YouTube only | Sat 26 19:00 Windsor | approved, QUALIFIED (04: 1,151 > median) |
+| — | P2-E 3:33 Part 2 | Part 2 | not this week | NOT qualified (05: 845 < median 1,118 at ~45 h) |
 
-Upload metadata for 10 (D1, Windsor, Tue 22 19:00 Madrid, category 24, not for kids, no AI label): title "Spoil Avengers: Doomsday and you vanish at midnight 😶 #shorts"; description "Would you have nodded? 😶 / Part 2 is coming on this channel — subscribe so you don't miss it! / #avengersdoomsday #storytime #inthistown #plottwist #shorts"; tags avengers doomsday, in this town, storytime, no spoilers, animated story.
+Upload metadata for 12 (D1-P2, Windsor, Wed 23 19:00 Madrid, category 24, not for kids, no AI label): title "Spoil Doomsday and vanish, Part 2: his sign said BEHIND 😨 #shorts" (hook-first Part 2 packaging, tuned from the plan title); description "What would you do? 😨 / Part 2 of \"Spoil Avengers: Doomsday and you vanish at midnight\". Part 1 is on the channel. Comment BEHIND for Part 3! / #avengersdoomsday #storytime #mystery #plottwist #shorts"; tags avengers doomsday, in this town, mystery story, storytime, part 2.
+
+(done) Upload metadata for 10 (D1, Windsor, Tue 22 19:00 Madrid, category 24, not for kids, no AI label): title "Spoil Avengers: Doomsday and you vanish at midnight 😶 #shorts"; description "Would you have nodded? 😶 / Part 2 is coming on this channel — subscribe so you don't miss it! / #avengersdoomsday #storytime #inthistown #plottwist #shorts"; tags avengers doomsday, in this town, storytime, no spoilers, animated story.
 
 (done) Upload metadata for 08 (from plan.md P2-B): title "I hear zombie thoughts, Part 2: Dad came back 🥺 #shorts"; description "Would you open the gate? 🥺🧟 / Part 2 of "I can hear what zombies are thinking". Part 1 is on the channel — subscribe for the ending! / #zombie #sadstory #storytime #zombieapocalypse #shorts"; tags zombie story, sad story, animated story, storytime.
 
@@ -99,3 +107,11 @@ Buffer scheduled count after this run: 7 of 10.
 | 2026-12-21 09:25 | 03 immune (~39 h) | 1,089 | 550 (reach 446) | 0 |
 | 2026-12-21 09:25 | 05 333 (~21 h) | 840 | 136 (reach 127) | 0 |
 | 2026-12-21 09:25 | 06 red_bracelet_part2 (~14 h, YT only) | 201 | – | – |
+| 2026-12-22 09:30 | 01 the_red_bracelet (~111 h) | 689 (84% viewed) | 184 | 0 |
+| 2026-12-22 09:30 | 02 what_they_think (~87 h) | 1,162 (82% viewed, +9 subs) | 144 | 0 |
+| 2026-12-22 09:30 | 04 the_lottery (~69 h) | 1,151 (52% viewed) | 155 | 0 |
+| 2026-12-22 09:30 | 03 immune (~63 h) | 1,319 (82% viewed) | 551 (reach 446) | 0 |
+| 2026-12-22 09:30 | 05 333 (~45 h) | 845 | 145 | 0 |
+| 2026-12-22 09:30 | 06 red_bracelet_part2 (~38 h, YT only) | 297 | – | – |
+| 2026-12-22 09:30 | 07 doom_thousands_of_starks (~21 h) | 1,084 | 157 (reach 134, skip 50%) | 0 |
+| 2026-12-22 09:30 | 08 what_they_think_part2 (~14 h, YT only) | 862 | – | – |

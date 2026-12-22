@@ -82,3 +82,39 @@ STORIES2.update({
   sfx=[("hiss", "hook", 0, 2.6), ("sting", "trick", 1, 0.0), ("tick", "window", 0, 0.0), ("heartbeat", "window", 1, 0.0), ("sting", "gone", 1, 0.0)],
  ),
 })
+
+# Week 2, Wed 23 (plan.md D5, D1-P2). Narration matches plan.md word for word.
+STORIES2.update({
+ "d5": dict(
+  title="MULTIVERSE", voice="am_fenrir", music="mystery", speed=1.08, caps="word", part1=True,
+  hook="EVERY VERSION OF ME MOVED IN", hook_sub="IN THIS WORLD...", banner_col=(200, 150, 255),
+  end_q="Which version of you would show up?",
+  scenes=[
+   ("hook",     ["In this world, every time the multiverse cracks, another version of you moves into your house."]),
+   ("sky",      ["Last week, the sky over our town split open like glass."]),
+   ("knock",    ["That night, someone knocked. It was me. Older. With a scar and a robot arm."]),
+   ("warning",  ["He said, I'm from a world where we lost. Don't make my mistakes."]),
+   ("more",     ["The next night, another me arrived. Then another. A rich one. A cowboy one.", "One who was a cat, somehow."]),
+   ("bathroom", ["Soon there were eleven of me fighting over the bathroom."]),
+   ("whisper",  ["Then the older me pulled me aside and whispered, count again."]),
+   ("count",    ["I counted. Eleven versions, plus me. Twelve chairs at dinner.", "But only eleven shadows."]),
+  ],
+  sfx=[("crack", "hook", 0, 1.2), ("crack", "sky", 0, 1.0), ("knock", "knock", 0, 0.0), ("sting", "knock", 0, 1.3),
+       ("steps", "bathroom", 0, 0.0), ("hiss", "whisper", 0, 1.8), ("heartbeat", "count", 0, 1.0), ("sting", "count", 1, 0.3)],
+ ),
+ "d1p2": dict(
+  title="BEHIND", voice="am_puck", music="dark", speed=1.1, caps="word",
+  hook="HIS SIGN WAS ON MY DOORSTEP", hook_sub="SPOIL IT, YOU VANISH · PART 2", banner_col=(150, 225, 255),
+  end_q="Part 3? Comment BEHIND", end_sub="WHAT WOULD YOU DO?",
+  scenes=[
+   ("hook",    ["Part two. Leo vanished at midnight, holding a sign.", "The next morning, the sign was on my doorstep."]),
+   ("sign",    ["It said one word. Behind."]),
+   ("school",  ["At school, nobody remembered Leo. His desk was gone. His name was gone."]),
+   ("max",     ["Only Max remembered. And Max looked terrified."]),
+   ("confess", ["He said, Leo didn't spoil anything. I did. I asked the question."]),
+   ("behind",  ["Then Max went pale, and pointed over my shoulder.", "Behind."]),
+  ],
+  sfx=[("sting", "hook", 1, 0.2), ("sting", "sign", 0, 1.2), ("heartbeat", "max", 0, 0.0), ("hiss", "confess", 0, 0.5),
+       ("heartbeat", "behind", 0, 0.0), ("sting", "behind", 1, 0.0)],
+ ),
+})

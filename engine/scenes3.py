@@ -478,3 +478,6 @@ SCENE_FN3 = {
     "d3": dict(hook=e_hook, release=e_release, doom=e_doom, crossover=e_crossover, part=e_part, critics=e_critics, dune=e_dune),
     "d1": dict(hook=f_hook, leo=f_leo, bribes=f_bribes, trick=f_trick, silence=f_silence, window=f_window, gone=f_gone),
 }
+
+from scenes4 import SCENE_FN4
+SCENE_FN3.update(SCENE_FN4)

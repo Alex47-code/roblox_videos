@@ -50,7 +50,14 @@ Last full research: 2026-12-19. Next weekly re-check: 2026-12-26.
 | 2026-12-21 09:25 | 06 Red Bracelet Part 2 (YT only) | YouTube | 201 @ ~14 h | | | Part 2 starts at ~1/4 of a Part 1's first-day views |
 | 2026-12-21 09:25 | 01 / 02 / 04 / 03 / 05 | Instagram | 184 / 144 / 155 / 550 / 136 | 21.0 / 14.6 / 13.1 / 15.3 / 11.6 s | 38 / 42 / 41 / 35 / 45 % | 03 broke out on IG (reach 446 vs ~130): lowest skip rate (35%) |
 | 2026-12-21 09:25 | all TikTok posts | TikTok | 0 | | | still 0 views / 0 reach on every post, including those of 12-20 |
+| 2026-12-22 09:30 | 01 / 02 / 04 / 03 / 05 | YouTube | 689 / 1,162 / 1,151 / 1,319 / 845 | 01 84% · 02 82% · 03 82% · 04 52% (Windsor avg_view_percentage) | | 03 kept growing (+21% day 3); 04 +13%; 02 earned 9 subs |
+| 2026-12-22 09:30 | 07 D8 Doom/Starks (13:00, ~21 h) | YouTube | 1,084 | n/a yet | | normal Part-1 pace |
+| 2026-12-22 09:30 | 08 P2-B (Part 2, hook-first title, ~14 h) | YouTube | 862 | | | vs 06 P2-A 201 @14 h / 297 @38 h → hook-first Part 2 title ≈ 4x |
+| 2026-12-22 09:30 | 07 D8 | Instagram | 157 | 16.8 s | 50% | highest skip rate so far: "SPOILER WARNING" opener is a warning, not a hook |
+| 2026-12-22 09:30 | all TikTok posts (11) | TikTok | 0 | | | still 0 views / 0 reach |
 Channel: 3 YouTube subscribers (12-19); IG followers 0; TikTok followers 0.
+
+Reading 2026-12-22: (1) Part 2 packaging works: 08 (title "I hear zombie thoughts, Part 2: Dad came back") reached 862 in 14 h vs 297 in 38 h for 06 ("Red Bracelet Part 2: …"). Keep: series hook phrase + "Part 2:" + new hook. (2) YouTube retention is high (82-84%) on the emotional/twist zombie stories and low (52%) on 04 Lottery, which also has the slowest growth → twist must be promised in line 1. (3) IG skip rate is worst (50%) on D8, which opened with a plain "SPOILER WARNING" card → the first frame must state the hook itself, never a disclaimer; put warnings in the caption/second line. (4) Channel median of Part 1s/standalones (01-05 + D8) = 1,118. 13:00 vs 19:00 still no clear winner (13:00: 1,151 / 845 / 1,084; 19:00: 689 / 1,162 / 1,319).
 
 Reading 2026-12-21: YouTube views PLATEAU after day 1: each Part 1 gets ~850-1,150 in its first ~20 h and then adds only ~5-15%. That is the Shorts "test pool" without a breakout: the hook/retention is not strong enough to be pushed to a wider audience. Best retention: 02 (40 s, 76% viewed) vs 01 (49 s, 57%) → shorter and emotional wins; keep D-stories at 45-50 s and aim for ~40 s where the script allows. Skip rate on IG correlates with reach (03: 35% skip → 3.5x reach; 05: 45% skip → lowest avg watch). → First-second hook matters most: frame 1 must show the rule/twist as text AND a character in danger or a striking image, not a scene setting. Part 2s get far less reach (06: 201 views @14 h) → Part 2 titles should work standalone (hook first, "Part 2" after), and the first line of the narration must restate the premise in ≤ 8 words.
 Channel median (01-05, 2026-12-21): 1,016. P2-D (04 Lottery) qualifies at 1,016 (= median) at 45 h; P2-C (03 Immune) at 1,089 at 39 h → both very likely qualify; confirm 03 at its 48 h point (Mon 19:00) in tomorrow's run.
@@ -65,4 +72,5 @@ Reading: skip rate ~36% on IG (first 3 s) → hook must be even faster (on-scree
 | T1 | 13:00 Madrid (Buffer) vs 19:00 Madrid (Windsor) | running since 2026-12-17; decide by views/video at 48 h |
 | T1 note 2026-12-20 | 04 (13:00) 930 views @21 h vs 03 (19:00) 1,043 @15 h | early, one point each — keep running |
 | T1 note 2026-12-21 | 13:00 slot: 04 1,016 @45 h, 05 840 @21 h; 19:00 slot: 02 1,161 @63 h, 03 1,089 @39 h, 01 689 @87 h | no clear winner; 19:00 has the best and the worst video → topic matters more than slot so far |
-| T2 | 01:00 Madrid (= 19:00 US Eastern) on Wed 23 and Sat 26 via Buffer | planned |
+| T1 note 2026-12-22 | 13:00: 04 1,151 @69 h, 05 845 @45 h, D8 1,084 @21 h; 19:00: 02 1,162 @87 h, 03 1,319 @63 h, 01 689 @111 h | still tied; topic dominates |
+| T2 | 01:00 Madrid (= 19:00 US Eastern) via Buffer | postponed: this week's 2/day slots are full with approved stories; run in week of Dec 28 by moving one 13:00 story to 01:00 |

@@ -259,6 +259,14 @@ Update 2026-12-21 09:35:
 - D1 → 10_spoil_it_you_vanish.mp4 (46 s), TikTok scheduled in Buffer Tue 22 19:00; YouTube via Windsor on Tue after 09:00; IG via the 18:56 task.
 - Next to render: D5 (Wed 13:00), D1-P2 (Wed 19:00).
 - Conditional Part 2s: P2-D (Lottery) qualifies (1,016 = median at 45 h). P2-C (Immune) 1,089 at 39 h, confirm Tue.
+Update 2026-12-22 09:45:
+- D1 → uploaded via Windsor (W5P5IlU6TkI), publishes Tue 22 19:00 (YT); IG via 18:56 task; TikTok already in Buffer.
+- D5 → 11_every_version_of_me.mp4 rendered, scheduled in Buffer Wed 23 13:00 (YT + IG + TikTok).
+- D1-P2 → 12_spoil_it_part2.mp4 rendered; Windsor upload Wed 23 after 09:00 for 19:00 (YT only).
+- Part 2 qualification at 48 h (median of Part 1s/standalones 01-05 + D8 = 1,118): P2-C Immune QUALIFIES (1,319), P2-D Lottery QUALIFIES (1,151), P2-E 3:33 does NOT (845) → held for a later week.
+- Calendar change (timing only, per trend): "In my hood / In this town, everybody… except me" animated-story format is fresh again (virlo: "In my hood everybody hair not done", first seen Dec 12, 1 → 216 creators in a week; SocialPilot Dec 15 lists the "In My Hood" animated story as new). D2 is exactly this format → moved from Sat 26 13:00 to Thu 24 19:00.
+  New rest of week: Thu 24 13:00 N3 Santa | 19:00 D2 · Fri 25 13:00 D7 | 19:00 P2-C Immune Part 2 · Sat 26 13:00 N1 Four Wishes | 19:00 P2-D Lottery Part 2 · Sun 27 13:00 Zombie World compilation (regularVideo) | 19:00 T1 if approved, else N6 Floor 13.
+- Next to render (Wed run): N3 (Thu 13:00) and D2 (Thu 19:00).
 
 ## D1 — Spoil It, You Vanish (Part 1)  [x] approved
 - Part 1 (all platforms). Voice am_puck, music dark-comedy, palette school daylight → night street.
