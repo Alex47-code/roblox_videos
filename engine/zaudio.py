@@ -103,8 +103,38 @@ def tick(n=6):
         add(out, np.sin(2 * np.pi * 2000 * t) * np.exp(-t / 0.008), i * 0.5)
     return out
 
+def bells(n=10, gap=0.16):
+    out = np.zeros(int((n * gap + 1.2) * SR))
+    for i in range(n):
+        t = tt(0.9)
+        f = 2350 * (1.0 if i % 2 == 0 else 1.122)
+        y = (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * f * 2.76 * t)) * np.exp(-t / 0.18)
+        y += rng.standard_normal(len(t)) * np.exp(-t / 0.02) * 0.3
+        add(out, y, i * gap + rng.uniform(0, 0.03), 0.5)
+    return out
+
+def paper():
+    t = tt(0.7)
+    y = rng.standard_normal(len(t)); y = y - lowpass(y, 4)
+    return y * (0.5 + 0.5 * np.abs(np.sin(2 * np.pi * 7 * t))) * np.sin(np.pi * t / 0.7)
+
+def doorbell():
+    out = np.zeros(int(2.4 * SR))
+    for i, f in enumerate((659.25, 523.25)):
+        t = tt(1.6)
+        add(out, (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * f * 3 * t)) * np.exp(-t / 0.6), i * 0.55)
+    return out
+
+def cheer():
+    t = tt(2.2)
+    y = lowpass(rng.standard_normal(len(t)), 3) * 0.6
+    f = 900 + 300 * np.sin(2 * np.pi * 1.5 * t)
+    y += 0.35 * np.sin(2 * np.pi * np.cumsum(f) / SR)
+    return y * np.minimum(t / 0.05, 1) * np.exp(-t / 1.0)
+
 SFX = dict(groan=(groan, 0.35), crack=(crack, 0.6), heartbeat=(heartbeat, 0.7), sting=(sting, 0.55), knock=(knock, 0.6),
-           cough=(cough, 0.5), creak=(creak, 0.25), hiss=(hiss, 0.2), steps=(steps, 0.3), birds=(birds, 1.0), tick=(tick, 0.25))
+           cough=(cough, 0.5), creak=(creak, 0.25), hiss=(hiss, 0.2), steps=(steps, 0.3), birds=(birds, 1.0), tick=(tick, 0.25),
+           bells=(bells, 0.35), paper=(paper, 0.3), doorbell=(doorbell, 0.5), cheer=(cheer, 0.3))
 
 def note(freq, dur=2.5):
     t = tt(dur)
@@ -128,8 +158,8 @@ def build(sid):
     t = np.arange(N) / SR
     # dark drone + wind for all
     pad = np.zeros(N)
-    root = 55 if st["music"] == "sad" else 49
-    for mult, amp in ((1, 1.0), (1.5, 0.5), (2, 0.5), (2.38 if st["music"] == "sad" else 2.12, 0.3)):
+    root = 55 if st["music"] in ("sad", "warm") else 49
+    for mult, amp in ((1, 1.0), (1.5, 0.5), (2, 0.5), (2.38 if st["music"] == "sad" else (2.52 if st["music"] == "warm" else 2.12), 0.3)):
         f = root * mult
         pad += amp * np.sin(2 * np.pi * f * t + np.sin(2 * np.pi * 0.07 * t) * 2) * (0.75 + 0.25 * np.sin(2 * np.pi * 0.11 * t + f))
     wind = lowpass(rng.standard_normal(N), 400) * 6 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.05 * t))
@@ -155,6 +185,25 @@ def build(sid):
                 d = tt(1.2)
                 add(mus, np.sin(2 * np.pi * 55 * d) * np.exp(-d / 0.5) * np.minimum(d / 0.02, 1), tt0, 0.12)
             tt0 += 0.38; i += 1
+    elif st["music"] == "warm":
+        # gentle major celesta waltz (original), soft sleigh shaker, warm low pad
+        mel = [7, 4, 0, 4, 7, 12, 11, 7, 9, 5, 2, 5, 9, 14, 12, None, 7, 4, 0, 4, 7, 12, 14, 12, 11, 7, 2, 5, 4, 0, None, None]
+        bass = [0, None, None, 5, None, None, 7, None, None, 0, None, None]
+        tt0 = 0.35; i = 0
+        while tt0 < total - 3:
+            m = mel[i % len(mel)]
+            if m is not None:
+                y = note(523.25 * 2 ** (m / 12), 1.0)
+                add(mus, y * np.exp(-tt(1.0)[:len(y)] / 0.35), tt0, 0.045)
+            b = bass[i % len(bass)]
+            if b is not None:
+                d = tt(1.2); f = 130.81 * 2 ** (b / 12) / 2
+                add(mus, np.sin(2 * np.pi * f * d) * np.exp(-d / 0.5) * np.minimum(d / 0.02, 1), tt0, 0.10)
+            if i % 3 != 0:
+                m2 = int(0.05 * SR)
+                y2 = rng.standard_normal(m2); y2 = y2 - lowpass(y2, 3)
+                add(mus, y2 * np.exp(-np.arange(m2) / (0.01 * SR)), tt0, 0.03)
+            tt0 += 0.34; i += 1
     elif st["music"] in ("light", "sneaky"):
         # plucked melody: "light" = bright major pentatonic, "sneaky" = minor pizzicato tiptoe
         if st["music"] == "light":

@@ -118,3 +118,41 @@ STORIES2.update({
        ("heartbeat", "behind", 0, 0.0), ("sting", "behind", 1, 0.0)],
  ),
 })
+
+# Week 2, Thu 24 (plan.md N3, D2). Narration matches plan.md word for word.
+STORIES2.update({
+ "n3": dict(
+  title="SANTA", voice="af_sky", music="warm", speed=1.06,
+  hook="Santa skips ONE house on our street. Ours.", hook_sub="EVERY CHRISTMAS...", banner_col=(255, 235, 140),
+  end_q="Who would you want at your door?", end_sub="TELL ME BELOW",
+  scenes=[
+   ("hook",    ["Every Christmas, Santa visits every house on our street.", "Except ours."]),
+   ("letters", ["Every year, my little sister writes him a letter. Every year, nothing."]),
+   ("stayup",  ["This year, I stayed up to catch him. At midnight, I heard bells on the roof."]),
+   ("chimney", ["I climbed out the window just in time to see him look down our chimney, smile,", "and fly away."]),
+   ("letter",  ["He left an envelope on the roof. It said:"]),
+   ("note",    ["Your dad asked me to skip your house this year.", "He wanted to bring your presents himself. He just needed a little more time to get home."]),
+   ("dad",     ["Dad has been working on a ship on the other side of the world for two years."]),
+   ("door",    ["Then, downstairs, the doorbell rang.", "And my sister screamed louder than I've ever heard her."]),
+  ],
+  sfx=[("bells", "hook", 0, 0.4), ("tick", "stayup", 0, 0.0), ("bells", "stayup", 0, 2.6), ("bells", "chimney", 1, 0.0),
+       ("paper", "letter", 0, 0.6), ("doorbell", "door", 0, 1.2), ("cheer", "door", 1, 0.9)],
+ ),
+ "d2": dict(
+  title="EXCEPT ME", voice="am_michael", music="light", speed=1.0, caps="word",
+  hook="EVERYBODY SAW IT. EXCEPT ME.", hook_sub="IN THIS TOWN...", banner_col=(255, 225, 90),
+  end_q="Watch it or keep sorting socks?", end_sub="TELL ME BELOW",
+  scenes=[
+   ("hook",    ["In this town, everybody went to see Avengers: Doomsday this weekend.", "Except me."]),
+   ("family",  ["My mom went. My dad went. My grandma went twice."]),
+   ("dog",     ["My dog went. I still don't know how."]),
+   ("cinema",  ["The cinema sold out so hard, they sold tickets to the parking lot.", "People watched it through the window."]),
+   ("mayor",   ["The mayor closed City Hall for two days."]),
+   ("teacher", ["My teacher cancelled homework because, quote, I need time to process."]),
+   ("socks",   ["Me? I stayed home and sorted my socks. By color. Then by mood."]),
+   ("whisper", ["Now when I walk down the street, people stop, look at me, and whisper,", "he doesn't know."]),
+   ("know",    ["Know what? What happened? Somebody tell me.", "Actually, no. Don't."]),
+  ],
+  sfx=[("sting", "hook", 1, 0.0), ("steps", "family", 0, 0.0), ("tick", "mayor", 0, 0.3), ("hiss", "whisper", 1, 0.0), ("sting", "know", 1, 0.0)],
+ ),
+})

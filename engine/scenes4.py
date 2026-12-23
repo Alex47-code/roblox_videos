@@ -469,3 +469,6 @@ SCENE_FN4 = {
     "d5": dict(hook=g_hook, sky=g_sky, knock=g_knock, warning=g_warning, more=g_more, bathroom=g_bathroom, whisper=g_whisper, count=g_count),
     "d1p2": dict(hook=h_hook, sign=h_sign, school=h_school, max=h_max, confess=h_confess, behind=h_behind),
 }
+
+from scenes5 import SCENE_FN5
+SCENE_FN4.update(SCENE_FN5)
