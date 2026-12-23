@@ -267,6 +267,13 @@ Update 2026-12-22 09:45:
 - Calendar change (timing only, per trend): "In my hood / In this town, everybody… except me" animated-story format is fresh again (virlo: "In my hood everybody hair not done", first seen Dec 12, 1 → 216 creators in a week; SocialPilot Dec 15 lists the "In My Hood" animated story as new). D2 is exactly this format → moved from Sat 26 13:00 to Thu 24 19:00.
   New rest of week: Thu 24 13:00 N3 Santa | 19:00 D2 · Fri 25 13:00 D7 | 19:00 P2-C Immune Part 2 · Sat 26 13:00 N1 Four Wishes | 19:00 P2-D Lottery Part 2 · Sun 27 13:00 Zombie World compilation (regularVideo) | 19:00 T1 if approved, else N6 Floor 13.
 - Next to render (Wed run): N3 (Thu 13:00) and D2 (Thu 19:00).
+Update 2026-12-23 09:40:
+- D1-P2 → uploaded via Windsor (DSXgzkE60mc), publishes Wed 23 19:00 (YouTube only).
+- N3 → 13_santa_skips_our_house.mp4 (44 s, warm music, chunk captions, snowy palette), scheduled in Buffer Thu 24 13:00 (YT + IG + TikTok).
+- D2 → 14_everybody_went_except_me.mp4 (49 s, deadpan, word captions, sunny palette) rendered; TikTok scheduled in Buffer Thu 24 19:00; YouTube via Windsor Thu after 09:00; IG via 18:56 task.
+- Next to render (Thu run): D7 (Fri 13:00) and P2-C Immune Part 2 (Fri 19:00).
+- Approved & unpublished after this run: D7, P2-C, N1, P2-D, N6, N2, N4, N5, N7, N8, N9 (+ compilation) → no new plan needed before Sunday 27.
+- T1 still waiting for Alejandro's ok (reminded 2026-12-23; trend now +3,300% on virlo).
 
 ## D1 — Spoil It, You Vanish (Part 1)  [x] approved
 - Part 1 (all platforms). Voice am_puck, music dark-comedy, palette school daylight → night street.
