@@ -14,7 +14,7 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 8 | 08_what_they_think_part2.mp4 | I hear zombie thoughts, Part 2: Dad came back 🥺 #shorts | 2026-12-21 09:20 | 2026-12-21 19:00 Madrid (Windsor) — **PART 2, YouTube only: Instagram 18:56 task must SKIP** | y6kv4M5JmE4 |
 | 10 | 10_spoil_it_you_vanish.mp4 | Spoil Avengers: Doomsday and you vanish at midnight 😶 #shorts | 2026-12-22 09:25 | 2026-12-22 19:00 Madrid (Windsor) — **PART 1: Instagram 18:56 task SHOULD post it** (caption below) | W5P5IlU6TkI |
 | 12 | 12_spoil_it_part2.mp4 | Spoil Doomsday and vanish, Part 2: his sign said BEHIND 😨 #shorts | 2026-12-23 09:20 | 2026-12-23 19:00 Madrid (Windsor) — **PART 2, YouTube only: Instagram 18:56 task must SKIP** | DSXgzkE60mc |
-| 14 | 14_everybody_went_except_me.mp4 | In this town, everybody saw Doomsday except me 🧦 #shorts | 2026-12-24 09:20 | 2026-12-24 19:00 Madrid (Windsor) — **STANDALONE: Instagram 18:56 task SHOULD post it** (caption below); TikTok via Buffer 19:00 | FtbW_Yjgsfw |
+| 14 | 14_everybody_went_except_me.mp4 | In this town, everybody saw Doomsday except me 🧦 #shorts | 2026-12-24 09:20 | 2026-12-24 19:00 Madrid (Windsor) — STANDALONE: Instagram POSTED 2026-12-24 (media 18093356804694952); TikTok via Buffer 19:00 | FtbW_Yjgsfw |
 
 ## Approved, pending (upload in this order, one per day)
 
@@ -66,6 +66,7 @@ _(none)_
 - 02_what_they_think.mp4: posted 2026-12-18 ~19:00 Madrid, media id 18134051836884234
 - 03_immune.mp4: posted 2026-12-19 ~19:00 Madrid, media id 17949535950383932
 - 10_spoil_it_you_vanish.mp4 (Part 1): posted 2026-12-22 ~18:57 Madrid, media id 17915931633311164
+- 14_everybody_went_except_me.mp4 (standalone): posted 2026-12-24 ~18:58 Madrid, media id 18093356804694952
 
 ## TikTok
 
