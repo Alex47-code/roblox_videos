@@ -61,7 +61,14 @@ Last full research: 2026-12-19. Next weekly re-check: 2026-12-26.
 | 2026-12-23 09:30 | 06 P2-A (YT only) | YouTube | 341 | 67 s avg (148% viewed) | | Part 2 loops are rewatched; reach still low |
 | 2026-12-23 09:30 | 09 D3 | Instagram | 169 (reach 154) | 12.5 s | | normal IG level |
 | 2026-12-23 09:30 | all TikTok posts (13) | TikTok | 0 | | | still 0 views / 0 reach |
+| 2026-12-24 09:30 | 10 D1 Spoil It (Part 1, 19:00, ~38 h) | YouTube | 326 | | | confirmed flop at the 48 h check (median 1,152) → no Part 3 |
+| 2026-12-24 09:30 | 12 D1-P2 (19:00, ~14 h, YT only) | YouTube | 67 | | | lowest start yet; Part 2 of a flopped Part 1 inherits no audience |
+| 2026-12-24 09:30 | 11 D5 Every Version (Part 1, 13:00, ~21 h) | YouTube / IG | 862 / 118 | IG 14.4 s | | normal 13:00 start, a bit below the D-stories |
+| 2026-12-24 09:30 | 07 D8 | YouTube | 1,224 | 102% viewed | | best-performing D-story; still growing slowly |
+| 2026-12-24 09:30 | all TikTok posts (15) | TikTok | 0 | | | still 0 views / 0 reach — platform blocked until Alejandro checks the app |
 Channel: 3 YouTube subscribers (12-19); IG followers 0; TikTok followers 0.
+
+Reading 2026-12-24: (1) D1 confirmed as a flop (326 @ ~38 h vs median 1,152) and its Part 2 started at 67 → a weak Part 1 drags its Part 2; only make Part 2s of Part 1s above median (rule already in place, confirmed). Likely cause: the title opened with a command ("Spoil Avengers…") that reads like spoiler bait; IG (19.5 s avg, best watch time) suggests the video itself holds people — the packaging failed. Avoid instruction-first titles; lead with the strange rule as a statement ("In this town, spoilers make you vanish"). (2) 19:00 slot, last four videos: 343 / 929 / 326 / 67; 13:00 last four: 1,039 / 1,224 / 1,072 / 862. Confounded (three of the 19:00 ones are Part 2s), but 13:00 has no flop yet. (3) Next test: P2-C (Part 2, YouTube only) goes out at 01:00 Madrid = 19:00 US Eastern (T2) on Christmas night; compare with 08 (the other good Part 2, 929 @ 62 h). (4) No policy notices, no warning emails, other videos normal → no volume change needed; stay at 2/day.
 
 Reading 2026-12-23: (1) D1 "Spoil Avengers: Doomsday and you vanish at midnight" stalled at 182 views in ~14 h while D3/D8 (same topic, 13:00) did ~1,050-1,200 → the topic is not the problem. Possible causes: title opens with an instruction ("Spoil…") that reads like a spoiler warning/bait, or the 19:00 slot on a crowded release week; Windsor data is cached and may lag. Watch at 48 h before concluding. Not a policy/limitation signal (other videos normal, no notices). If D1 stays far below median, D1-P2 (tonight) will also be weak; do not plan a Part 3. (2) Replays: 06 Part 2 shows 148% viewed — short loop-able endings get rewatched; keep Part 2s short (~25-30 s). (3) Median of Part 1s/standalones (01-05, D8, D3) now 1,152.
 
@@ -82,4 +89,6 @@ Reading: skip rate ~36% on IG (first 3 s) → hook must be even faster (on-scree
 | T1 note 2026-12-21 | 13:00 slot: 04 1,016 @45 h, 05 840 @21 h; 19:00 slot: 02 1,161 @63 h, 03 1,089 @39 h, 01 689 @87 h | no clear winner; 19:00 has the best and the worst video → topic matters more than slot so far |
 | T1 note 2026-12-22 | 13:00: 04 1,151 @69 h, 05 845 @45 h, D8 1,084 @21 h; 19:00: 02 1,162 @87 h, 03 1,319 @63 h, 01 689 @111 h | still tied; topic dominates |
 | T1 note 2026-12-23 | 13:00: 04 1,152, 05 1,039, D8 1,198, D3 1,049 @21 h; 19:00: 02 1,163, 03 1,322, 01 691, D1 182 @14 h | 13:00 now slightly ahead on consistency (no flop yet); 19:00 has the best (03) and the two worst. Keep testing |
+| T1 note 2026-12-24 | 13:00: 04 1,152, 05 1,039, D8 1,224, D3 1,072, D5 862 @21 h; 19:00: 02 1,163, 03 1,323, 01 691, D1 326 @38 h, 06 343, 08 929, D1-P2 67 @14 h | 13:00 more consistent; 19:00 holds both the best (03) and the worst; Part 2s weigh 19:00 down |
+| T2 start 2026-12-24 | P2-C (Part 2) via Windsor publish_at Sat 26 01:00 Madrid | first 01:00 data point; compare at 48 h with 08 (Part 2, 19:00) |
 | T2 | 01:00 Madrid (= 19:00 US Eastern) via Buffer | postponed: this week's 2/day slots are full with approved stories; run in week of Dec 28 by moving one 13:00 story to 01:00 |
