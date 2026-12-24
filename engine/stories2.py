@@ -156,3 +156,37 @@ STORIES2.update({
   sfx=[("sting", "hook", 1, 0.0), ("steps", "family", 0, 0.0), ("tick", "mayor", 0, 0.3), ("hiss", "whisper", 1, 0.0), ("sting", "know", 1, 0.0)],
  ),
 })
+
+# Week 2, Fri 25 (plan.md D7, P2-C). Narration matches plan.md word for word.
+STORIES2.update({
+ "d7": dict(
+  title="CINEMA RULES", voice="af_bella", music="light", speed=1.08, caps="word",
+  hook="6 RULES FOR A PACKED CINEMA", hook_sub="AVENGERS: DOOMSDAY", banner_col=(255, 205, 70),
+  end_q="What's your cinema rule?", end_sub="TELL ME BELOW",
+  scenes=[
+   ("hook",  ["How to survive watching Avengers: Doomsday in a packed cinema."]),
+   ("rule1", ["Rule one. Never sit next to the guy who explains every cameo out loud."]),
+   ("rule2", ["Rule two. Bring tissues. Not for you. For the grown man next to you."]),
+   ("rule3", ["Rule three. If someone gasps behind you, do not turn around.", "You'll see their phone. And the spoiler."]),
+   ("rule4", ["Rule four. Buy double snacks. Your friends will just try one."]),
+   ("rule5", ["Rule five. Don't run out when the credits start. Real fans wait until the very end. Just in case."]),
+   ("rule6", ["And rule six. On the way out, don't say a word.", "Someone in that line hasn't seen it yet."]),
+  ],
+  sfx=[("sting", "hook", 0, 0.0), ("tick", "rule1", 0, 1.0), ("hiss", "rule3", 0, 2.0), ("sting", "rule3", 1, 0.0),
+       ("steps", "rule5", 0, 1.5), ("cheer", "rule5", 0, 4.2), ("sting", "rule6", 1, 0.0)],
+ ),
+ "p2c": dict(
+  title="IMMUNE", voice="am_puck", music="dark", speed=1.05,
+  hook="The zombies don't chase her either.", hook_sub="ZOMBIES WON'T ATTACK ME · PART 2", banner_col=(170, 220, 255),
+  end_q="Would you go to the dam?", end_sub="PART 3? COMMENT BELOW",
+  scenes=[
+   ("hook",  ["Part two of Immune. The girl at my door said the zombies don't chase her either.", "Her name was Mia."]),
+   ("walk",  ["Two carriers, staying away from everyone, means nobody else gets sick.", "So we walked north together. Where nobody lives anymore."]),
+   ("radio", ["On the tenth day, Mia found an old radio.", "A voice said, carriers, come to the dam. We have a cure."]),
+   ("smile", ["Mia smiled for the first time since I met her."]),
+   ("doubt", ["But something was wrong. The voice sounded like it was reading.", "And behind it, very quietly, someone was coughing."]),
+  ],
+  sfx=[("groan", "hook", 0, 1.0), ("steps", "walk", 1, 0.0), ("hiss", "radio", 1, 0.0), ("heartbeat", "doubt", 0, 0.5),
+       ("cough", "doubt", 1, 1.6), ("sting", "doubt", 1, 2.4)],
+ ),
+})

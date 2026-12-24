@@ -562,3 +562,6 @@ SCENE_FN5 = {
     "d2": dict(hook=q_hook, family=q_family, dog=q_dog, cinema=q_cinema, mayor=q_mayor, teacher=q_teacher, socks=q_socks,
                whisper=q_whisper, know=q_know),
 }
+
+from scenes6 import SCENE_FN6
+SCENE_FN5.update(SCENE_FN6)
