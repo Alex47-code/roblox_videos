@@ -189,3 +189,4 @@ Buffer scheduled count after 2026-12-25 run: 6 of 10 (3 Fri 13:00 + 3 Sat 13:00)
 
 ## Covers (miniaturas)
 - 2026-12-25: portadas por serie en covers/ (engine/covers.py). YouTube rechazó la miniatura de WIuboyMJ5GA: canal NO verificado (youtube.com/verify). Cuando se verifique, aplicar: 01→red_bracelet_p1, 06→red_bracelet_p2, 02→what_they_think_p1, 08→what_they_think_p2, 03→immune_p1, 16→immune_p2, 10→spoil_it_p1, 12→spoil_it_p2.
+- 2026-12-25 22:50: CANAL VERIFICADO. Miniaturas aplicadas en YouTube: 01,06 (red_bracelet p1/p2), 02,08 (what_they_think p1/p2), 03,16 (immune p1/p2), 10,12 (spoil_it p1/p2). Pendiente: 14 everybody_went_except_me (crear portada standalone) y lottery cuando se suba.
