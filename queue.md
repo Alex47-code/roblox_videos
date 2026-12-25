@@ -186,3 +186,6 @@ Buffer scheduled count after 2026-12-25 run: 6 of 10 (3 Fri 13:00 + 3 Sat 13:00)
 | 2026-12-25 09:30 | 12 spoil_it_part2 (~38 h, YT only) | 133 | – | – |
 | 2026-12-25 09:30 | 13 santa_skips_our_house (~21 h, 13:00) | **1,340** (20 likes, 1 comment) | 143 (reach 109, 18.2 s) | 0 |
 | 2026-12-25 09:30 | 14 everybody_went_except_me (~14 h, 19:00) | **131** | 142 (reach 114, 16.8 s) | 0 |
+
+## Covers (miniaturas)
+- 2026-12-25: portadas por serie en covers/ (engine/covers.py). YouTube rechazó la miniatura de WIuboyMJ5GA: canal NO verificado (youtube.com/verify). Cuando se verifique, aplicar: 01→red_bracelet_p1, 06→red_bracelet_p2, 02→what_they_think_p1, 08→what_they_think_p2, 03→immune_p1, 16→immune_p2, 10→spoil_it_p1, 12→spoil_it_p2.
