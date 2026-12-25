@@ -204,6 +204,23 @@ def build(sid):
                 y2 = rng.standard_normal(m2); y2 = y2 - lowpass(y2, 3)
                 add(mus, y2 * np.exp(-np.arange(m2) / (0.01 * SR)), tt0, 0.03)
             tt0 += 0.34; i += 1
+    elif st["music"] == "mystic":
+        # original shimmering arpeggio in a phrygian-dominant scale, soft frame-drum pulse
+        mel = [0, 4, 7, 8, 7, 4, 1, 0, None, 4, 5, 7, 10, 8, 7, None, 12, 10, 8, 7, 5, 4, 1, None]
+        drum = [1, None, 0, None, 0, 1, 0, None]
+        tt0 = 0.35; i = 0
+        while tt0 < total - 3:
+            m = mel[i % len(mel)]
+            if m is not None:
+                y = note(293.66 * 2 ** (m / 12), 1.2)
+                add(mus, y * np.exp(-tt(1.2)[:len(y)] / 0.45), tt0, 0.05)
+                y2 = note(293.66 * 2 * 2 ** (m / 12), 0.5)
+                add(mus, y2 * np.exp(-tt(0.5)[:len(y2)] / 0.15), tt0 + 0.02, 0.015)
+            dr = drum[i % len(drum)]
+            if dr is not None:
+                d = tt(0.35); f = 90 if dr else 140
+                add(mus, np.sin(2 * np.pi * f * d * (1 - 0.3 * d)) * np.exp(-d / 0.09) * np.minimum(d / 0.004, 1), tt0, 0.10 if dr else 0.05)
+            tt0 += 0.31; i += 1
     elif st["music"] in ("light", "sneaky"):
         # plucked melody: "light" = bright major pentatonic, "sneaky" = minor pizzicato tiptoe
         if st["music"] == "light":

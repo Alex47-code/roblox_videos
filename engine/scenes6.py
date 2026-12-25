@@ -459,3 +459,6 @@ SCENE_FN6 = {
     "d7": dict(hook=c_hook, rule1=c_rule1, rule2=c_rule2, rule3=c_rule3, rule4=c_rule4, rule5=c_rule5, rule6=c_rule6),
     "p2c": dict(hook=i_hook, walk=i_walk, radio=i_radio, smile=i_smile, doubt=i_doubt),
 }
+
+from scenes7 import SCENE_FN7
+SCENE_FN6.update(SCENE_FN7)

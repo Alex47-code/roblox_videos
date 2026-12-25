@@ -190,3 +190,40 @@ STORIES2.update({
        ("cough", "doubt", 1, 1.6), ("sting", "doubt", 1, 2.4)],
  ),
 })
+
+# Week 2, Sat 26 (plan.md N1, P2-D). Narration matches plan.md word for word.
+STORIES2.update({
+ "n1": dict(
+  title="FOUR WISHES", voice="am_echo", music="mystic", speed=1.08,
+  hook="A genie gave me 4 wishes. Each one got worse.", hook_sub="EVERY WISH COSTS SOMETHING", banner_col=(255, 210, 90),
+  end_q="Which wish would you make first?", end_sub="TELL ME BELOW",
+  scenes=[
+   ("hook",    ["I found a genie in my grandma's attic.", "He said, you get four wishes. But every wish costs something."]),
+   ("rich",    ["Wish one. I wished to be rich.", "The next morning I was. And suddenly, everyone wanted to be my friend."]),
+   ("famous",  ["Wish two. I wished to be famous.", "A million followers overnight. And not one person left who'd tell me the truth."]),
+   ("liked",   ["Wish three. I wished for everyone to like me.", "And they did. They agreed with everything I said, even when I was wrong."]),
+   ("lonely",  ["It was the loneliest week of my life."]),
+   ("fourth",  ["So with wish four, I wished to go back. To before I ever found the lamp."]),
+   ("smile",   ["The genie smiled. He said, funny. That's exactly what I wished for too."]),
+   ("lamp",    ["Then everything went dark. I was inside the lamp.", "And through the glass, I watched him walk downstairs, calling my grandma in my voice."]),
+  ],
+  sfx=[("sting", "hook", 0, 1.2), ("bells", "hook", 1, 0.0), ("bells", "rich", 0, 1.2), ("cheer", "rich", 1, 1.0),
+       ("tick", "famous", 1, 0.0), ("cheer", "liked", 1, 0.5), ("heartbeat", "lonely", 0, 0.0), ("hiss", "fourth", 0, 1.5),
+       ("sting", "smile", 0, 2.4), ("crack", "lamp", 0, 0.0), ("steps", "lamp", 1, 0.8), ("sting", "lamp", 1, 3.0)],
+ ),
+ "p2d": dict(
+  title="THE LOTTERY", voice="af_bella", music="dark", speed=1.08,
+  hook="The horde was a lie.", hook_sub="EVERY FULL MOON · PART 2", banner_col=(150, 240, 170),
+  end_q="Would you go back for your sister?", end_sub="PART 3? COMMENT BELOW",
+  scenes=[
+   ("hook",   ["Part two of The Lottery. The hidden town told me the truth.", "There are almost no zombies left."]),
+   ("mayor",  ["The mayor keeps the horde story alive, so nobody ever leaves.", "Every name he draws is someone who asked too many questions."]),
+   ("sister", ["Then I remembered. Next full moon, the jar gets my sister's name again."]),
+   ("climb",  ["So I walked back. At night, I climbed the wall", "and dropped a note into the jar. It said, the forest is safe."]),
+   ("square", ["In the morning, the whole town read it out loud."]),
+   ("name",   ["And the mayor smiled, and read out a new name.", "Mine."]),
+  ],
+  sfx=[("birds", "hook", 0, 0.0), ("sting", "hook", 1, 0.0), ("groan", "mayor", 0, 0.5), ("heartbeat", "sister", 0, 0.0),
+       ("steps", "climb", 0, 0.5), ("paper", "climb", 1, 0.8), ("cheer", "square", 0, 1.0), ("paper", "name", 0, 1.2), ("sting", "name", 1, 0.0)],
+ ),
+})
