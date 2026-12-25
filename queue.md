@@ -15,6 +15,7 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 10 | 10_spoil_it_you_vanish.mp4 | Spoil Avengers: Doomsday and you vanish at midnight 😶 #shorts | 2026-12-22 09:25 | 2026-12-22 19:00 Madrid (Windsor) — **PART 1: Instagram 18:56 task SHOULD post it** (caption below) | W5P5IlU6TkI |
 | 12 | 12_spoil_it_part2.mp4 | Spoil Doomsday and vanish, Part 2: his sign said BEHIND 😨 #shorts | 2026-12-23 09:20 | 2026-12-23 19:00 Madrid (Windsor) — **PART 2, YouTube only: Instagram 18:56 task must SKIP** | DSXgzkE60mc |
 | 14 | 14_everybody_went_except_me.mp4 | In this town, everybody saw Doomsday except me 🧦 #shorts | 2026-12-24 09:20 | 2026-12-24 19:00 Madrid (Windsor) — STANDALONE: Instagram POSTED 2026-12-24 (media 18093356804694952); TikTok via Buffer 19:00 | FtbW_Yjgsfw |
+| 16 | 16_immune_part2.mp4 | Zombies won't attack me, Part 2: or her 🧟‍♂️ #shorts | 2026-12-25 09:20 | **2026-12-26 01:00 Madrid** (Windsor publish_at, timing test T2) — **PART 2, YouTube only**; not at 19:00, so the 18:56 Instagram task has nothing to post on 12-25 | gtEPVHTcwAA |
 
 ## Approved, pending (upload in this order, one per day)
 
@@ -25,15 +26,19 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 13_santa_skips_our_house.mp4 | N3 Santa Skips Our House (44 s) | standalone | Thu 24 13:00 Buffer (YT + IG + TikTok) | RENDERED + SCHEDULED 2026-12-23 (see Buffer section) |
 | 14_everybody_went_except_me.mp4 | D2 Everybody Went Except Me (49 s) | standalone (trend: "In this town everybody… except me", virlo Fresh, 230 creators) | Thu 24 19:00 Windsor YT; IG via 18:56 task; TikTok via Buffer 19:00 (scheduled) | UPLOADED 2026-12-24 09:20 (FtbW_Yjgsfw) |
 | 15_cinema_rules.mp4 | D7 How to Survive a Packed Doomsday Screening (40 s) | standalone | Fri 25 13:00 Buffer (YT + IG + TikTok) | RENDERED + SCHEDULED 2026-12-24 (see Buffer section) |
-| 16_immune_part2.mp4 | P2-C Immune Part 2 (32 s, loop-length) | Part 2 — YouTube only (IG 18:56 task must SKIP) | Fri 25 Windsor upload after 09:00; slot: **01:00 Sat 26 Madrid (= 19:00 US Eastern), timing test T2** — or 19:00 Fri if Alejandro objects | RENDERED 2026-12-24 |
-| (to render) | N1 Four Wishes | standalone | Sat 26 13:00 Buffer | approved (moved from next week to fill D2's old slot) |
-| (to render) | P2-D Lottery Part 2 | Part 2 — YouTube only | Sat 26 19:00 Windsor | approved, QUALIFIED (04: 1,151 > median) |
+| 16_immune_part2.mp4 | P2-C Immune Part 2 (32 s) | Part 2 — YouTube only | Sat 26 01:00 Madrid (T2) | UPLOADED 2026-12-25 09:20 (gtEPVHTcwAA) |
+| 17_four_wishes.mp4 | N1 Four Wishes (52 s) | standalone | Sat 26 13:00 Buffer (YT + IG + TikTok) | RENDERED + SCHEDULED 2026-12-25 (see Buffer section) |
+| 18_lottery_part2.mp4 | P2-D Lottery Part 2 (36 s) | Part 2 — YouTube only (**IG 18:56 task must SKIP**) | Sat 26 19:00 Windsor (upload after 09:00) | RENDERED 2026-12-25 |
+| (to render) | Zombie World compilation (01-05, ~4 min, regularVideo) | compilation | Sun 27 13:00 Buffer (YouTube only) | approved |
+| (to render) | N6 Floor 13 | per plan.md | Sun 27 19:00 Windsor (T1 not approved) | approved |
 | — | P2-E 3:33 Part 2 | Part 2 | not this week | NOT qualified (05: 845 < median 1,118 at ~45 h) |
 
 (done 2026-12-23) Upload metadata for 12 (D1-P2, Windsor, Wed 23 19:00 Madrid, category 24, not for kids, no AI label): title "Spoil Doomsday and vanish, Part 2: his sign said BEHIND 😨 #shorts" (hook-first Part 2 packaging, tuned from the plan title); description "What would you do? 😨 / Part 2 of \"Spoil Avengers: Doomsday and you vanish at midnight\". Part 1 is on the channel. Comment BEHIND for Part 3! / #avengersdoomsday #storytime #mystery #plottwist #shorts"; tags avengers doomsday, in this town, mystery story, storytime, part 2.
 
 Upload metadata for 14 (D2, Windsor, Thu 24 19:00 Madrid, category 24, not for kids, no AI label): title "In this town, everybody saw Doomsday except me 🧦 #shorts" (format phrase first, per the fresh "In this town everybody… except me" trend; plan title was "Everyone in my town saw Avengers: Doomsday except me"); description "Should I watch it or keep sorting socks? 🧦 / More stories on this channel — subscribe! / #avengersdoomsday #comedy #inthistown #storytime #shorts"; tags avengers doomsday, in this town, deadpan comedy, storytime, animated story.
 Upload metadata for 16 (P2-C, Windsor, Fri 25, category 24, not for kids, no AI label): title "Zombies won't attack me, Part 2: or her 🧟‍♂️ #shorts" (series phrase from Part 1 + "Part 2:" + new hook, per playbook; plan title was "I'm the zombie carrier, Part 2: so is she"); description "Would you go to the dam? 🧟‍♂️ / Part 2 of \"Zombies won't attack me. There's a catch\". Part 1 is on the channel — subscribe for Part 3! / #zombie #zombieapocalypse #storytime #mystery #shorts"; tags zombie story, zombie carrier, animated story, mystery, part 2. publish_at 2026-12-26T01:00:00+01:00 (T2 test).
+
+Upload metadata for 18 (P2-D, Windsor, **Sat 26 19:00 Madrid**, category 24, not for kids, no AI label): title "Every full moon… Part 2: the horde was a lie 🌕 #shorts" (series phrase of 04 + "Part 2:" + new hook; plan title was "Every full moon… Part 2: why they keep us in"); description "Would you go back for your sister? 🌕 / Part 2 of \"Every full moon, we sacrifice one person\". Part 1 is on the channel — subscribe for Part 3! / #zombie #mystery #storytime #plottwist #shorts"; tags zombie story, mystery story, animated story, plot twist, part 2. publish_at 2026-12-26T19:00:00+01:00. **PART 2 → the Instagram 18:56 task must SKIP it on Sat 26.**
 
 **Instagram caption for the 18:56 task (Thu 24, 14_everybody_went_except_me.mp4, standalone → post it):** "Should I watch it or keep sorting socks? 🧦 In this town, everybody saw Avengers: Doomsday… except me. / More stories on YouTube (robox-stories67) 👉 link in bio / #avengersdoomsday #comedy #storytime #inthistown #reels"
 
@@ -114,6 +119,10 @@ Buffer scheduled count after 2026-12-23 run: 7 of 10 (3 for Wed 13:00 + 3 for Th
 Buffer asset 6b2cd7eae38776fb6ffd8246. Posts: YouTube 6b2cd7f6b187c1e57cab1902 (title "How to survive a packed Avengers: Doomsday screening 🍿 #shorts", desc "What's your cinema rule? 👇 / More stories on this channel — subscribe! / #avengersdoomsday #cinema #comedy #relatable #shorts"), Instagram 6b2cd7f7cf4001168b64c2ec, TikTok 6b2cd7f72880381f194446f3 (standalone funnel captions, isAiGenerated true on IG/TikTok only).
 Buffer scheduled count after 2026-12-24 run: 7 of 10 (3 Thu 13:00 + TikTok Thu 19:00 + 3 Fri 13:00).
 
+## Buffer 2026-12-26 13:00 — 17_four_wishes.mp4 (N1, standalone, 52 s)
+Buffer asset 6b2e2a15c7a957245201fa80. Posts: YouTube 6b2e2a20b153ef714d15fcab (title "A genie gave me 4 wishes. Each one got worse 🧞 #shorts", desc "Which wish would you make first? 🧞 / More stories on this channel — subscribe! / #genie #storytime #plottwist #animation #shorts"), Instagram 6b2e2a213b7750b7ea795203, TikTok 6b2e2a216a8dfd2bf7b19816 (standalone funnel captions + "And what's your wish for 2027?" trend line, isAiGenerated true on IG/TikTok only).
+Buffer scheduled count after 2026-12-25 run: 6 of 10 (3 Fri 13:00 + 3 Sat 13:00).
+
 ## Changes 2026-12-19
 - Buffer YouTube posts for 04 (6b25943b54df89886e5dcf3a) and 05 (6b25943b3371caceac4f7fa2): description changed to hook question + "Part 2 is coming on this channel — subscribe so you don't miss it!" + 5 hashtags (04: #zombie #zombieapocalypse #storytime #plottwist #shorts; 05: #zombie #creepy #horrorstory #mystery #shorts). Titles unchanged.
 - Windsor 19:00 slot on 2026-12-20 is free: next approved story from plan.md goes there (P2-A Red Bracelet Part 2 if approved; YouTube-only, so the 18:56 Instagram task must skip it).
@@ -163,3 +172,17 @@ Buffer scheduled count after 2026-12-24 run: 7 of 10 (3 Thu 13:00 + TikTok Thu 1
 | 2026-12-24 09:30 | 10 spoil_it_you_vanish (~38 h, 19:00) | **326** (well below median at the 48 h check) | 30 (reach 23, 19.5 s avg) | 0 |
 | 2026-12-24 09:30 | 11 every_version_of_me (~21 h, 13:00, Part 1) | 862 (5 likes) | 118 (reach 94, 14.4 s) | 0 |
 | 2026-12-24 09:30 | 12 spoil_it_part2 (~14 h, YT only) | **67** | – | – |
+| 2026-12-25 09:30 | 01 the_red_bracelet | 691 (84% viewed) | – | 0 |
+| 2026-12-25 09:30 | 02 what_they_think | 1,163 | – | 0 |
+| 2026-12-25 09:30 | 03 immune | 1,322 | – | 0 |
+| 2026-12-25 09:30 | 04 the_lottery | 1,152 (50% viewed) | – | 0 |
+| 2026-12-25 09:30 | 05 333 | 1,040 | – | 0 |
+| 2026-12-25 09:30 | 06 red_bracelet_part2 (YT only) | 343 (105% viewed) | – | – |
+| 2026-12-25 09:30 | 07 doom_thousands_of_starks | 1,231 (99% viewed) | 157 | 0 |
+| 2026-12-25 09:30 | 08 what_they_think_part2 (YT only) | 929 (58% viewed) | – | – |
+| 2026-12-25 09:30 | 09 doomsday_in_60_seconds | 1,075 (52% viewed) | 169 | 0 |
+| 2026-12-25 09:30 | 10 spoil_it_you_vanish (~62 h) | 366 (55% viewed) | 30 | 0 |
+| 2026-12-25 09:30 | 11 every_version_of_me (~45 h) | 865 | 118 (1 comment) | 0 |
+| 2026-12-25 09:30 | 12 spoil_it_part2 (~38 h, YT only) | 133 | – | – |
+| 2026-12-25 09:30 | 13 santa_skips_our_house (~21 h, 13:00) | **1,340** (20 likes, 1 comment) | 143 (reach 109, 18.2 s) | 0 |
+| 2026-12-25 09:30 | 14 everybody_went_except_me (~14 h, 19:00) | **131** | 142 (reach 114, 16.8 s) | 0 |

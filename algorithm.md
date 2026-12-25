@@ -66,7 +66,16 @@ Last full research: 2026-12-19. Next weekly re-check: 2026-12-26.
 | 2026-12-24 09:30 | 11 D5 Every Version (Part 1, 13:00, ~21 h) | YouTube / IG | 862 / 118 | IG 14.4 s | | normal 13:00 start, a bit below the D-stories |
 | 2026-12-24 09:30 | 07 D8 | YouTube | 1,224 | 102% viewed | | best-performing D-story; still growing slowly |
 | 2026-12-24 09:30 | all TikTok posts (15) | TikTok | 0 | | | still 0 views / 0 reach — platform blocked until Alejandro checks the app |
+| 2026-12-25 09:30 | 13 N3 Santa (standalone, 13:00, ~21 h) | YouTube / IG | **1,340** / 143 (reach 109) | IG 18.2 s | 20 likes, 1 comment | **best day-1 start of the channel**; wholesome + seasonal |
+| 2026-12-25 09:30 | 14 D2 Everybody Went (standalone, 19:00, ~14 h) | YouTube / IG | **131** / 142 (reach 114) | IG 16.8 s | | third weak 19:00 start in a row (D1 182, D1-P2 67, D2 131 @14 h) |
+| 2026-12-25 09:30 | 10 D1 (~62 h) / 12 D1-P2 (~38 h) | YouTube | 366 / 133 | D1 55% viewed | | flop confirmed |
+| 2026-12-25 09:30 | 07 D8 | YouTube | 1,231 | **99% viewed**, 51 s avg | 17 likes | best retention of all |
+| 2026-12-25 09:30 | 11 D5 (~45 h) | YouTube / IG | 865 / 118 | | | below median 1,152 at 48 h → its Part 2 does not qualify |
+| 2026-12-25 09:30 | all TikTok posts (17) | TikTok | 0 | | | still 0 views / 0 reach |
+Channel 2026-12-25: 9 YouTube subscribers (Windsor), 11,682 channel views; IG followers ~0; TikTok 0.
 Channel: 3 YouTube subscribers (12-19); IG followers 0; TikTok followers 0.
+
+Reading 2026-12-25: (1) N3 Santa (wholesome, seasonal, 13:00 Buffer) = 1,340 views in ~21 h, best start ever, and 20 likes (best like rate). Wholesome/warm endings deserve more slots next week (N5 Biscuit, N4 New Year's). (2) 19:00 Windsor slot: three weak starts in a row (182 / 67 / 131 at ~14 h) while 13:00 Buffer keeps 860-1,340. Possible causes: slot (13:00 ET lunchtime vs 07:00 ET), Christmas week evenings, or upload path (Windsor private + publish_at vs Buffer public at post time). Today's T2 (P2-C at 01:00 via Windsor publish_at) helps separate slot from upload path. If T2 is also weak, test a Windsor upload published immediately (no publish_at) at 13:00-15:00. Proposed to Alejandro: move the Windsor slot away from 19:00 next week (affects the 18:56 Instagram task). (3) Retention: D8 99%, 06 105% (short loops), others 50-58% → short Part 2s and dense explainers hold best; P2-D rendered at ~28 s. (4) No policy notices or warning emails; volume stays at 2/day.
 
 Reading 2026-12-24: (1) D1 confirmed as a flop (326 @ ~38 h vs median 1,152) and its Part 2 started at 67 → a weak Part 1 drags its Part 2; only make Part 2s of Part 1s above median (rule already in place, confirmed). Likely cause: the title opened with a command ("Spoil Avengers…") that reads like spoiler bait; IG (19.5 s avg, best watch time) suggests the video itself holds people — the packaging failed. Avoid instruction-first titles; lead with the strange rule as a statement ("In this town, spoilers make you vanish"). (2) 19:00 slot, last four videos: 343 / 929 / 326 / 67; 13:00 last four: 1,039 / 1,224 / 1,072 / 862. Confounded (three of the 19:00 ones are Part 2s), but 13:00 has no flop yet. (3) Next test: P2-C (Part 2, YouTube only) goes out at 01:00 Madrid = 19:00 US Eastern (T2) on Christmas night; compare with 08 (the other good Part 2, 929 @ 62 h). (4) No policy notices, no warning emails, other videos normal → no volume change needed; stay at 2/day.
 
@@ -91,4 +100,6 @@ Reading: skip rate ~36% on IG (first 3 s) → hook must be even faster (on-scree
 | T1 note 2026-12-23 | 13:00: 04 1,152, 05 1,039, D8 1,198, D3 1,049 @21 h; 19:00: 02 1,163, 03 1,322, 01 691, D1 182 @14 h | 13:00 now slightly ahead on consistency (no flop yet); 19:00 has the best (03) and the two worst. Keep testing |
 | T1 note 2026-12-24 | 13:00: 04 1,152, 05 1,039, D8 1,224, D3 1,072, D5 862 @21 h; 19:00: 02 1,163, 03 1,323, 01 691, D1 326 @38 h, 06 343, 08 929, D1-P2 67 @14 h | 13:00 more consistent; 19:00 holds both the best (03) and the worst; Part 2s weigh 19:00 down |
 | T2 start 2026-12-24 | P2-C (Part 2) via Windsor publish_at Sat 26 01:00 Madrid | first 01:00 data point; compare at 48 h with 08 (Part 2, 19:00) |
+| T1 note 2026-12-25 | 13:00: N3 1,340 @21 h (best ever), D5 865 @45 h; 19:00: D2 131 @14 h, D1-P2 133 @38 h | 19:00 now clearly behind; decision pending T2 |
+| T2 upload 2026-12-25 | P2-C uploaded 09:20 (gtEPVHTcwAA), publishes Sat 26 01:00 Madrid | read at 48 h (Mon 28 01:00) vs 08 (929) |
 | T2 | 01:00 Madrid (= 19:00 US Eastern) via Buffer | postponed: this week's 2/day slots are full with approved stories; run in week of Dec 28 by moving one 13:00 story to 01:00 |

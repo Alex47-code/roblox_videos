@@ -274,6 +274,13 @@ Update 2026-12-23 09:40:
 - Next to render (Thu run): D7 (Fri 13:00) and P2-C Immune Part 2 (Fri 19:00).
 - Approved & unpublished after this run: D7, P2-C, N1, P2-D, N6, N2, N4, N5, N7, N8, N9 (+ compilation) → no new plan needed before Sunday 27.
 - T1 still waiting for Alejandro's ok (reminded 2026-12-23; trend now +3,300% on virlo).
+Update 2026-12-24 / 2026-12-25 09:40:
+- D2 → uploaded via Windsor 12-24 (FtbW_Yjgsfw). D7 → 15_cinema_rules.mp4 scheduled Fri 25 13:00 (YT + IG + TikTok). P2-C → 16_immune_part2.mp4 uploaded 12-25 via Windsor (gtEPVHTcwAA), publishes **Sat 26 01:00 Madrid** (= Fri 19:00 US Eastern, timing test T2; YouTube only). Counted on the US calendar this keeps 2 videos per audience day.
+- N1 → 17_four_wishes.mp4 rendered (~44 s, mystic music, purple/gold attic), scheduled in Buffer Sat 26 13:00 (YT + IG + TikTok). Captions add the fresh "What's your wish for 2027?" question (trend tie-in, wording only).
+- P2-D → 18_lottery_part2.mp4 rendered (~30 s, moonlit green); Windsor upload Sat 26 after 09:00 for 19:00 (YouTube only; IG 18:56 task must SKIP). Title tuned to "Every full moon… Part 2: the horde was a lie 🌕 #shorts".
+- Part 2 qualification: D5 Every Version (865 @45 h) is BELOW median 1,152 → no D5 Part 2 next week. N3 Santa (1,340 @21 h) is the best standalone so far.
+- Next (Sat run): Zombie World compilation (Sun 27 13:00, regularVideo) + N6 Floor 13 (Sun 27 19:00, T1 still not approved). Sunday run: weekly plan for Dec 28 - Jan 3 (include T3 below, N4 on Dec 30).
+- Approved & unpublished after this run: P2-D, N6, N2, N4, N5, N7, N8, N9 (+ compilation) → 8 stories, enough until the Sunday plan.
 
 ## D1 — Spoil It, You Vanish (Part 1)  [x] approved
 - Part 1 (all platforms). Voice am_puck, music dark-comedy, palette school daylight → night street.
@@ -396,3 +403,22 @@ Update 2026-12-23 09:40:
   - usher: "An usher in a red shirt ran down the stairs, shouting, it's him!"
   - twist: "Everyone turned around. And every single person in that cinema had my face too."
   - END CARD: "Would you stay or run?"
+
+---
+
+# TREND PROPOSAL — for the Sunday 27 plan (time-sensitive: publish Dec 31)
+
+## T3 — My New Year's Wish (trend-based: "What's your wish for 2027?", virlo Fresh, first spotted Dec 21, 195 creators in 5 days, seasonal and rising toward Dec 31)  [ ] approved
+- Standalone, wholesome twist. YouTube + Instagram + TikTok. Voice af_sky, music warm, palette midnight blue with fireworks. Original characters only.
+- Proposed slot: Wed 31 13:00 (N4 New Year's Forgetting moves to Tue 30).
+- Title: In this town, your New Year's wish comes true for someone else 🎆 #shorts
+- Description: What's your wish for 2027? 🎆 / More stories on this channel — subscribe! / #newyear #storytime #wholesome #inthistown #shorts (IG …#reels, TikTok …#fyp)
+- Script:
+  - hook: "In this town, at midnight on New Year's, every wish comes true." / "But never for you. For the person standing next to you."
+  - rules: "So everyone picks their spot very carefully." / "Couples hold hands. Enemies stand far apart."
+  - stranger: "This year, I ended up next to a stranger. Old coat, cold cup of coffee, nobody with him."
+  - wish: "I panicked and wished the first thing in my head." / "I hope he never feels alone again."
+  - midnight: "Ten. Nine. Fireworks. Everyone cheering."
+  - twist: "At zero, the stranger turned to me and smiled." / "He said, that's funny. I wished the exact same thing for you."
+  - end: "We've had coffee together every Sunday since."
+  - END CARD: "What's your wish for 2027?"
