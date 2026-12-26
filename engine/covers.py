@@ -30,6 +30,21 @@ SERIES = {
     "spoil_it": dict(title=["SPOIL IT,", "YOU VANISH"], top=(20, 20, 45), bottom=(80, 50, 90), accent=(255, 230, 90),
                      hero=dict(who="npc1", colors=dict(shirt=(230, 120, 60), pants=(50, 50, 80), hair=(40, 30, 25), hairstyle="short"),
                                zombie=0.0, arms="down", face="flat"), extra="moon"),
+    "floor_13": dict(title=["FLOOR 13"], top=(30, 45, 30), bottom=(80, 110, 70), accent=(120, 220, 110),
+                     hero=dict(who="npc1", colors=dict(shirt=(70, 110, 190), pants=(45, 45, 65), hair=(60, 40, 30), hairstyle="short"),
+                               zombie=0.0, arms="down", face="o"), extra="button13"),
+    "everybody": dict(title=["EVERYBODY", "EXCEPT ME"], top=(110, 180, 240), bottom=(250, 220, 150), accent=(255, 200, 60),
+                      hero=dict(who="npc1", colors=dict(shirt=(250, 250, 250), pants=(70, 70, 90), hair=(40, 30, 25), hairstyle="short"),
+                                zombie=0.0, arms="hold", face="flat"), extra="socks"),
+    "santa_skips": dict(title=["SANTA SKIPS", "OUR HOUSE"], top=(15, 25, 60), bottom=(60, 80, 130), accent=(230, 50, 60),
+                        hero=dict(who="npc1", colors=dict(shirt=(40, 140, 90), pants=(60, 50, 80), hair=(120, 70, 40), hairstyle="pony"),
+                                  zombie=0.0, arms="down", face="sad"), extra="snow"),
+    "four_wishes": dict(title=["FOUR", "WISHES"], top=(34, 16, 52), bottom=(110, 66, 70), accent=(255, 200, 80),
+                        hero=dict(who="npc1", colors=dict(shirt=(240, 140, 50), pants=(50, 60, 90), hair=(70, 45, 30), hairstyle="short"),
+                                  zombie=0.0, arms="down", face="o"), extra="lamp"),
+    "every_version": dict(title=["EVERY VERSION", "OF ME"], top=(20, 10, 45), bottom=(90, 50, 120), accent=(200, 130, 255),
+                          hero=dict(who="npc1", colors=dict(shirt=(150, 90, 220), pants=(50, 50, 75), hair=(45, 30, 25), hairstyle="short"),
+                                    zombie=0.0, arms="wide", face="o"), extra="portals"),
 }
 
 def badge(d, text, accent):
@@ -46,6 +61,23 @@ def make(series, part, out):
     ex = s.get("extra", "")
     if ex == "moon":
         moon(img, 760, 760, 170)
+    if ex == "snow":
+        from scenes5 import snow
+        snow(img, 1.3, n=120, seed=4)
+    if ex == "button13":
+        from scenes8 import glow
+        bx, by = 830, 640
+        glow(img, bx, by, 190, (170, 255, 150), 200, 40)
+        dd = ImageDraw.Draw(img)
+        dd.ellipse([bx - 130, by - 130, bx + 130, by + 130], fill=(90, 95, 98), outline=(25, 22, 30), width=8)
+        dd.ellipse([bx - 104, by - 104, bx + 104, by + 104], fill=(170, 255, 150), outline=(25, 22, 30), width=6)
+        ff = gfx.font(140)
+        tw = dd.textlength("13", font=ff)
+        dd.text((bx - tw / 2, by - 98), "13", font=ff, fill=(20, 40, 20))
+    if ex == "portals":
+        from scenes2 import portal
+        for x, y, c in ((200, 700, (60, 220, 255)), (880, 640, (255, 120, 40)), (180, 1080, (140, 255, 120)), (900, 1060, (255, 70, 200))):
+            portal(img, x, y, c, 0.5, r=130)
     if ex == "clock":
         digital(img, "3:33", W / 2, 560, 200)
     d = ImageDraw.Draw(img)
@@ -61,6 +93,13 @@ def make(series, part, out):
     h = dict(s["hero"])
     who = h.pop("who")
     gfx.character(img, who, W / 2, 1460, 2.6, **h)
+    if ex == "socks":
+        from scenes5 import sock, SOCKS
+        for i, (x, y) in enumerate(((170, 1500), (330, 1580), (760, 1580), (910, 1500), (250, 760), (840, 760))):
+            sock(img, x, y, SOCKS[i % len(SOCKS)], 1.4)
+    if ex == "lamp":
+        from scenes7 import oil_lamp
+        oil_lamp(img, W / 2 + 230, 1560, 1.2, shine=1.0)
     if ex.startswith("bubble:"):
         gfx.bubble(img, W / 2, 560, ex.split(":", 1)[1], 64, col=(255, 240, 160))
     d = ImageDraw.Draw(img)
