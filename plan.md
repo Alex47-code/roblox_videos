@@ -388,6 +388,12 @@ Update 2026-12-24 / 2026-12-25 09:40:
 
 ---
 
+Update 2026-12-26 09:50:
+- P2-D → uploaded via Windsor (9lT65GSjQEY), publishes **Sat 26 15:00** Madrid (timing test T4, YouTube only). Buffer refused a second YouTube post for today: **Buffer free plan = 1 YouTube post/day**.
+- N6 → 20_floor_13.mp4 rendered (42.7 s, scenes8: elevator panel with a glowing 13, sickly green hallway, 13B dinner, morning stairs; new "eerie" music mode; cover in the first 2 frames), scheduled in Buffer **Sun 27 13:00** (YT + IG + TikTok) — moved from Windsor 19:00 so the Part 1 gets the Buffer path that keeps working.
+- Compilation → 19_zombie_world_compilation.mp4 rendered (3:41, 1920x1080). Sunday run uploads it via Windsor, publish_at Sun 27 16:00 (YouTube only, regularVideo).
+- Approved & unpublished after this run: N2, N4, N5, N7, N8, N9 (+ T1/T3 waiting) → Sunday run writes the plan for Dec 28 - Jan 3 (N4 on Dec 30; T3 Dec 31; year-end trend ideas from trends.md 2026-12-26).
+
 # TREND PROPOSAL (mid-week, time-sensitive) — sent to Alejandro 2026-12-21, waiting for quick ok
 
 ## T1 — The Cinema Went Insane (trend-based: "Theater going insane", template from Dec 8, still growing, story versions rare)  [ ] approved

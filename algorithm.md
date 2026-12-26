@@ -1,6 +1,6 @@
 # Algorithm playbook (living document)
 
-Last full research: 2026-12-19. Next weekly re-check: 2026-12-26.
+Last full research: 2026-12-26. Next weekly re-check: 2027-01-02.
 
 ## Current rules applied to every video
 - Hook (rule / twist promise / question) spoken and shown as on-screen text in the first 1-2 s; no intro.
@@ -30,6 +30,25 @@ Last full research: 2026-12-19. Next weekly re-check: 2026-12-26.
 **AI labels**: no change found this week. Keep IG/TikTok isAiGenerated true (realistic AI voice), YouTube false (cartoon visuals).
 
 **Volume / spam**: no new official guidance found on posting caps. Stay at 2/day on YouTube, ≤2/day IG and TikTok.
+
+### 2026-12-26 (weekly re-check; research by sub-agent, sources below)
+**YouTube**
+- YPP 2027 rules confirmed (official blog 2026-08-10, https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/): from 2027-02-01 new applicants need 8,000 watch h/365 d or 20M Shorts views/90 d. **New for us:** from the same date, channels already in YPP only get Shorts ad/Premium revenue in months with ≥10M qualified Shorts views in the last 90 days (third-party recap: window closes on the 15th of the month before payout). → Long-form watch hours (compilations) matter more: they are the only path that doesn't depend on 10-20M Shorts views.
+- Shorts ranking: no change found since Oct. Dec 21-22: a glitch showed 0 views on some new Shorts (YouTube Help thread marked fixed) — may be part of why our Windsor uploads of 12-22…12-25 started so low (theinfluencerprogram.com/news/topic/youtube, aggregator).
+- Shorts auto-dubbing is now on by default for eligible channels (can be turned off in Studio advanced settings) — harmless, may add reach in other languages.
+- Inauthentic-content policy, posting-frequency guidance, AI label: no change found (label rules 2026-05-28: overlay for photorealistic AI, description-only disclosure for animated; label does not affect recommendations). Keep YouTube AI label off (cartoon visuals).
+- API upload path: no documented penalty for private + publishAt uploads; Shorts classification is the same for API uploads (vertical/square ≤ 3 min). Data API: thumbnails.set supports Shorts since 2026-11-03.
+- Shorts "Related video" link can point Part 1 viewers to Part 2 (YouTube Help answer 14075157; set in Studio, needs advanced features) + verbal/visual CTA in the last 5 s.
+**Instagram**
+- 2026-12-02: unlabeled *realistic* AI content (incl. realistic-sounding audio) is removed from Explore/Reels/Feed recommendations; repeat offenders lose account-wide recommendations; cartoons exempt (Net Influencer citing @creators/Meta Transparency Center). → Keep isAiGenerated true on every IG post (our narrator is a realistic AI voice).
+- Reels series linking removed from 2026-10-28 → point to Part 2 via caption (we already do) or pinned comment.
+- Trial Reels: capped posts per 30 days; Mosseri says scheduling does not hurt reach.
+**TikTok**
+- Creator Rewards countries: sources conflict on Spain (lilachbullock 2026-12-13 says no; ttcalculator 2026-07 says yes but is unreliable). Only Creator tools in the app can confirm. No official change found.
+- AI labels: official rule requires labels for realistic AI; third-party claims synthesized speech now needs one → we keep isAiGenerated true.
+- New Terms of Service take effect 2027-01-14 (AI-training licence; no label change).
+- 0 views on all our posts — most likely documented causes: (1) API posts published as private / privacy level not matching the account (developers.tiktok.com content-posting docs; Publora 2026-12-22); (2) new-account automation/volume flags (Buffer help: recommends 1-3 original posts/day; views only count for logged-in mobile viewers); (3) "under review"/"ineligible for For You" notices in TikTok Studio. Suggested control test: one video posted natively from the phone.
+**Volume**: no new official guidance on caps. Stay at 2/day YouTube.
 
 ## Our data
 
@@ -75,6 +94,14 @@ Last full research: 2026-12-19. Next weekly re-check: 2026-12-26.
 Channel 2026-12-25: 9 YouTube subscribers (Windsor), 11,682 channel views; IG followers ~0; TikTok 0.
 Channel: 3 YouTube subscribers (12-19); IG followers 0; TikTok followers 0.
 
+| 2026-12-26 09:35 | 13 N3 Santa (~45 h) / 15 D7 Cinema Rules (~21 h, 13:00 Buffer) | YouTube | 1,341 (plateau after day 1) / 936 | | | 13:00 Buffer keeps working |
+| 2026-12-26 09:35 | 14 D2 (~38 h) | YouTube / IG | 160 / **246** (reach 202) | IG 16.3 s | | flop on YouTube, our 2nd-best Instagram reel ever → content was fine, the YouTube launch failed |
+| 2026-12-26 09:35 | 16 P2-C (Part 2, 01:00 Windsor publish_at, T2, ~8 h) | YouTube | **46** | | | weak so far; final read at 48 h (Mon 01:00) vs 08 (929) |
+| 2026-12-26 09:35 | all TikTok posts (19) | TikTok | 0 | | | still 0 views / 0 reach |
+Channel 2026-12-26: YouTube views total ~13.1k; IG reels 30-551 views; TikTok 0.
+
+Reading 2026-12-26: (1) The weak starts are not only a 19:00 problem: every Windsor upload since 12-22 started low (D1 182, D1-P2 67, D2 131 @14 h; P2-C 46 @8 h at 01:00), while every Buffer upload in the same days did 860-1,340 (D3, D5, N3, D7). Windsor uploads before 12-22 were fine (02, 03, 08 ≈ 860-1,050 @14-15 h). Candidates: the Dec 21-22 YouTube glitch that showed 0 views on some new Shorts (reported fixed), the slot, or the private+publish_at path. (2) Test T4 today: P2-D via Windsor publish_at **15:00 Madrid** (09:00 ET / 14:00 UK). If T4 is also weak at 48 h while Buffer 13:00 stays normal, the problem is the Windsor path, not the clock → next step: Windsor uploads published at upload time (no publish_at) on the day the run happens around a decent hour, or swap which video goes through Windsor (Part 2s / compilations, which matter less). (3) Buffer free plan allows only ONE YouTube post per day → the second daily video has to go through Windsor anyway; Part 1s and standalones should take the Buffer 13:00 slot, Part 2s and compilations the Windsor slot. (4) D2 on Instagram (246 views, reach 202) shows the story itself works. (5) No policy notices, no warning emails (Gmail checked) → volume stays at 2/day.
+
 Reading 2026-12-25: (1) N3 Santa (wholesome, seasonal, 13:00 Buffer) = 1,340 views in ~21 h, best start ever, and 20 likes (best like rate). Wholesome/warm endings deserve more slots next week (N5 Biscuit, N4 New Year's). (2) 19:00 Windsor slot: three weak starts in a row (182 / 67 / 131 at ~14 h) while 13:00 Buffer keeps 860-1,340. Possible causes: slot (13:00 ET lunchtime vs 07:00 ET), Christmas week evenings, or upload path (Windsor private + publish_at vs Buffer public at post time). Today's T2 (P2-C at 01:00 via Windsor publish_at) helps separate slot from upload path. If T2 is also weak, test a Windsor upload published immediately (no publish_at) at 13:00-15:00. Proposed to Alejandro: move the Windsor slot away from 19:00 next week (affects the 18:56 Instagram task). (3) Retention: D8 99%, 06 105% (short loops), others 50-58% → short Part 2s and dense explainers hold best; P2-D rendered at ~28 s. (4) No policy notices or warning emails; volume stays at 2/day.
 
 Reading 2026-12-24: (1) D1 confirmed as a flop (326 @ ~38 h vs median 1,152) and its Part 2 started at 67 → a weak Part 1 drags its Part 2; only make Part 2s of Part 1s above median (rule already in place, confirmed). Likely cause: the title opened with a command ("Spoil Avengers…") that reads like spoiler bait; IG (19.5 s avg, best watch time) suggests the video itself holds people — the packaging failed. Avoid instruction-first titles; lead with the strange rule as a statement ("In this town, spoilers make you vanish"). (2) 19:00 slot, last four videos: 343 / 929 / 326 / 67; 13:00 last four: 1,039 / 1,224 / 1,072 / 862. Confounded (three of the 19:00 ones are Part 2s), but 13:00 has no flop yet. (3) Next test: P2-C (Part 2, YouTube only) goes out at 01:00 Madrid = 19:00 US Eastern (T2) on Christmas night; compare with 08 (the other good Part 2, 929 @ 62 h). (4) No policy notices, no warning emails, other videos normal → no volume change needed; stay at 2/day.
@@ -102,4 +129,6 @@ Reading: skip rate ~36% on IG (first 3 s) → hook must be even faster (on-scree
 | T2 start 2026-12-24 | P2-C (Part 2) via Windsor publish_at Sat 26 01:00 Madrid | first 01:00 data point; compare at 48 h with 08 (Part 2, 19:00) |
 | T1 note 2026-12-25 | 13:00: N3 1,340 @21 h (best ever), D5 865 @45 h; 19:00: D2 131 @14 h, D1-P2 133 @38 h | 19:00 now clearly behind; decision pending T2 |
 | T2 upload 2026-12-25 | P2-C uploaded 09:20 (gtEPVHTcwAA), publishes Sat 26 01:00 Madrid | read at 48 h (Mon 28 01:00) vs 08 (929) |
+| T2 read 2026-12-26 | P2-C 46 views @ ~8 h (cached) | weak start; final read Mon 28 01:00 |
+| T4 start 2026-12-26 | P2-D (Part 2) via Windsor publish_at Sat 26 **15:00** Madrid (9lT65GSjQEY) | separates slot from Windsor path; read Mon 28 15:00 vs 08 (929) and Buffer 13:00 videos |
 | T2 | 01:00 Madrid (= 19:00 US Eastern) via Buffer | postponed: this week's 2/day slots are full with approved stories; run in week of Dec 28 by moving one 13:00 story to 01:00 |

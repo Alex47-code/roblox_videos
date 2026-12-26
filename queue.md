@@ -16,6 +16,7 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 12 | 12_spoil_it_part2.mp4 | Spoil Doomsday and vanish, Part 2: his sign said BEHIND 😨 #shorts | 2026-12-23 09:20 | 2026-12-23 19:00 Madrid (Windsor) — **PART 2, YouTube only: Instagram 18:56 task must SKIP** | DSXgzkE60mc |
 | 14 | 14_everybody_went_except_me.mp4 | In this town, everybody saw Doomsday except me 🧦 #shorts | 2026-12-24 09:20 | 2026-12-24 19:00 Madrid (Windsor) — STANDALONE: Instagram POSTED 2026-12-24 (media 18093356804694952); TikTok via Buffer 19:00 | FtbW_Yjgsfw |
 | 16 | 16_immune_part2.mp4 | Zombies won't attack me, Part 2: or her 🧟‍♂️ #shorts | 2026-12-25 09:20 | **2026-12-26 01:00 Madrid** (Windsor publish_at, timing test T2) — **PART 2, YouTube only**; not at 19:00, so the 18:56 Instagram task has nothing to post on 12-25 | gtEPVHTcwAA |
+| 18 | 18_lottery_part2.mp4 | Every full moon… Part 2: the horde was a lie 🌕 #shorts | 2026-12-26 09:24 | **2026-12-26 15:00 Madrid** (Windsor publish_at, timing test T4) — **PART 2, YouTube only**. **Nothing at Windsor 19:00 on Sat 26 → the 18:56 Instagram task posts NOTHING today** | 9lT65GSjQEY |
 
 ## Approved, pending (upload in this order, one per day)
 
@@ -28,9 +29,9 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 15_cinema_rules.mp4 | D7 How to Survive a Packed Doomsday Screening (40 s) | standalone | Fri 25 13:00 Buffer (YT + IG + TikTok) | RENDERED + SCHEDULED 2026-12-24 (see Buffer section) |
 | 16_immune_part2.mp4 | P2-C Immune Part 2 (32 s) | Part 2 — YouTube only | Sat 26 01:00 Madrid (T2) | UPLOADED 2026-12-25 09:20 (gtEPVHTcwAA) |
 | 17_four_wishes.mp4 | N1 Four Wishes (52 s) | standalone | Sat 26 13:00 Buffer (YT + IG + TikTok) | RENDERED + SCHEDULED 2026-12-25 (see Buffer section) |
-| 18_lottery_part2.mp4 | P2-D Lottery Part 2 (36 s) | Part 2 — YouTube only (**IG 18:56 task must SKIP**) | Sat 26 19:00 Windsor (upload after 09:00) | RENDERED 2026-12-25 |
-| (to render) | Zombie World compilation (01-05, ~4 min, regularVideo) | compilation | Sun 27 13:00 Buffer (YouTube only) | approved |
-| (to render) | N6 Floor 13 | per plan.md | Sun 27 19:00 Windsor (T1 not approved) | approved |
+| 18_lottery_part2.mp4 | P2-D Lottery Part 2 (36 s) | Part 2 — YouTube only | Sat 26 **15:00** Windsor (T4) | UPLOADED 2026-12-26 09:24 (9lT65GSjQEY) |
+| 20_floor_13.mp4 | N6 Floor 13 (42.7 s, cover in first 2 frames) | **Part 1** | **Sun 27 13:00 Buffer (YT + IG + TikTok)** | RENDERED + SCHEDULED 2026-12-26 (see Buffer section) |
+| 19_zombie_world_compilation.mp4 | Zombie World compilation (01-05, 3:41, 1920x1080) | compilation — YouTube only (regularVideo) | **Sun 27: Windsor upload after 09:00, publish_at 16:00 Madrid**; then thumbnail covers/zombie_world_compilation.jpg (1280x720). **Not at 19:00 → the 18:56 Instagram task posts NOTHING on Sun 27** | RENDERED 2026-12-26 |
 | — | P2-E 3:33 Part 2 | Part 2 | not this week | NOT qualified (05: 845 < median 1,118 at ~45 h) |
 
 (done 2026-12-23) Upload metadata for 12 (D1-P2, Windsor, Wed 23 19:00 Madrid, category 24, not for kids, no AI label): title "Spoil Doomsday and vanish, Part 2: his sign said BEHIND 😨 #shorts" (hook-first Part 2 packaging, tuned from the plan title); description "What would you do? 😨 / Part 2 of \"Spoil Avengers: Doomsday and you vanish at midnight\". Part 1 is on the channel. Comment BEHIND for Part 3! / #avengersdoomsday #storytime #mystery #plottwist #shorts"; tags avengers doomsday, in this town, mystery story, storytime, part 2.
@@ -47,6 +48,8 @@ Upload metadata for 18 (P2-D, Windsor, **Sat 26 19:00 Madrid**, category 24, not
 (done) Upload metadata for 10 (D1, Windsor, Tue 22 19:00 Madrid, category 24, not for kids, no AI label): title "Spoil Avengers: Doomsday and you vanish at midnight 😶 #shorts"; description "Would you have nodded? 😶 / Part 2 is coming on this channel — subscribe so you don't miss it! / #avengersdoomsday #storytime #inthistown #plottwist #shorts"; tags avengers doomsday, in this town, storytime, no spoilers, animated story.
 
 (done) Upload metadata for 08 (from plan.md P2-B): title "I hear zombie thoughts, Part 2: Dad came back 🥺 #shorts"; description "Would you open the gate? 🥺🧟 / Part 2 of "I can hear what zombies are thinking". Part 1 is on the channel — subscribe for the ending! / #zombie #sadstory #storytime #zombieapocalypse #shorts"; tags zombie story, sad story, animated story, storytime.
+
+Upload metadata for 19 (compilation, Windsor, Sun 27, category 24, not for kids, no AI label, privacy private + publish_at 2026-12-27T16:00:00+01:00): title "5 Zombie Stories With Twists You Won't See Coming 🧟 (Zombie World compilation)"; description "Which story was your favourite? 🧟 Comment below! / 0:00 The Red Bracelet / 0:51 What They Think / 1:33 Immune / 2:13 The Lottery / 2:58 3:33 / Every story has a Part 2 on this channel — subscribe! / #zombie #zombiestories #animation #storytime"; tags zombie stories, zombie apocalypse, animated stories, plot twist, compilation. (Chapter times: cards 2.2 s + stories 49.0/39.6/38.2/43.4/35.8 s.)
 
 ## Proposed (waiting for Alejandro's ok)
 
@@ -123,6 +126,11 @@ Buffer scheduled count after 2026-12-24 run: 7 of 10 (3 Thu 13:00 + TikTok Thu 1
 Buffer asset 6b2e2a15c7a957245201fa80. Posts: YouTube 6b2e2a20b153ef714d15fcab (title "A genie gave me 4 wishes. Each one got worse 🧞 #shorts", desc "Which wish would you make first? 🧞 / More stories on this channel — subscribe! / #genie #storytime #plottwist #animation #shorts"), Instagram 6b2e2a213b7750b7ea795203, TikTok 6b2e2a216a8dfd2bf7b19816 (standalone funnel captions + "And what's your wish for 2027?" trend line, isAiGenerated true on IG/TikTok only).
 Buffer scheduled count after 2026-12-25 run: 6 of 10 (3 Fri 13:00 + 3 Sat 13:00).
 
+## Buffer 2026-12-27 13:00 — 20_floor_13.mp4 (N6, PART 1, 42.7 s)
+Buffer asset 6b2f7d361f019993af97276c (cover in first 2 frames, thumbnailOffset 0). Posts: YouTube 6b2f7d4373b72b98a4083370 (title "My elevator has a button for floor 13. We have 12 🛗 #shorts", desc "Would you press the button? 🛗 / Part 2 is coming on this channel — subscribe so you don't miss it! / #mystery #creepy #storytime #floor13 #shorts"), Instagram 6b2f7d441190b2fe84f24729, TikTok 6b2f7d44b240e18b87daf28b (Part 1 funnel captions, isAiGenerated true on IG/TikTok only).
+**Buffer free plan allows only 1 YouTube post per day** (refused a 2nd one for Sat 26 on 2026-12-26) → the second daily YouTube video must go through Windsor.
+Buffer scheduled count after 2026-12-26 run: 6 of 10 (3 Sat 13:00 + 3 Sun 13:00).
+
 ## Changes 2026-12-19
 - Buffer YouTube posts for 04 (6b25943b54df89886e5dcf3a) and 05 (6b25943b3371caceac4f7fa2): description changed to hook question + "Part 2 is coming on this channel — subscribe so you don't miss it!" + 5 hashtags (04: #zombie #zombieapocalypse #storytime #plottwist #shorts; 05: #zombie #creepy #horrorstory #mystery #shorts). Titles unchanged.
 - Windsor 19:00 slot on 2026-12-20 is free: next approved story from plan.md goes there (P2-A Red Bracelet Part 2 if approved; YouTube-only, so the 18:56 Instagram task must skip it).
@@ -187,6 +195,15 @@ Buffer scheduled count after 2026-12-25 run: 6 of 10 (3 Fri 13:00 + 3 Sat 13:00)
 | 2026-12-25 09:30 | 13 santa_skips_our_house (~21 h, 13:00) | **1,340** (20 likes, 1 comment) | 143 (reach 109, 18.2 s) | 0 |
 | 2026-12-25 09:30 | 14 everybody_went_except_me (~14 h, 19:00) | **131** | 142 (reach 114, 16.8 s) | 0 |
 
+| 2026-12-26 09:35 | 13 santa_skips_our_house (~45 h) | 1,341 (plateau) | 145 (reach 110, 18.3 s) | 0 |
+| 2026-12-26 09:35 | 14 everybody_went_except_me (~38 h) | 160 | **246** (reach 202, 16.3 s) | 0 |
+| 2026-12-26 09:35 | 15 cinema_rules (~21 h, 13:00 Buffer) | 936 | 137 (reach 121, 12.4 s) | 0 |
+| 2026-12-26 09:35 | 16 immune_part2 (~8 h, 01:00 Windsor T2, YT only) | **46** | – | – |
+| 2026-12-26 09:35 | 12 spoil_it_part2 (~62 h) | 152 | – | – |
+| 2026-12-26 09:35 | 10 / 11 / 07 / 09 | 367 / 868 / 1,231 / 1,079 | 30 / 118 / 157 / 169 | 0 |
+| 2026-12-26 09:35 | 01-06, 08 | 691 / 1,163 / 1,322 / 1,152 / 1,040 / 343 / 929 (flat) | – | 0 |
+
 ## Covers (miniaturas)
 - 2026-12-25: portadas por serie en covers/ (engine/covers.py). YouTube rechazó la miniatura de WIuboyMJ5GA: canal NO verificado (youtube.com/verify). Cuando se verifique, aplicar: 01→red_bracelet_p1, 06→red_bracelet_p2, 02→what_they_think_p1, 08→what_they_think_p2, 03→immune_p1, 16→immune_p2, 10→spoil_it_p1, 12→spoil_it_p2.
+- 2026-12-26: nuevas portadas floor_13_p1, everybody, santa_skips, four_wishes, every_version_p1, zombie_world_compilation (1280x720). Aplicadas en YouTube: 04 xBSICXISVq0 (lottery_p1), 05 -ILWrQKTDZo (333_p1). Después YouTube devolvió **HTTP 429 "too many thumbnails recently"** (límite diario de miniaturas; ayer se subieron 8). **Pendiente próximo run (máx ~5/día):** 9lT65GSjQEY→lottery_p2, joymETc3wmc (13)→santa_skips, FtbW_Yjgsfw (14)→everybody, NGelrcxkhNw (11)→every_version_p1, N1 four_wishes (id por buscar, Buffer 26-12 13:00), N6 floor_13_p1 (Buffer 27-12), compilación. Sin portada aún: 07 ZhGIXY_tQcE, 09 7X8UmWIcoY8, 15 AaY2GG8WpLI (crear portadas propias sin elementos Marvel).
 - 2026-12-25 22:50: CANAL VERIFICADO. Miniaturas aplicadas en YouTube: 01,06 (red_bracelet p1/p2), 02,08 (what_they_think p1/p2), 03,16 (immune p1/p2), 10,12 (spoil_it p1/p2). Pendiente: 14 everybody_went_except_me (crear portada standalone) y lottery cuando se suba.
