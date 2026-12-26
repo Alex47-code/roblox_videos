@@ -132,7 +132,17 @@ def cheer():
     y += 0.35 * np.sin(2 * np.pi * np.cumsum(f) / SR)
     return y * np.minimum(t / 0.05, 1) * np.exp(-t / 1.0)
 
-SFX = dict(groan=(groan, 0.35), crack=(crack, 0.6), heartbeat=(heartbeat, 0.7), sting=(sting, 0.55), knock=(knock, 0.6),
+def ding():
+    t = tt(2.0)
+    return (np.sin(2 * np.pi * 880 * t) + 0.5 * np.sin(2 * np.pi * 1760 * t) + 0.2 * np.sin(2 * np.pi * 2640 * t)) * np.exp(-t / 0.7) * np.minimum(t / 0.005, 1)
+
+def hum(dur=3.0):
+    t = tt(dur)
+    y = np.sign(np.sin(2 * np.pi * 100 * t)) * 0.3 + np.sin(2 * np.pi * 200 * t) * 0.4
+    flick = (np.sin(2 * np.pi * 7 * t) > -0.6).astype(float) * 0.7 + 0.3
+    return lowpass(y, 6) * flick * np.sin(np.pi * t / dur) ** 0.5
+
+SFX = dict(ding=(ding, 0.35), hum=(hum, 0.18), groan=(groan, 0.35), crack=(crack, 0.6), heartbeat=(heartbeat, 0.7), sting=(sting, 0.55), knock=(knock, 0.6),
            cough=(cough, 0.5), creak=(creak, 0.25), hiss=(hiss, 0.2), steps=(steps, 0.3), birds=(birds, 1.0), tick=(tick, 0.25),
            bells=(bells, 0.35), paper=(paper, 0.3), doorbell=(doorbell, 0.5), cheer=(cheer, 0.3))
 
@@ -185,6 +195,20 @@ def build(sid):
                 d = tt(1.2)
                 add(mus, np.sin(2 * np.pi * 55 * d) * np.exp(-d / 0.5) * np.minimum(d / 0.02, 1), tt0, 0.12)
             tt0 += 0.38; i += 1
+    elif st["music"] == "eerie":
+        # detuned slow music box in a whole-tone scale (elevator music gone wrong) + low throb
+        mel = [0, 4, 8, 6, 2, None, 10, 6, 4, 8, 2, None, 0, 6, 10, 8, None, None]
+        tt0 = 0.4; i = 0
+        while tt0 < total - 3:
+            m = mel[i % len(mel)]
+            if m is not None:
+                f0 = 587.33 * 2 ** (m / 12) / 2
+                y = note(f0, 1.6) + 0.6 * note(f0 * 1.012, 1.6)
+                add(mus, y * np.exp(-tt(1.6)[:len(y)] / 0.6), tt0, 0.035)
+            if i % 6 == 0:
+                d = tt(1.6)
+                add(mus, np.sin(2 * np.pi * 46 * d) * np.exp(-d / 0.7) * np.minimum(d / 0.05, 1), tt0, 0.13)
+            tt0 += 0.46; i += 1
     elif st["music"] == "warm":
         # gentle major celesta waltz (original), soft sleigh shaker, warm low pad
         mel = [7, 4, 0, 4, 7, 12, 11, 7, 9, 5, 2, 5, 9, 14, 12, None, 7, 4, 0, 4, 7, 12, 14, 12, 11, 7, 2, 5, 4, 0, None, None]

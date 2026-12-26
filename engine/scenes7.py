@@ -496,3 +496,6 @@ SCENE_FN7 = {
     "n1": dict(hook=n_hook, rich=n_rich, famous=n_famous, liked=n_liked, lonely=n_lonely, fourth=n_fourth, smile=n_smile, lamp=n_lamp),
     "p2d": dict(hook=p_hook, mayor=p_mayor, sister=p_sister, climb=p_climb, square=p_square, name=p_name),
 }
+
+from scenes8 import SCENE_FN8
+SCENE_FN7.update(SCENE_FN8)

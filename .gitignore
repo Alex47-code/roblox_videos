@@ -8,3 +8,4 @@ engine/timeline_*.json
 engine/list_*.txt
 engine/*.log
 engine/concat_*.txt
+comp_*/

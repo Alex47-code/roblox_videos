@@ -227,3 +227,25 @@ STORIES2.update({
        ("steps", "climb", 0, 0.5), ("paper", "climb", 1, 0.8), ("cheer", "square", 0, 1.0), ("paper", "name", 0, 1.2), ("sting", "name", 1, 0.0)],
  ),
 })
+
+STORIES2.update({
+ "n6": dict(
+  title="FLOOR 13", voice="am_adam", music="eerie", speed=1.04, part1=True,
+  hook="My elevator has a button for floor 13. We have 12.", hook_sub="FLOOR 13", banner_col=(170, 255, 150),
+  end_q="Would you press the button?", end_sub="",
+  scenes=[
+   ("hook",      ["My building has twelve floors.", "Last night, the elevator had a button for thirteen."]),
+   ("press",     ["I pressed it."]),
+   ("hallway",   ["The doors opened onto a hallway exactly like mine. Same carpet. Same flickering light."]),
+   ("door",      ["Apartment thirteen B had my welcome mat. My key worked."]),
+   ("dinner",    ["Inside, my family was having dinner. Mom, Dad,", "and a girl my age I had never seen in my life."]),
+   ("sit",       ["Mom said, sit down, you're late. Your sister saved you a seat."]),
+   ("run",       ["The girl stared at me and mouthed one word. Run.", "So I ran. Back to the elevator. Back to twelve."]),
+   ("breakfast", ["This morning, Mom set four plates on the table.", "And said, your sister will be down in a minute."]),
+  ],
+  sfx=[("hum", "hook", 0, 0.0), ("sting", "hook", 1, 0.9), ("ding", "press", 0, 0.5), ("hum", "hallway", 0, 0.3),
+       ("steps", "door", 0, 0.0), ("creak", "door", 0, 2.2), ("heartbeat", "dinner", 1, 0.0), ("sting", "sit", 0, 2.6),
+       ("sting", "run", 0, 2.2), ("steps", "run", 1, 0.0), ("ding", "run", 1, 2.4), ("birds", "breakfast", 0, 0.0),
+       ("steps", "breakfast", 1, 1.4), ("sting", "breakfast", 1, 2.0)],
+ ),
+})
