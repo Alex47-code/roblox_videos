@@ -1,3 +1,138 @@
+# Content plan — week of 2026-12-28 to 2027-01-03 (sent to Alejandro 2026-12-27, WAITING for his ok)
+
+Status: the stories marked **[x] approved** below were approved earlier (2026-12-19) and are published automatically. The NEW stories (Y1, Y2, P3-B, F13-P2, H1, B1, F1, J1, plus T3 from 2026-12-25) are **[ ] waiting**. One "ok" from Alejandro approves all of them; he can strike or edit any. T1 (cinema going insane) is withdrawn: the trend is now old.
+
+Why this mix (data up to 2026-12-27): wholesome/seasonal is our best genre on YouTube (N3 Santa 1,348, best ever); twist stories with a strong premise are next (03 Immune 1,322, D8 1,232); Part 2s only work when the Part 1 was strong (P2-B 929 vs P2-C 102 / P2-D 36). So: Part 3 only for the best series (What They Think), a Floor 13 Part 2 only if N6 beats the median at 48 h, year-end trend stories on Dec 29 - Jan 1, and two new Part 1 premises from this week's best early trend ("In my hood everybody… but not me", first seen Dec 17, 0 → 230 creators in a week). Zombie share is lower this week (1 of 14) because the zombie Part 2s of Dec 25-26 flopped; we can raise it again if P3-B does well.
+
+Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalones). Second slot = Windsor YouTube at 15:00 Madrid (Part 2s/3s YouTube only; standalones get Instagram + TikTok through Buffer at the same time). Nothing at 19:00 → the 18:56 Instagram task has nothing to post this week.
+
+| Day | 13:00 (Buffer: YT + IG + TikTok) | 15:00 (Windsor YT; IG/TikTok via Buffer if standalone) |
+|---|---|---|
+| Mon 28 | N5 Biscuit [x] (SCHEDULED) | N7 Grade Superpowers [x] |
+| Tue 29 | Y1 I Didn't Do Much in 2026 [ ] | P3-B What They Think Part 3 [ ] (YT only) — if not approved: N9 |
+| Wed 30 | N4 New Year's Forgetting [x] (Part 1) | N9 The Lie Counter [x] |
+| Thu 31 | T3 My New Year's Wish [ ] | F13-P2 Floor 13 Part 2 [ ] (YT only, only if N6 ≥ median at 48 h) — else N8 |
+| Fri 1 | Y2 My 2027 Self Knocked [ ] (Part 1) | N8 Soulmate Timer [x] (Part 1) |
+| Sat 2 | B1 365 Buttons [ ] (Part 1) | Compilation "Doomsday week" (6 approved videos, regularVideo, 16:00) |
+| Sun 3 | H1 Everybody Gets a Dragon Except Me [ ] (Part 1) | N2 Every Word Costs a Day [x] (Part 1) |
+| Reserve | F1 Never Whistle After Dark [ ] (Part 1) | J1 First Day at the Lost and Found [ ] |
+
+---
+
+## Y1 — I Didn't Do Much in 2026 (trend: "Haven't done much this year" montage, ends Dec 31)  [ ] approved
+- Standalone, deadpan comedy. YouTube + Instagram + TikTok. Voice bm_george (new, British), music light, palette 12 bright month cards.
+- Title: I didn't do much in 2026. Let me check… 📅 #shorts
+- Description: What did YOU do in 2026? 📅 / More stories on this channel — subscribe! / #2026recap #comedy #storytime #animation #shorts (IG …#reels, TikTok …#fyp) — Tags: 2026 recap, funny story, animated story, storytime
+- Script:
+  - hook: "Someone asked what I did this year. I said, honestly? Not much." / "Let me check."
+  - jan: "January. I adopted one goldfish. By February, he had his own fan club."
+  - march: "March. I got stuck in an elevator with the mayor. We're pen pals now."
+  - june: "June. I accidentally won a pie-eating contest. I was just looking for the bathroom."
+  - oct: "September, I learned to juggle. October, I juggled at my cousin's wedding. Blindfolded. Into the cake."
+  - dec: "And in December, a goose followed me home and never left." / "His name is Steve. He's in every photo."
+  - end: "So no. Not much. Pretty quiet year."
+  - END CARD: "What did YOU do in 2026?"
+
+## P3-B — What They Think, Part 3 (best Part 2 of the channel: P2-B 929 views)  [ ] approved
+- Part 3 of 02 What They Think / 08 Part 2. YouTube only. Voice af_heart (same narrator), music sad, palette warm dusk orange.
+- Title: I hear zombie thoughts, Part 3: they knelt 🥺 #shorts
+- Description: Would you have jumped? 🥺 / Part 3 of "I can hear what zombies are thinking" — Part 1 and Part 2 are on the channel. Subscribe for the ending! / #zombie #sadstory #storytime #zombieapocalypse #shorts — Tags: zombie story, sad story, animated story, part 3
+- Script:
+  - hook: "Part three. The guards had three seconds. I had less." / "So I jumped off the wall."
+  - land: "I landed between the rifles and my dad, and shouted the only thing I could." / "They just want to come home!"
+  - kneel: "Nobody fired. Because behind me, a hundred zombies did something they had never done." / "They knelt."
+  - names: "Then the guards started hearing it too. Not groans. Names." / "Their own names, in voices they hadn't heard in years."
+  - dad: "Dad stepped forward. His hand was cold, but his voice in my head was warm." / "Thank you, kiddo. Now we can rest."
+  - END CARD: "Part 4? Comment HOME"
+
+## F13-P2 — Floor 13, Part 2 (conditional: only if N6 Floor 13 reaches the channel median at 48 h, i.e. Tue 29 13:00)  [ ] approved
+- Part 2 of N6. YouTube only. Voice am_adam (same narrator), music eerie, palette sickly green.
+- Title: My elevator has a floor 13, Part 2: my "sister" 🛗 #shorts
+- Description: Would you try the elevator again? 🛗 / Part 2 of "My elevator has a button for floor 13. We have 12". Part 1 is on the channel — subscribe for Part 3! / #mystery #creepy #storytime #floor13 #shorts — Tags: creepy story, floor 13, mystery story, part 2
+- Script:
+  - hook: "Part two of Floor thirteen. My sister came down the stairs." / "The girl from floor thirteen. Smiling like she'd always lived here."
+  - photos: "Every photo on our wall had changed. She was in all of them. Birthdays, holidays, my first day of school."
+  - whisper: "At breakfast, she leaned over and whispered, don't look scared. They'll notice."
+  - truth: "She said, I'm not from thirteen. I was taken from twelve, just like you." / "This isn't your home. This is floor thirteen. You never got back."
+  - window: "I looked out the window. The street, the trees, our town. All perfect." / "Except the sky had no sun. Just a glowing green number. Thirteen."
+  - END CARD: "Would you try the elevator again?" + "PART 3? COMMENT 13"
+
+## Y2 — My 2027 Self Knocked on My Door (trend: "Leaving my old self in 2026")  [ ] approved
+- Part 1. YouTube + Instagram + TikTok. Voice am_eric (new), music mystery, palette midnight blue with fireworks.
+- Title: At midnight, my 2027 self knocked on my door 🚪 #shorts
+- Description: Would you listen to your future self? 🚪 / Part 2 is coming on this channel — subscribe! / #newyear #storytime #timetravel #plottwist #shorts — Tags: new year story, future self, time travel story, animated story
+- Script:
+  - hook: "At midnight on New Year's, someone knocked on my door." / "It was me. One year older."
+  - look: "Same face. Better haircut. And a scar on his hand I didn't have."
+  - rule: "He said, every year, your future self gets one visit. One minute. One warning."
+  - warning: "He grabbed my shoulders and said, whatever you do in March, don't open the blue door."
+  - fade: "Then the minute was up. He faded like smoke."
+  - twist: "But before he was gone, I saw it. Behind him, on the steps," / "a second me was waiting. Two years older. Shaking his head."
+  - END CARD: "Would you listen to your future self?" + "PART 2 ON YOUTUBE"
+
+## B1 — 365 Buttons (New Year premise; the "365 buttons" idea was the first viral format of January 2026, so it should ring a bell on Jan 1-2)  [ ] approved
+- Part 1. YouTube + Instagram + TikTok. Voice af_river (new), music eerie-light (mystery), palette clean white and red buttons.
+- Title: In this world, you get 365 buttons. Mine had 366 🔴 #shorts
+- Description: Would you press it? 🔴 / Part 2 is coming on this channel — subscribe! / #inthisworld #newyear #storytime #mystery #shorts — Tags: in this world, new year story, mystery story, animated story
+- Script:
+  - hook: "In this world, on January first, everyone gets a box with three hundred sixty-five buttons." / "One for each day of the year."
+  - rule: "Press today's button, and the day happens normally." / "Skip it, and the day just doesn't happen to you. You wake up tomorrow."
+  - skip: "People skip Mondays. Dentist days. Exams."
+  - count: "This year, I opened my box and counted. Three hundred sixty-six."
+  - extra: "The extra button was black. No date on it. Just one word."
+  - word: "Rewind."
+  - END CARD: "Would you press it?" + "PART 2 ON YOUTUBE"
+
+## H1 — Everybody Gets a Dragon Except Me (trend: "In my hood everybody ___ but not me", first seen Dec 17, 0 → 230 creators/week; text premise only, no audio)  [ ] approved
+- Part 1. YouTube + Instagram + TikTok. Voice am_michael, music mystic, palette green hills and dragon colours.
+- Title: In my town, everybody gets a dragon. Except me 🐉 #shorts
+- Description: What kind of dragon would you want? 🐉 / Part 2 is coming on this channel — subscribe! / #dragon #inmytown #storytime #fantasy #shorts — Tags: dragon story, in my town, fantasy story, animated story
+- Script:
+  - hook: "In my town, everybody gets a dragon on their thirteenth birthday." / "Everybody except me."
+  - list: "My sister got a fire dragon. My best friend got an ice one." / "Even the mailman has a tiny one that carries letters."
+  - birthday: "On my birthday, the whole street came to watch my egg hatch."
+  - wait: "We waited. An hour. Three hours. It didn't even wobble."
+  - leave: "People started leaving. Someone said, maybe it's just a rock."
+  - crack: "That night, I heard a crack. Not from the egg." / "From the sky."
+  - sky: "Every dragon in town was flying in circles above my house." / "Bowing their heads toward my window."
+  - END CARD: "What kind of dragon would you want?" + "PART 2 ON YOUTUBE"
+
+## T3 — My New Year's Wish (trend: "What's your wish for 2027?")  [ ] approved
+- Script, title and description unchanged from the T3 section at the bottom of this file. Slot: Thu 31 13:00.
+
+## F1 — Never Whistle After Dark (reserve; folklore-style mystery is trending on TikTok, original creature)  [ ] approved
+- Part 1. YouTube + Instagram + TikTok. Voice bf_emma (new, British), music dark-soft, palette misty blue village and forest.
+- Title: In my grandma's village, you never whistle after dark 🌲 #shorts
+- Description: Would you whistle back? 🌲 / Part 2 is coming on this channel — subscribe! / #mystery #creepy #storytime #folklore #shorts — Tags: creepy story, folklore story, mystery story, animated story
+- Script:
+  - hook: "In my grandma's village, there's one rule." / "Never whistle after dark."
+  - why: "Because something in the forest whistles back. And every time it answers, it gets a little closer."
+  - theo: "My cousin Theo said it was a story for babies. So at midnight, he whistled. Three notes."
+  - answer: "From the trees, three notes came back. Perfect. Just a little too slow."
+  - again: "He laughed and whistled again. This time, the answer came from the garden."
+  - grandma: "Grandma ran in and covered his mouth. She whispered, now it knows your song."
+  - morning: "This morning, the postman was whistling outside." / "Three notes. Theo's notes."
+  - END CARD: "Would you whistle back?" + "PART 2 ON YOUTUBE"
+
+## J1 — My First Day at the Lost and Found (reserve; "Boss vs New Guy" workplace format)  [ ] approved
+- Standalone, deadpan comedy. YouTube + Instagram + TikTok. Voice am_puck, music light, palette dusty office browns with labelled shelves.
+- Title: My first day at the lost and found. Someone lost their shadow 👤 #shorts
+- Description: What would you come looking for? 👤 / More stories on this channel — subscribe! / #funny #storytime #firstday #animation #shorts — Tags: funny story, first day at work, animated story, storytime
+- Script:
+  - hook: "First day at my new job. Lost and found, for the whole town."
+  - boss: "My boss handed me a key and said, rule one. We return everything. Everything."
+  - normal: "Umbrellas. Phones. One left shoe. A wedding ring. Normal stuff."
+  - patience: "Then a lady came in looking for her patience. I found it in drawer four."
+  - more: "A kid lost his courage at the swimming pool. Shelf two." / "A man lost his train of thought. That one took a while."
+  - shadow: "At closing time, a girl asked if anyone had turned in a shadow." / "I looked down. Mine was gone."
+  - rule2: "My boss smiled and said, that's why you got the job." / "Rule two. Never ask who's wearing it."
+  - END CARD: "What would you come looking for?"
+
+## Compilation — "Avengers: Doomsday week: 6 stories" (no new script; applies directly per rules)
+- Joins approved videos 07 D8, 09 D3, 10 D1, 12 D1-P2, 14 D2, 15 D7 (our original visuals only) into one horizontal video (~4:30, compile.py). YouTube regularVideo via Windsor, Sat 2 16:00. Title: "6 Avengers: Doomsday Stories — Theories, Rules & Twists 🍿 (compilation)". Counts toward watch hours.
+
+---
+
 # Content plan — week of 2026-12-20 to 2026-12-27 (sent to Alejandro 2026-12-19)
 
 APPROVED by Alejandro 2026-12-19 ("Ok") — all 14 stories. Conditional Part 2s (03/04/05) still follow the 48 h median rule.

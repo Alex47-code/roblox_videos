@@ -117,6 +117,8 @@ Reading 2026-12-20: YouTube median at this snapshot ≈ 957 views/video; every v
 
 Reading: skip rate ~36% on IG (first 3 s) → hook must be even faster (on-screen text from frame 1, first line ≤ 8 words). IG viewers stay ~40% of the video → this week we test 40-52 s scripts instead of 61-75 s (Creator Rewards is not available in Spain, so the >1 min rule pays nothing yet). Re-evaluate with YouTube retention (average_view_percentage) once Windsor returns it (needs 2-3 days).
 
+Reading 2026-12-27: (1) **YouTube dip across both upload paths since Dec 26**: N1 Four Wishes via Buffer 13:00 = 54 views @ ~21 h (every earlier Buffer 13:00 video did 860-1,340), P2-D via Windsor 15:00 = 36 @ ~19 h, P2-C via Windsor 01:00 = 102 @ ~32 h. So the problem is not only the Windsor path or the 19:00 clock. Candidates: Boxing Day / holiday-week audience, a Shorts test-pool reset, or the feed judging our recent uploads as too similar (same template, 2/day) — the inauthentic-content risk. Instagram is still normal for N1 (111 views, reach 84, 14.8 s avg) → the video itself is fine. (2) Per the volume rule: no increase; flagged to Alejandro with the option of going to 1 YouTube video/day until starts recover. (3) Channel median of Part 1s/standalones (13 videos) = 1,040. Only 02/03/04 (all with Part 2s) and N3/D8/D7/D3 are at or above. (4) Variety countermeasure applied to N5: new music mode (soft piano), new palette (autumn), new character (dog), slower voice (speed 1.0). Next week's plan adds 4 new voices (bm_george, am_eric, af_river, bf_emma), new formats (month-montage comedy, Part 3), and fewer zombie stories. (5) No warning emails or policy notices in Gmail. TikTok still 0 on every post.
+
 ## Timing tests
 | Test | Slots | Status |
 |---|---|---|
@@ -131,4 +133,5 @@ Reading: skip rate ~36% on IG (first 3 s) → hook must be even faster (on-scree
 | T2 upload 2026-12-25 | P2-C uploaded 09:20 (gtEPVHTcwAA), publishes Sat 26 01:00 Madrid | read at 48 h (Mon 28 01:00) vs 08 (929) |
 | T2 read 2026-12-26 | P2-C 46 views @ ~8 h (cached) | weak start; final read Mon 28 01:00 |
 | T4 start 2026-12-26 | P2-D (Part 2) via Windsor publish_at Sat 26 **15:00** Madrid (9lT65GSjQEY) | separates slot from Windsor path; read Mon 28 15:00 vs 08 (929) and Buffer 13:00 videos |
+| T4 read 2026-12-27 | P2-D 36 views @ ~19 h (15:00 Windsor) | weak, but N1 on Buffer 13:00 the same day was weak too (54) → day/channel effect, not just the path. Final 48 h reads Mon 28 (T2 01:00, T4 15:00) |
 | T2 | 01:00 Madrid (= 19:00 US Eastern) via Buffer | postponed: this week's 2/day slots are full with approved stories; run in week of Dec 28 by moving one 13:00 story to 01:00 |

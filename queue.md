@@ -17,6 +17,7 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 14 | 14_everybody_went_except_me.mp4 | In this town, everybody saw Doomsday except me 🧦 #shorts | 2026-12-24 09:20 | 2026-12-24 19:00 Madrid (Windsor) — STANDALONE: Instagram POSTED 2026-12-24 (media 18093356804694952); TikTok via Buffer 19:00 | FtbW_Yjgsfw |
 | 16 | 16_immune_part2.mp4 | Zombies won't attack me, Part 2: or her 🧟‍♂️ #shorts | 2026-12-25 09:20 | **2026-12-26 01:00 Madrid** (Windsor publish_at, timing test T2) — **PART 2, YouTube only**; not at 19:00, so the 18:56 Instagram task has nothing to post on 12-25 | gtEPVHTcwAA |
 | 18 | 18_lottery_part2.mp4 | Every full moon… Part 2: the horde was a lie 🌕 #shorts | 2026-12-26 09:24 | **2026-12-26 15:00 Madrid** (Windsor publish_at, timing test T4) — **PART 2, YouTube only**. **Nothing at Windsor 19:00 on Sat 26 → the 18:56 Instagram task posts NOTHING today** | 9lT65GSjQEY |
+| 19 | 19_zombie_world_compilation.mp4 | 5 Zombie Stories With Twists You Won't See Coming 🧟 (Zombie World compilation) | 2026-12-27 09:20 | **2026-12-27 16:00 Madrid** (Windsor publish_at; compilation, regularVideo 1920x1080, YouTube only; thumbnail set). Nothing at 19:00 → 18:56 IG task posts NOTHING on Sun 27 | 2m7Bft8I4WA |
 
 ## Approved, pending (upload in this order, one per day)
 
@@ -31,7 +32,9 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 17_four_wishes.mp4 | N1 Four Wishes (52 s) | standalone | Sat 26 13:00 Buffer (YT + IG + TikTok) | RENDERED + SCHEDULED 2026-12-25 (see Buffer section) |
 | 18_lottery_part2.mp4 | P2-D Lottery Part 2 (36 s) | Part 2 — YouTube only | Sat 26 **15:00** Windsor (T4) | UPLOADED 2026-12-26 09:24 (9lT65GSjQEY) |
 | 20_floor_13.mp4 | N6 Floor 13 (42.7 s, cover in first 2 frames) | **Part 1** | **Sun 27 13:00 Buffer (YT + IG + TikTok)** | RENDERED + SCHEDULED 2026-12-26 (see Buffer section) |
-| 19_zombie_world_compilation.mp4 | Zombie World compilation (01-05, 3:41, 1920x1080) | compilation — YouTube only (regularVideo) | **Sun 27: Windsor upload after 09:00, publish_at 16:00 Madrid**; then thumbnail covers/zombie_world_compilation.jpg (1280x720). **Not at 19:00 → the 18:56 Instagram task posts NOTHING on Sun 27** | RENDERED 2026-12-26 |
+| 19_zombie_world_compilation.mp4 | Zombie World compilation (01-05, 3:41, 1920x1080) | compilation — YouTube only (regularVideo) | Sun 27 16:00 Windsor | UPLOADED 2026-12-27 09:20 (2m7Bft8I4WA), thumbnail set |
+| 21_biscuit.mp4 | N5 Biscuit (47.6 s, cover in first 2 frames) | standalone | **Mon 28 13:00 Buffer (YT + IG + TikTok)** | RENDERED + SCHEDULED 2026-12-27 (see Buffer section) |
+| (to render Mon) | N7 Grade Superpowers | standalone | Mon 28 15:00: Windsor YT (publish_at 15:00) + Buffer IG + TikTok 15:00 | APPROVED, render in Monday's run |
 | — | P2-E 3:33 Part 2 | Part 2 | not this week | NOT qualified (05: 845 < median 1,118 at ~45 h) |
 
 (done 2026-12-23) Upload metadata for 12 (D1-P2, Windsor, Wed 23 19:00 Madrid, category 24, not for kids, no AI label): title "Spoil Doomsday and vanish, Part 2: his sign said BEHIND 😨 #shorts" (hook-first Part 2 packaging, tuned from the plan title); description "What would you do? 😨 / Part 2 of \"Spoil Avengers: Doomsday and you vanish at midnight\". Part 1 is on the channel. Comment BEHIND for Part 3! / #avengersdoomsday #storytime #mystery #plottwist #shorts"; tags avengers doomsday, in this town, mystery story, storytime, part 2.
@@ -131,6 +134,10 @@ Buffer asset 6b2f7d361f019993af97276c (cover in first 2 frames, thumbnailOffset 
 **Buffer free plan allows only 1 YouTube post per day** (refused a 2nd one for Sat 26 on 2026-12-26) → the second daily YouTube video must go through Windsor.
 Buffer scheduled count after 2026-12-26 run: 6 of 10 (3 Sat 13:00 + 3 Sun 13:00).
 
+## Buffer 2026-12-28 13:00 — 21_biscuit.mp4 (N5, standalone, 47.6 s)
+Buffer asset 6b30cdc6060acb19829c2331 (cover in first 2 frames, thumbnailOffset 0). Posts: YouTube 6b30cdd4b240e18b8752cf4b (title "My dog waited at the bus stop for 9 years 🐶 #shorts", desc "What's your pet's name? Tell me below 🐶 / More stories on this channel — subscribe! / #dog #wholesome #storytime #animation #shorts"), Instagram 6b30cdd56a8dfd2bf79ab1b8, TikTok 6b30cdd5b240e18b8752cf4c (standalone funnel captions, isAiGenerated true on IG/TikTok only). Planned YouTube tags (not settable via Buffer): dog story, wholesome story, animated story, storytime.
+Buffer scheduled count after 2026-12-27 run: 6 of 10 (3 Sun 13:00 + 3 Mon 13:00).
+
 ## Changes 2026-12-19
 - Buffer YouTube posts for 04 (6b25943b54df89886e5dcf3a) and 05 (6b25943b3371caceac4f7fa2): description changed to hook question + "Part 2 is coming on this channel — subscribe so you don't miss it!" + 5 hashtags (04: #zombie #zombieapocalypse #storytime #plottwist #shorts; 05: #zombie #creepy #horrorstory #mystery #shorts). Titles unchanged.
 - Windsor 19:00 slot on 2026-12-20 is free: next approved story from plan.md goes there (P2-A Red Bracelet Part 2 if approved; YouTube-only, so the 18:56 Instagram task must skip it).
@@ -203,7 +210,15 @@ Buffer scheduled count after 2026-12-26 run: 6 of 10 (3 Sat 13:00 + 3 Sun 13:00)
 | 2026-12-26 09:35 | 10 / 11 / 07 / 09 | 367 / 868 / 1,231 / 1,079 | 30 / 118 / 157 / 169 | 0 |
 | 2026-12-26 09:35 | 01-06, 08 | 691 / 1,163 / 1,322 / 1,152 / 1,040 / 343 / 929 (flat) | – | 0 |
 
+| 2026-12-27 09:25 | 13 santa_skips (~69 h) / 15 cinema_rules (~45 h) | 1,348 / 1,021 | – / 137 | 0 |
+| 2026-12-27 09:25 | 14 everybody (~62 h) / 16 immune_p2 (~32 h, YT only) | 170 / 102 | – | 0 |
+| 2026-12-27 09:25 | **17 four_wishes (~21 h, 13:00 Buffer)** | **54** (1 like) — first weak Buffer start | 111 (reach 84, 14.8 s) | 0 |
+| 2026-12-27 09:25 | 18 lottery_p2 (~19 h, 15:00 Windsor T4, YT only) | **36** | – | – |
+| 2026-12-27 09:25 | 01-12 | 691 / 1,163 / 1,322 / 1,152 / 1,040 / 346 / 1,232 / 929 / 1,079 / 367 / 868 / 152 (flat) | – | 0 |
+
 ## Covers (miniaturas)
 - 2026-12-25: portadas por serie en covers/ (engine/covers.py). YouTube rechazó la miniatura de WIuboyMJ5GA: canal NO verificado (youtube.com/verify). Cuando se verifique, aplicar: 01→red_bracelet_p1, 06→red_bracelet_p2, 02→what_they_think_p1, 08→what_they_think_p2, 03→immune_p1, 16→immune_p2, 10→spoil_it_p1, 12→spoil_it_p2.
 - 2026-12-26: nuevas portadas floor_13_p1, everybody, santa_skips, four_wishes, every_version_p1, zombie_world_compilation (1280x720). Aplicadas en YouTube: 04 xBSICXISVq0 (lottery_p1), 05 -ILWrQKTDZo (333_p1). Después YouTube devolvió **HTTP 429 "too many thumbnails recently"** (límite diario de miniaturas; ayer se subieron 8). **Pendiente próximo run (máx ~5/día):** 9lT65GSjQEY→lottery_p2, joymETc3wmc (13)→santa_skips, FtbW_Yjgsfw (14)→everybody, NGelrcxkhNw (11)→every_version_p1, N1 four_wishes (id por buscar, Buffer 26-12 13:00), N6 floor_13_p1 (Buffer 27-12), compilación. Sin portada aún: 07 ZhGIXY_tQcE, 09 7X8UmWIcoY8, 15 AaY2GG8WpLI (crear portadas propias sin elementos Marvel).
 - 2026-12-25 22:50: CANAL VERIFICADO. Miniaturas aplicadas en YouTube: 01,06 (red_bracelet p1/p2), 02,08 (what_they_think p1/p2), 03,16 (immune p1/p2), 10,12 (spoil_it p1/p2). Pendiente: 14 everybody_went_except_me (crear portada standalone) y lottery cuando se suba.
+
+- 2026-12-27: aplicadas en YouTube: 9lT65GSjQEY→lottery_p2, joymETc3wmc→santa_skips, FtbW_Yjgsfw→everybody, NGelrcxkhNw→every_version_p1, Su3H0TVGQc0 (17 four_wishes)→four_wishes, 2m7Bft8I4WA (compilación)→zombie_world_compilation. Nueva portada covers/biscuit.jpg (N5). **Pendiente:** N6 floor_13_p1 (Buffer hoy 13:00, buscar id mañana), N5 biscuit (Buffer 28-12), 07 ZhGIXY_tQcE / 09 7X8UmWIcoY8 / 15 AaY2GG8WpLI (crear portadas propias sin elementos Marvel).
