@@ -249,3 +249,24 @@ STORIES2.update({
        ("steps", "breakfast", 1, 1.4), ("sting", "breakfast", 1, 2.0)],
  ),
 })
+
+STORIES2.update({
+ "n5": dict(
+  title="BISCUIT", voice="af_heart", music="piano", speed=1.0,
+  hook="My dog waited at the bus stop for 9 years.", hook_sub="EVERY DAY AT 3:00", banner_col=(255, 255, 255),
+  end_q="What's your pet's name?", end_sub="TELL ME BELOW",
+  scenes=[
+   ("hook",    ["For nine years, my dog Biscuit waited for me at the bus stop. Every day at three."]),
+   ("weather", ["Rain, snow, heat. Didn't matter. Three o'clock, he was there, tail going."]),
+   ("college", ["When I left for college, Mom said he still went every day.", "He'd sit until dark, then walk home alone."]),
+   ("call",    ["Last week, Mom called. Biscuit didn't go to the bus stop.", "He's too old to walk that far now."]),
+   ("bus",     ["I took the first bus home. Eleven hours."]),
+   ("bench",   ["When I stepped off at three o'clock, he was there.", "Mom had carried him in a blanket and set him on the bench."]),
+   ("shoe",    ["His tail moved. Just once. Then he put his head on my shoe, like he always used to."]),
+   ("stay",    ["The vet says we have a few good months left.", "I'm staying home for every single one of them."]),
+  ],
+  sfx=[("birds", "hook", 0, 0.0), ("tick", "hook", 0, 2.5), ("hiss", "weather", 0, 0.0), ("steps", "college", 1, 1.2),
+       ("ding", "call", 0, 0.0), ("hum", "bus", 0, 0.0), ("creak", "bench", 0, 1.2), ("birds", "bench", 1, 0.0),
+       ("birds", "stay", 1, 0.5)],
+ ),
+})

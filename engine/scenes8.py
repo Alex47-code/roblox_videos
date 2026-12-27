@@ -365,3 +365,6 @@ SCENE_FN8 = {
     "n6": dict(hook=n6_hook, press=n6_press, hallway=n6_hallway, door=n6_door, dinner=n6_dinner, sit=n6_sit, run=n6_run,
                breakfast=n6_breakfast),
 }
+
+from scenes9 import SCENE_FN9
+SCENE_FN8.update(SCENE_FN9)

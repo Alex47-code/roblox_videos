@@ -168,7 +168,7 @@ def build(sid):
     t = np.arange(N) / SR
     # dark drone + wind for all
     pad = np.zeros(N)
-    root = 55 if st["music"] in ("sad", "warm") else 49
+    root = 55 if st["music"] in ("sad", "warm", "piano") else 49
     for mult, amp in ((1, 1.0), (1.5, 0.5), (2, 0.5), (2.38 if st["music"] == "sad" else (2.52 if st["music"] == "warm" else 2.12), 0.3)):
         f = root * mult
         pad += amp * np.sin(2 * np.pi * f * t + np.sin(2 * np.pi * 0.07 * t) * 2) * (0.75 + 0.25 * np.sin(2 * np.pi * 0.11 * t + f))
@@ -245,6 +245,21 @@ def build(sid):
                 d = tt(0.35); f = 90 if dr else 140
                 add(mus, np.sin(2 * np.pi * f * d * (1 - 0.3 * d)) * np.exp(-d / 0.09) * np.minimum(d / 0.004, 1), tt0, 0.10 if dr else 0.05)
             tt0 += 0.31; i += 1
+    elif st["music"] == "piano":
+        # soft original piano: slow major arpeggios (I-vi-IV-V in G), gentle and warm, no drums
+        prog = [(0, 4, 7), (-3, 0, 4), (-7, -3, 0), (-5, -1, 2)]
+        tt0 = 0.4; i = 0
+        while tt0 < total - 3:
+            ch = prog[(i // 8) % 4]
+            j = i % 8
+            pat = [0, 1, 2, 1, 2, 1, 0, 1]
+            m = ch[pat[j]] + (12 if j in (2, 4) else 0)
+            y = note(392.0 * 2 ** (m / 12) / 2, 2.2)
+            add(mus, y * np.exp(-tt(2.2)[:len(y)] / 0.9), tt0, 0.05)
+            if j == 0:
+                d = tt(2.4); f = 98.0 * 2 ** (ch[0] / 12)
+                add(mus, np.sin(2 * np.pi * f * d) * np.exp(-d / 1.0) * np.minimum(d / 0.02, 1), tt0, 0.09)
+            tt0 += 0.42; i += 1
     elif st["music"] in ("light", "sneaky"):
         # plucked melody: "light" = bright major pentatonic, "sneaky" = minor pizzicato tiptoe
         if st["music"] == "light":

@@ -42,6 +42,8 @@ SERIES = {
     "four_wishes": dict(title=["FOUR", "WISHES"], top=(34, 16, 52), bottom=(110, 66, 70), accent=(255, 200, 80),
                         hero=dict(who="npc1", colors=dict(shirt=(240, 140, 50), pants=(50, 60, 90), hair=(70, 45, 30), hairstyle="short"),
                                   zombie=0.0, arms="down", face="o"), extra="lamp"),
+    "biscuit": dict(title=["9 YEARS AT", "THE BUS STOP"], top=(255, 190, 100), bottom=(255, 235, 175), accent=(200, 70, 50),
+                    hero=None, extra="biscuit"),
     "every_version": dict(title=["EVERY VERSION", "OF ME"], top=(20, 10, 45), bottom=(90, 50, 120), accent=(200, 130, 255),
                           hero=dict(who="npc1", colors=dict(shirt=(150, 90, 220), pants=(50, 50, 75), hair=(45, 30, 25), hairstyle="short"),
                                     zombie=0.0, arms="wide", face="o"), extra="portals"),
@@ -90,9 +92,16 @@ def make(series, part, out):
         for i, x in enumerate((160, 920, 300, 780)):
             gfx.character(img, "npc1", x, 1400 - (i // 2) * 60, 1.4 - (i // 2) * 0.2, arms="zombie", face="zombie", zombie=1.0,
                           colors=zcolors(rnd), look=0.8 if x > 540 else -0.8)
-    h = dict(s["hero"])
-    who = h.pop("who")
-    gfx.character(img, who, W / 2, 1460, 2.6, **h)
+    if s.get("hero"):
+        h = dict(s["hero"])
+        who = h.pop("who")
+        gfx.character(img, who, W / 2, 1460, 2.6, **h)
+    if ex == "biscuit":
+        from scenes9 import biscuit, bus_stop, clock_sign, trees_autumn, leaves
+        trees_autumn(img, 0.0, 1400)
+        bus_stop(img, 230, 1460)
+        clock_sign(img, 820, 720, 3, 0, 120)
+        biscuit(img, 500, 1470, 3.0, 0.3, wag=1.0)
     if ex == "socks":
         from scenes5 import sock, SOCKS
         for i, (x, y) in enumerate(((170, 1500), (330, 1580), (760, 1580), (910, 1500), (250, 760), (840, 760))):
