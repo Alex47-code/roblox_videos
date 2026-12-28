@@ -18,6 +18,7 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 16 | 16_immune_part2.mp4 | Zombies won't attack me, Part 2: or her 🧟‍♂️ #shorts | 2026-12-25 09:20 | **2026-12-26 01:00 Madrid** (Windsor publish_at, timing test T2) — **PART 2, YouTube only**; not at 19:00, so the 18:56 Instagram task has nothing to post on 12-25 | gtEPVHTcwAA |
 | 18 | 18_lottery_part2.mp4 | Every full moon… Part 2: the horde was a lie 🌕 #shorts | 2026-12-26 09:24 | **2026-12-26 15:00 Madrid** (Windsor publish_at, timing test T4) — **PART 2, YouTube only**. **Nothing at Windsor 19:00 on Sat 26 → the 18:56 Instagram task posts NOTHING today** | 9lT65GSjQEY |
 | 19 | 19_zombie_world_compilation.mp4 | 5 Zombie Stories With Twists You Won't See Coming 🧟 (Zombie World compilation) | 2026-12-27 09:20 | **2026-12-27 16:00 Madrid** (Windsor publish_at; compilation, regularVideo 1920x1080, YouTube only; thumbnail set). Nothing at 19:00 → 18:56 IG task posts NOTHING on Sun 27 | 2m7Bft8I4WA |
+| 22 | 22_grade_powers.mp4 | In my school, your grade becomes your superpower 🤓 #shorts | 2026-12-28 09:27 | **2026-12-28 15:00 Madrid** (Windsor publish_at) — STANDALONE (N7); IG + TikTok via Buffer 15:00; thumbnail grade_powers set. Nothing at 19:00 → 18:56 IG task posts NOTHING | lvUNpl1i2Ic |
 
 ## Approved, pending (upload in this order, one per day)
 
@@ -34,7 +35,8 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 20_floor_13.mp4 | N6 Floor 13 (42.7 s, cover in first 2 frames) | **Part 1** | **Sun 27 13:00 Buffer (YT + IG + TikTok)** | RENDERED + SCHEDULED 2026-12-26 (see Buffer section) |
 | 19_zombie_world_compilation.mp4 | Zombie World compilation (01-05, 3:41, 1920x1080) | compilation — YouTube only (regularVideo) | Sun 27 16:00 Windsor | UPLOADED 2026-12-27 09:20 (2m7Bft8I4WA), thumbnail set |
 | 21_biscuit.mp4 | N5 Biscuit (47.6 s, cover in first 2 frames) | standalone | **Mon 28 13:00 Buffer (YT + IG + TikTok)** | RENDERED + SCHEDULED 2026-12-27 (see Buffer section) |
-| (to render Mon) | N7 Grade Superpowers | standalone | Mon 28 15:00: Windsor YT (publish_at 15:00) + Buffer IG + TikTok 15:00 | APPROVED, render in Monday's run |
+| 22_grade_powers.mp4 | N7 Grade Superpowers (42.7 s, cover first 2 frames) | standalone | Mon 28 15:00: Windsor YT + Buffer IG + TikTok 15:00 | UPLOADED 2026-12-28 (lvUNpl1i2Ic) + SCHEDULED (Buffer) |
+| 23_lie_counter.mp4 | N9 The Lie Counter (59.1 s, cover first 2 frames) | standalone | **Tue 29 13:00 Buffer (YT + IG + TikTok)** — Y1 (planned 13:00) is not approved yet | RENDERED + SCHEDULED 2026-12-28 (see Buffer section) |
 | — | P2-E 3:33 Part 2 | Part 2 | not this week | NOT qualified (05: 845 < median 1,118 at ~45 h) |
 
 (done 2026-12-23) Upload metadata for 12 (D1-P2, Windsor, Wed 23 19:00 Madrid, category 24, not for kids, no AI label): title "Spoil Doomsday and vanish, Part 2: his sign said BEHIND 😨 #shorts" (hook-first Part 2 packaging, tuned from the plan title); description "What would you do? 😨 / Part 2 of \"Spoil Avengers: Doomsday and you vanish at midnight\". Part 1 is on the channel. Comment BEHIND for Part 3! / #avengersdoomsday #storytime #mystery #plottwist #shorts"; tags avengers doomsday, in this town, mystery story, storytime, part 2.
@@ -138,6 +140,13 @@ Buffer scheduled count after 2026-12-26 run: 6 of 10 (3 Sat 13:00 + 3 Sun 13:00)
 Buffer asset 6b30cdc6060acb19829c2331 (cover in first 2 frames, thumbnailOffset 0). Posts: YouTube 6b30cdd4b240e18b8752cf4b (title "My dog waited at the bus stop for 9 years 🐶 #shorts", desc "What's your pet's name? Tell me below 🐶 / More stories on this channel — subscribe! / #dog #wholesome #storytime #animation #shorts"), Instagram 6b30cdd56a8dfd2bf79ab1b8, TikTok 6b30cdd5b240e18b8752cf4c (standalone funnel captions, isAiGenerated true on IG/TikTok only). Planned YouTube tags (not settable via Buffer): dog story, wholesome story, animated story, storytime.
 Buffer scheduled count after 2026-12-27 run: 6 of 10 (3 Sun 13:00 + 3 Mon 13:00).
 
+## Buffer 2026-12-28 15:00 — 22_grade_powers.mp4 (N7, standalone) IG + TikTok only
+Buffer asset 6b321d90e79b84b137712731 (cover in first 2 frames, thumbnailOffset 0). Instagram 6b321d99566862e1b5b5a5f9, TikTok 6b321d99292e10551fc4f383 (standalone funnel captions, isAiGenerated true). YouTube via Windsor (lvUNpl1i2Ic, publish_at 15:00; description "Which grade power would you want? 🤓 Comment A, B, C or F! / More stories on this channel — subscribe! / #funny #school #storytime #animation #shorts"; tags funny story, school story, superpower, animated story).
+
+## Buffer 2026-12-29 13:00 — 23_lie_counter.mp4 (N9, standalone, 59.1 s)
+Buffer asset 6b321e2ad1b0069b8e1a36a8 (cover in first 2 frames, thumbnailOffset 0). Posts: YouTube 6b321e36c62895d0de59e284 (title "In this world, you can see how many lies people tell 🔢 #shorts", desc "Would you want to see everyone's number? 🔢 / More stories on this channel — subscribe! / #inthisworld #storytime #emotional #animation #shorts"), Instagram 6b321e3671989f3988075065, TikTok 6b321e361ba997d516356edb (standalone funnel captions, isAiGenerated true on IG/TikTok only). Planned YouTube tags (not settable via Buffer): in this world, emotional story, animated story, storytime. **Set thumbnail lie_counter.jpg on YouTube once published (find id via Windsor).**
+Buffer scheduled count after 2026-12-28 run: 8 of 10 (3 Mon 13:00 + 2 Mon 15:00 + 3 Tue 13:00).
+
 ## Changes 2026-12-19
 - Buffer YouTube posts for 04 (6b25943b54df89886e5dcf3a) and 05 (6b25943b3371caceac4f7fa2): description changed to hook question + "Part 2 is coming on this channel — subscribe so you don't miss it!" + 5 hashtags (04: #zombie #zombieapocalypse #storytime #plottwist #shorts; 05: #zombie #creepy #horrorstory #mystery #shorts). Titles unchanged.
 - Windsor 19:00 slot on 2026-12-20 is free: next approved story from plan.md goes there (P2-A Red Bracelet Part 2 if approved; YouTube-only, so the 18:56 Instagram task must skip it).
@@ -215,6 +224,11 @@ Buffer scheduled count after 2026-12-27 run: 6 of 10 (3 Sun 13:00 + 3 Mon 13:00)
 | 2026-12-27 09:25 | **17 four_wishes (~21 h, 13:00 Buffer)** | **54** (1 like) — first weak Buffer start | 111 (reach 84, 14.8 s) | 0 |
 | 2026-12-27 09:25 | 18 lottery_p2 (~19 h, 15:00 Windsor T4, YT only) | **36** | – | – |
 | 2026-12-27 09:25 | 01-12 | 691 / 1,163 / 1,322 / 1,152 / 1,040 / 346 / 1,232 / 929 / 1,079 / 367 / 868 / 152 (flat) | – | 0 |
+| 2026-12-28 09:30 | 20 floor_13 (N6, Part 1, ~21 h, 13:00 Buffer) | **194** (0 likes) | 150 (reach 120, **17.6 s avg**) | 0 |
+| 2026-12-28 09:30 | 17 four_wishes (~45 h) / 18 lottery_p2 (~43 h, 15:00 Windsor T4) / 16 immune_p2 (~57 h, 01:00 Windsor T2) | 75 / 86 / 113 | 111 / – / – | 0 |
+| 2026-12-28 09:30 | 19 zombie compilation (~17 h, long-form) | 1 | – | – |
+| 2026-12-28 09:30 | 15 cinema_rules (~69 h) / 13 santa_skips / 14 everybody | 1,195 (still growing) / 1,355 / 169 | 137 / 145 / 247 | 0 |
+| 2026-12-28 09:30 | 01-12 | 691 / 1,163 / 1,322 / 1,152 / 1,040 / 346 / 1,233 / 929 / 1,080 / 367 / 868 / 152 (flat) | – | 0 |
 
 ## Covers (miniaturas)
 - 2026-12-25: portadas por serie en covers/ (engine/covers.py). YouTube rechazó la miniatura de WIuboyMJ5GA: canal NO verificado (youtube.com/verify). Cuando se verifique, aplicar: 01→red_bracelet_p1, 06→red_bracelet_p2, 02→what_they_think_p1, 08→what_they_think_p2, 03→immune_p1, 16→immune_p2, 10→spoil_it_p1, 12→spoil_it_p2.
@@ -222,3 +236,4 @@ Buffer scheduled count after 2026-12-27 run: 6 of 10 (3 Sun 13:00 + 3 Mon 13:00)
 - 2026-12-25 22:50: CANAL VERIFICADO. Miniaturas aplicadas en YouTube: 01,06 (red_bracelet p1/p2), 02,08 (what_they_think p1/p2), 03,16 (immune p1/p2), 10,12 (spoil_it p1/p2). Pendiente: 14 everybody_went_except_me (crear portada standalone) y lottery cuando se suba.
 
 - 2026-12-27: aplicadas en YouTube: 9lT65GSjQEY→lottery_p2, joymETc3wmc→santa_skips, FtbW_Yjgsfw→everybody, NGelrcxkhNw→every_version_p1, Su3H0TVGQc0 (17 four_wishes)→four_wishes, 2m7Bft8I4WA (compilación)→zombie_world_compilation. Nueva portada covers/biscuit.jpg (N5). **Pendiente:** N6 floor_13_p1 (Buffer hoy 13:00, buscar id mañana), N5 biscuit (Buffer 28-12), 07 ZhGIXY_tQcE / 09 7X8UmWIcoY8 / 15 AaY2GG8WpLI (crear portadas propias sin elementos Marvel).
+- 2026-12-28: aplicadas en YouTube: j4Cz9j4SebM (N6)→floor_13_p1, ZhGIXY_tQcE (07)→doom_theory, 7X8UmWIcoY8 (09)→doomsday_60, AaY2GG8WpLI (15)→cinema_rules, lvUNpl1i2Ic (N7)→grade_powers. Nuevas portadas: doom_theory, doomsday_60, cinema_rules, grade_powers, lie_counter (sin personajes ni logos de Marvel). **Pendiente:** N5 biscuit (Buffer 28-12 13:00, buscar id mañana), N9 lie_counter (Buffer 29-12 13:00). Backfill completo: todos los vídeos 01-22 subidos tienen portada salvo N5.

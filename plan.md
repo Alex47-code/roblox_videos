@@ -1,5 +1,7 @@
 # Content plan — week of 2026-12-28 to 2027-01-03 (sent to Alejandro 2026-12-27, WAITING for his ok)
 
+Update 2026-12-28 09:50: no reply from Alejandro yet (Gmail and session checked). Approved and unpublished after today: N4 (Wed 30), N8, N2 → only 3 left, so until he answers the channel runs at 1 YouTube video/day (also the safer choice during the YouTube dip).
+
 Status: the stories marked **[x] approved** below were approved earlier (2026-12-19) and are published automatically. The NEW stories (Y1, Y2, P3-B, F13-P2, H1, B1, F1, J1, plus T3 from 2026-12-25) are **[ ] waiting**. One "ok" from Alejandro approves all of them; he can strike or edit any. T1 (cinema going insane) is withdrawn: the trend is now old.
 
 Why this mix (data up to 2026-12-27): wholesome/seasonal is our best genre on YouTube (N3 Santa 1,348, best ever); twist stories with a strong premise are next (03 Immune 1,322, D8 1,232); Part 2s only work when the Part 1 was strong (P2-B 929 vs P2-C 102 / P2-D 36). So: Part 3 only for the best series (What They Think), a Floor 13 Part 2 only if N6 beats the median at 48 h, year-end trend stories on Dec 29 - Jan 1, and two new Part 1 premises from this week's best early trend ("In my hood everybody… but not me", first seen Dec 17, 0 → 230 creators in a week). Zombie share is lower this week (1 of 14) because the zombie Part 2s of Dec 25-26 flopped; we can raise it again if P3-B does well.
@@ -8,8 +10,8 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
 
 | Day | 13:00 (Buffer: YT + IG + TikTok) | 15:00 (Windsor YT; IG/TikTok via Buffer if standalone) |
 |---|---|---|
-| Mon 28 | N5 Biscuit [x] (SCHEDULED) | N7 Grade Superpowers [x] |
-| Tue 29 | Y1 I Didn't Do Much in 2026 [ ] | P3-B What They Think Part 3 [ ] (YT only) — if not approved: N9 |
+| Mon 28 | N5 Biscuit [x] (SCHEDULED) | N7 Grade Superpowers [x] (UPLOADED lvUNpl1i2Ic, 15:00) |
+| Tue 29 | **N9 The Lie Counter [x] (SCHEDULED 13:00 Buffer, 2026-12-28)** — Y1 moved: not approved yet | P3-B or Y1 at 15:00 Windsor ONLY if Alejandro approves before Tuesday's run; otherwise nothing (1 YouTube video, see YouTube dip) |
 | Wed 30 | N4 New Year's Forgetting [x] (Part 1) | N9 The Lie Counter [x] |
 | Thu 31 | T3 My New Year's Wish [ ] | F13-P2 Floor 13 Part 2 [ ] (YT only, only if N6 ≥ median at 48 h) — else N8 |
 | Fri 1 | Y2 My 2027 Self Knocked [ ] (Part 1) | N8 Soulmate Timer [x] (Part 1) |
@@ -312,7 +314,7 @@ Tentative calendar (Madrid time; reordered by data):
   - breakfast: "This morning, Mom set four plates on the table." / "And said, your sister will be down in a minute."
   - END CARD: "Would you press the button?" + "PART 2 ON YOUTUBE"
 
-## N7 — Grade Superpowers (deadpan comedy)  [x] approved
+## N7 — Grade Superpowers (deadpan comedy)  [x] approved — PUBLISHED 2026-12-28 15:00 (22_grade_powers.mp4)
 - Part: standalone. YouTube + Instagram + TikTok. Voice am_puck, music bouncy, palette bright school yellow and blue.
 - Title: In my school, your grade becomes your superpower 🤓 #shorts
 - Description: Which grade power would you want? 🤓 / #funny #school #storytime #animation #shorts — Tags: funny story, school story, superpower, animated story
@@ -341,7 +343,7 @@ Tentative calendar (Madrid time; reordered by data):
   - photo: "A girl with my face. My eyes. My smile." / "He said, I met her three days ago. She told me she has a twin she's never met."
   - END CARD: "Would you want a soulmate timer?" + "PART 2 ON YOUTUBE"
 
-## N9 — The Lie Counter  [x] approved
+## N9 — The Lie Counter  [x] approved — SCHEDULED 2026-12-29 13:00 (23_lie_counter.mp4)
 - Part: standalone, bittersweet. YouTube + Instagram + TikTok. Voice af_nicole, music soft, palette kitchen morning light.
 - Title: In this world, you can see how many lies people tell 🔢 #shorts
 - Description: Would you want to see everyone's number? 🔢 / #inthisworld #storytime #emotional #animation #shorts — Tags: in this world, emotional story, animated story, storytime
