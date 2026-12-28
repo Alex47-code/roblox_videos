@@ -341,3 +341,6 @@ def b_stay(img, t, T, L):
 SCENE_FN9 = {
     "n5": dict(hook=b_hook, weather=b_weather, college=b_college, call=b_call, bus=b_bus, bench=b_bench, shoe=b_shoe, stay=b_stay),
 }
+
+from scenes10 import SCENE_FN10
+SCENE_FN9.update(SCENE_FN10)

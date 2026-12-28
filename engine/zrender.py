@@ -239,6 +239,6 @@ if __name__ == "__main__":
                       open(f"timeline_{st}.json", "w"), indent=1)
             todo += tl
         todo.sort(key=lambda s: -s["n"])
-        with Pool(2) as pool:
+        with Pool(int(os.environ.get("NPROC", 2))) as pool:
             for r in pool.imap_unordered(render_scene, todo):
                 print("done", r, flush=True)

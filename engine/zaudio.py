@@ -245,6 +245,40 @@ def build(sid):
                 d = tt(0.35); f = 90 if dr else 140
                 add(mus, np.sin(2 * np.pi * f * d * (1 - 0.3 * d)) * np.exp(-d / 0.09) * np.minimum(d / 0.004, 1), tt0, 0.10 if dr else 0.05)
             tt0 += 0.31; i += 1
+    elif st["music"] == "bouncy":
+        # original upbeat school jingle: major-key marimba hops, light kick on beats, offbeat clap
+        mel = [0, 4, 7, 4, 9, 7, 4, None, 2, 5, 9, 5, 7, None, 4, 2, 0, 4, 7, 12, 11, 7, 9, None, 7, 5, 4, 2, 0, None, None, None]
+        tt0 = 0.3; i = 0
+        while tt0 < total - 3:
+            m = mel[i % len(mel)]
+            if m is not None:
+                y = note(523.25 * 2 ** (m / 12), 0.5)
+                add(mus, y * np.exp(-tt(0.5)[:len(y)] / 0.1), tt0, 0.05)
+            if i % 2 == 0:
+                d = tt(0.25)
+                add(mus, np.sin(2 * np.pi * 70 * d * (1 - 0.5 * d)) * np.exp(-d / 0.06) * np.minimum(d / 0.003, 1), tt0, 0.14)
+            else:
+                m2 = int(0.04 * SR)
+                y2 = rng.standard_normal(m2); y2 = y2 - lowpass(y2, 4)
+                add(mus, y2 * np.exp(-np.arange(m2) / (0.008 * SR)), tt0, 0.035)
+            tt0 += 0.24; i += 1
+    elif st["music"] == "soft":
+        # original tender music box over a warm sustained pad (F major, slow), for bittersweet stories
+        mel = [0, None, 4, None, 7, None, 9, 7, 4, None, None, None, 5, None, 9, None, 12, None, 11, 9, 7, None, None, None]
+        chords = [(0, 4, 7), (5, 9, 12), (-3, 0, 4), (-5, -1, 2)]
+        tt0 = 0.4; i = 0
+        while tt0 < total - 3:
+            m = mel[i % len(mel)]
+            if m is not None:
+                y = note(698.46 * 2 ** (m / 12), 1.8)
+                add(mus, y * np.exp(-tt(1.8)[:len(y)] / 0.7), tt0, 0.035)
+            if i % 12 == 0:
+                ch = chords[(i // 12) % 4]
+                d = tt(5.0)
+                env = np.minimum(d / 1.0, 1) * np.exp(-d / 3.0)
+                y = sum(np.sin(2 * np.pi * 174.61 * 2 ** (c / 12) * d) for c in ch) / 3
+                add(mus, y * env, tt0, 0.06)
+            tt0 += 0.4; i += 1
     elif st["music"] == "piano":
         # soft original piano: slow major arpeggios (I-vi-IV-V in G), gentle and warm, no drums
         prog = [(0, 4, 7), (-3, 0, 4), (-7, -3, 0), (-5, -1, 2)]

@@ -47,6 +47,21 @@ SERIES = {
     "every_version": dict(title=["EVERY VERSION", "OF ME"], top=(20, 10, 45), bottom=(90, 50, 120), accent=(200, 130, 255),
                           hero=dict(who="npc1", colors=dict(shirt=(150, 90, 220), pants=(50, 50, 75), hair=(45, 30, 25), hairstyle="short"),
                                     zombie=0.0, arms="wide", face="o"), extra="portals"),
+    "doom_theory": dict(title=["THE DOOMSDAY", "THEORY"], top=(20, 10, 30), bottom=(70, 30, 60), accent=(120, 255, 140),
+                        hero=dict(who="npc1", colors=dict(shirt=(60, 70, 90), pants=(40, 40, 55), hair=(30, 25, 25), hairstyle="short"),
+                                  zombie=0.0, arms="wide", face="o"), extra="bubble:Theory or truth?"),
+    "doomsday_60": dict(title=["DOOMSDAY", "IN 60 SECONDS"], top=(30, 20, 50), bottom=(150, 40, 50), accent=(255, 200, 60),
+                        hero=dict(who="npc1", colors=dict(shirt=(230, 160, 50), pants=(50, 50, 80), hair=(60, 40, 30), hairstyle="short"),
+                                  zombie=0.0, arms="hold", face="smile"), extra="timer"),
+    "cinema_rules": dict(title=["CINEMA", "RULES"], top=(40, 10, 20), bottom=(130, 30, 50), accent=(255, 220, 90),
+                         hero=dict(who="npc1", colors=dict(shirt=(80, 150, 220), pants=(40, 40, 60), hair=(120, 70, 40), hairstyle="pony"),
+                                   zombie=0.0, arms="hold", face="o"), extra="popcorn"),
+    "grade_powers": dict(title=["GRADE", "SUPERPOWERS"], top=(255, 230, 130), bottom=(255, 200, 70), accent=(50, 110, 210),
+                         hero=dict(who="npc1", colors=dict(shirt=(60, 120, 220), pants=(40, 50, 80), hair=(170, 90, 40), hairstyle="short"),
+                                   zombie=0.0, arms="up", face="smile"), extra="grades"),
+    "lie_counter": dict(title=["THE LIE", "COUNTER"], top=(250, 215, 160), bottom=(240, 180, 130), accent=(240, 190, 60),
+                        hero=dict(who="npc1", colors=dict(shirt=(110, 160, 200), pants=(70, 70, 90), hair=(120, 75, 45), hairstyle="bun"),
+                                  zombie=0.0, arms="down", face="smile"), extra="lietag", hero_y=1760, hero_s=2.2),
 }
 
 def badge(d, text, accent):
@@ -92,10 +107,16 @@ def make(series, part, out):
         for i, x in enumerate((160, 920, 300, 780)):
             gfx.character(img, "npc1", x, 1400 - (i // 2) * 60, 1.4 - (i // 2) * 0.2, arms="zombie", face="zombie", zombie=1.0,
                           colors=zcolors(rnd), look=0.8 if x > 540 else -0.8)
+    if ex == "timer":
+        digital(img, "0:60", W / 2, 1680, 200, col=(255, 200, 60))
+    if ex == "grades":
+        from scenes2 import card
+        for i, (g, c) in enumerate((("A", (40, 170, 80)), ("B", (50, 110, 210)), ("C", (150, 90, 200)), ("F", (220, 40, 40)))):
+            card(img, 170 + i * 247, 1640 + (i % 2) * 60, 190, 190, g, c, 130, ang=(-6, 4, -3, 7)[i])
     if s.get("hero"):
         h = dict(s["hero"])
         who = h.pop("who")
-        gfx.character(img, who, W / 2, 1460, 2.6, **h)
+        gfx.character(img, who, W / 2, s.get("hero_y", 1460), s.get("hero_s", 2.6), **h)
     if ex == "biscuit":
         from scenes9 import biscuit, bus_stop, clock_sign, trees_autumn, leaves
         trees_autumn(img, 0.0, 1400)
@@ -109,6 +130,12 @@ def make(series, part, out):
     if ex == "lamp":
         from scenes7 import oil_lamp
         oil_lamp(img, W / 2 + 230, 1560, 1.2, shine=1.0)
+    if ex == "popcorn":
+        from scenes2 import popcorn
+        popcorn(img, 230, 1560, 2.2); popcorn(img, 850, 1560, 2.2)
+    if ex == "lietag":
+        from scenes10 import lie_tag
+        lie_tag(img, W / 2, 700, 1, 2.4, col=(240, 190, 60))
     if ex.startswith("bubble:"):
         gfx.bubble(img, W / 2, 560, ex.split(":", 1)[1], 64, col=(255, 240, 160))
     d = ImageDraw.Draw(img)

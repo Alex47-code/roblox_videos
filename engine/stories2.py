@@ -270,3 +270,44 @@ STORIES2.update({
        ("birds", "stay", 1, 0.5)],
  ),
 })
+
+STORIES2.update({
+ "n7": dict(
+  title="GRADE POWERS", voice="am_puck", music="bouncy", speed=1.06,
+  hook="Your test score decides your superpower.", hook_sub="IN MY SCHOOL", banner_col=(255, 255, 255),
+  end_q="Which grade power would you want?", end_sub="A, B, C OR F?",
+  scenes=[
+   ("hook",   ["In my school, your test score decides your superpower for the week."]),
+   ("powers", ["A means flying. B means super speed.", "C means you turn invisible, but only when nobody is looking. Which is useless."]),
+   ("f",      ["I got an F. F means you can talk to furniture."]),
+   ("laugh",  ["Everyone laughed. The A kids flew to lunch.", "I walked. With a chair named Gary."]),
+   ("exams",  ["But then came exam week. And nobody knows more about exams than the desks.", "They've been under every test for forty years."]),
+   ("help",   ["My desk whispered every answer. Gary coached my breathing.", "The pencil sharpener warned me, question twelve is a trick."]),
+   ("score",  ["I got the first perfect score in school history."]),
+   ("fly",    ["My new power for the week? Flying.", "I miss Gary."]),
+  ],
+  sfx=[("bells", "hook", 0, 0.2), ("hiss", "powers", 0, 0.3), ("hiss", "powers", 0, 1.6), ("ding", "powers", 1, 2.6),
+       ("paper", "f", 0, 0.0), ("sting", "f", 0, 1.3), ("cheer", "laugh", 0, 0.3), ("steps", "laugh", 1, 0.2),
+       ("tick", "exams", 0, 0.8), ("creak", "exams", 1, 0.4), ("paper", "help", 0, 0.4), ("ding", "help", 1, 1.6),
+       ("cheer", "score", 0, 1.2), ("bells", "score", 0, 1.4), ("hiss", "fly", 0, 1.0), ("creak", "fly", 1, 0.3)],
+ ),
+ "n9": dict(
+  title="THE LIE COUNTER", voice="af_nicole", music="soft", speed=1.0,
+  hook="Everyone has a number: how many lies they told today.", hook_sub="IN THIS WORLD", banner_col=(255, 235, 170),
+  end_q="Would you want to see everyone's number?", end_sub="",
+  scenes=[
+   ("hook",    ["In this world, everyone has a number floating above their head.", "How many lies they told today."]),
+   ("friends", ["My best friend Ava is always at zero.", "My little brother hits fifty before breakfast."]),
+   ("mom",     ["And my mom is always at exactly one. Every day. For a whole year."]),
+   ("wonder",  ["I always wondered what that one lie was."]),
+   ("phone",   ["Today, I heard her on the phone in the kitchen.", "She kept saying, okay. Okay. I understand."]),
+   ("ask",     ["When she hung up, I asked her, Mom, are you okay?"]),
+   ("fine",    ["She smiled and said, I'm fine, sweetheart."]),
+   ("number",  ["And the number above her head went from zero to one."]),
+   ("hug",     ["So I didn't say anything. I just hugged her. For a really long time."]),
+  ],
+  sfx=[("birds", "hook", 0, 0.0), ("ding", "hook", 1, 0.3), ("ding", "friends", 0, 1.0), ("tick", "friends", 1, 0.3),
+       ("tick", "mom", 0, 1.5), ("hum", "phone", 0, 0.5), ("ding", "ask", 0, 0.0), ("heartbeat", "fine", 0, 0.8),
+       ("ding", "number", 0, 1.6), ("birds", "hug", 0, 0.5)],
+ ),
+})
