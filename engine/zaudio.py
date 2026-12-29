@@ -279,6 +279,25 @@ def build(sid):
                 y = sum(np.sin(2 * np.pi * 174.61 * 2 ** (c / 12) * d) for c in ch) / 3
                 add(mus, y * env, tt0, 0.06)
             tt0 += 0.4; i += 1
+    elif st["music"] == "sparkle":
+        # original eerie-sparkle: glassy celesta arpeggio in D minor with a bright major-7 shimmer, slow tick pulse (countdown feel)
+        mel = [0, 7, 12, 15, 19, 15, 12, 7, 2, 9, 14, 17, 21, 17, 14, None, -2, 5, 10, 14, 17, 14, 10, 5, 0, 7, 11, 14, 19, None, None, None]
+        tt0 = 0.35; i = 0
+        while tt0 < total - 3:
+            m = mel[i % len(mel)]
+            if m is not None:
+                y = note(587.33 * 2 ** (m / 12) / 2, 1.1)
+                add(mus, y * np.exp(-tt(1.1)[:len(y)] / 0.3), tt0, 0.04)
+                y2 = note(587.33 * 2 ** ((m + 12) / 12) / 2 * 1.006, 0.6)
+                add(mus, y2 * np.exp(-tt(0.6)[:len(y2)] / 0.12), tt0 + 0.03, 0.012)
+            if i % 4 == 0:
+                m2 = int(0.03 * SR)
+                y3 = rng.standard_normal(m2); y3 = y3 - lowpass(y3, 3)
+                add(mus, y3 * np.exp(-np.arange(m2) / (0.004 * SR)), tt0, 0.05)
+            if i % 16 == 0:
+                d = tt(2.0)
+                add(mus, np.sin(2 * np.pi * 73.4 * d) * np.exp(-d / 0.9) * np.minimum(d / 0.05, 1), tt0, 0.12)
+            tt0 += 0.29; i += 1
     elif st["music"] == "piano":
         # soft original piano: slow major arpeggios (I-vi-IV-V in G), gentle and warm, no drums
         prog = [(0, 4, 7), (-3, 0, 4), (-7, -3, 0), (-5, -1, 2)]

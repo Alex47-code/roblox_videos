@@ -311,3 +311,26 @@ STORIES2.update({
        ("ding", "number", 0, 1.6), ("birds", "hug", 0, 0.5)],
  ),
 })
+
+STORIES2.update({
+ "n4": dict(
+  title="NEW YEAR'S FORGETTING", voice="am_liam", music="sparkle", speed=1.04, part1=True,
+  hook="At midnight on New Year's, everyone forgets one person.", hook_sub="IN THIS WORLD", banner_col=(255, 225, 120),
+  end_q="Who would you write a note about?", end_sub="",
+  scenes=[
+   ("hook",      ["In this world, at midnight on New Year's Eve, everyone forgets one person."]),
+   ("forget",    ["Nobody chooses who. You wake up on January first, and someone is just gone.", "Their photos are still there. Their name means nothing."]),
+   ("notes",     ["So every year, we write notes to ourselves.", "Your best friend is Leo. You love him. Find him."]),
+   ("mom",       ["This year, I wrote twenty notes about my mom, and taped them everywhere."]),
+   ("fireworks", ["At midnight, the fireworks went off.", "I held my breath."]),
+   ("morning",   ["In the morning, I read every note. I remembered Mom. I remembered everyone.", "It worked."]),
+   ("kitchen",   ["Then I went downstairs. Mom was crying at the table,", "holding a note in her own handwriting. It said, you have a son. Please remember him."]),
+   ("who",       ["She looked up at me and whispered, who are you?"]),
+  ],
+  sfx=[("bells", "hook", 0, 2.2), ("hiss", "hook", 0, 0.3), ("crack", "hook", 0, 2.5), ("ding", "forget", 0, 2.0),
+       ("paper", "notes", 0, 0.4), ("paper", "notes", 1, 0.0), ("paper", "mom", 0, 0.8), ("paper", "mom", 0, 2.0),
+       ("hiss", "fireworks", 0, 0.1), ("crack", "fireworks", 0, 0.6), ("crack", "fireworks", 0, 1.2), ("heartbeat", "fireworks", 1, 0.0),
+       ("birds", "morning", 0, 0.0), ("ding", "morning", 1, 0.0), ("steps", "kitchen", 0, 0.0), ("paper", "kitchen", 1, 0.0),
+       ("heartbeat", "who", 0, 0.0), ("sting", "who", 0, 1.6)],
+ ),
+})

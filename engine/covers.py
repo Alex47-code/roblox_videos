@@ -62,6 +62,10 @@ SERIES = {
     "lie_counter": dict(title=["THE LIE", "COUNTER"], top=(250, 215, 160), bottom=(240, 180, 130), accent=(240, 190, 60),
                         hero=dict(who="npc1", colors=dict(shirt=(110, 160, 200), pants=(70, 70, 90), hair=(120, 75, 45), hairstyle="bun"),
                                   zombie=0.0, arms="down", face="smile"), extra="lietag", hero_y=1760, hero_s=2.2),
+    "new_years_forgetting": dict(title=["NEW YEAR'S", "FORGETTING"], top=(8, 14, 48), bottom=(40, 40, 100), accent=(255, 200, 70),
+                                 hero=dict(who="npc1", colors=dict(shirt=(90, 170, 190), pants=(60, 60, 85), hair=(150, 90, 50), hairstyle="bun"),
+                                           zombie=0.0, arms="down", face="o"), extra="nyfireworks", hero_y=1440, hero_s=2.0),
+
 }
 
 def badge(d, text, accent):
@@ -133,9 +137,17 @@ def make(series, part, out):
     if ex == "popcorn":
         from scenes2 import popcorn
         popcorn(img, 230, 1560, 2.2); popcorn(img, 850, 1560, 2.2)
+    if ex == "nyfireworks":
+        from scenes11 import firework, sticky, clock11, FW
+        for i, (x, y, r) in enumerate(((210, 700, 200), (870, 680, 200), (540, 560, 140))):
+            firework(img, x, y, 0.0, 0.5, FW[i], r, seed=i)
+        clock11(img, W / 2, 1780, "12:00", 0.9, col=(255, 90, 110))
     if ex == "lietag":
         from scenes10 import lie_tag
         lie_tag(img, W / 2, 700, 1, 2.4, col=(240, 190, 60))
+    if ex == "nyfireworks":
+        from scenes11 import sticky
+        sticky(img, 860, 1080, "you have a SON. remember him.", 0.8, ang=8, col=(255, 250, 235), sz=44)
     if ex.startswith("bubble:"):
         gfx.bubble(img, W / 2, 560, ex.split(":", 1)[1], 64, col=(255, 240, 160))
     d = ImageDraw.Draw(img)

@@ -497,3 +497,6 @@ SCENE_FN10 = {
     "n9": dict(hook=l9_hook, friends=l9_friends, mom=l9_mom, wonder=l9_wonder, phone=l9_phone, ask=l9_ask, fine=l9_fine,
                number=l9_number, hug=l9_hug),
 }
+
+from scenes11 import SCENE_FN11
+SCENE_FN10.update(SCENE_FN11)
