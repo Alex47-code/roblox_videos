@@ -1,5 +1,7 @@
 # Content plan — week of 2026-12-28 to 2027-01-03 (sent to Alejandro 2026-12-27, WAITING for his ok)
 
+Update 2026-12-29 09:30: still no reply (Gmail checked). N4 uploaded for Wed 30 15:00. Approved and unpublished left: N8 (Thu 31 13:00 Buffer), N2 (Fri 1) + the Doomsday compilation (Sat 2). F13-P2 does NOT qualify (N6 353 views at ~45 h, median ~1,040). After Sat 2 there is nothing approved.
+
 Update 2026-12-28 09:50: no reply from Alejandro yet (Gmail and session checked). Approved and unpublished after today: N4 (Wed 30), N8, N2 → only 3 left, so until he answers the channel runs at 1 YouTube video/day (also the safer choice during the YouTube dip).
 
 Status: the stories marked **[x] approved** below were approved earlier (2026-12-19) and are published automatically. The NEW stories (Y1, Y2, P3-B, F13-P2, H1, B1, F1, J1, plus T3 from 2026-12-25) are **[ ] waiting**. One "ok" from Alejandro approves all of them; he can strike or edit any. T1 (cinema going insane) is withdrawn: the trend is now old.
@@ -12,7 +14,7 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
 |---|---|---|
 | Mon 28 | N5 Biscuit [x] (SCHEDULED) | N7 Grade Superpowers [x] (UPLOADED lvUNpl1i2Ic, 15:00) |
 | Tue 29 | **N9 The Lie Counter [x] (SCHEDULED 13:00 Buffer, 2026-12-28)** — Y1 moved: not approved yet | P3-B or Y1 at 15:00 Windsor ONLY if Alejandro approves before Tuesday's run; otherwise nothing (1 YouTube video, see YouTube dip) |
-| Wed 30 | N4 New Year's Forgetting [x] (Part 1) | N9 The Lie Counter [x] |
+| Wed 30 | — | **N4 New Year's Forgetting [x] (Part 1) — UPLOADED Windsor KPIE0arAjz4, publishes 15:00; IG + TikTok Buffer 15:00** |
 | Thu 31 | T3 My New Year's Wish [ ] | F13-P2 Floor 13 Part 2 [ ] (YT only, only if N6 ≥ median at 48 h) — else N8 |
 | Fri 1 | Y2 My 2027 Self Knocked [ ] (Part 1) | N8 Soulmate Timer [x] (Part 1) |
 | Sat 2 | B1 365 Buttons [ ] (Part 1) | Compilation "Doomsday week" (6 approved videos, regularVideo, 16:00) |
@@ -269,7 +271,7 @@ Tentative calendar (Madrid time; reordered by data):
   - door: "Then, downstairs, the doorbell rang." / "And my sister screamed louder than I've ever heard her."
   - END CARD: "Who would you want at your door?"
 
-## N4 — New Year's Forgetting (seasonal, hold for Dec 30-31)  [x] approved
+## N4 — New Year's Forgetting (seasonal, hold for Dec 30-31)  [x] approved — UPLOADED 2026-12-29 (24_new_years_forgetting.mp4, KPIE0arAjz4), publishes Wed 30 15:00 Windsor + IG/TikTok Buffer 15:00
 - Part: Part 1. YouTube + Instagram + TikTok. Voice am_liam (new), music eerie-sparkle, palette fireworks on navy.
 - Title: At midnight on New Year's, everyone forgets one person 🎆 #shorts
 - Description: Who would you write a note about? 🎆 / Part 2 coming on the channel — subscribe! / #newyear #storytime #inthisworld #plottwist #shorts — Tags: new year story, in this world, plot twist, animated story
