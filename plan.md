@@ -1,5 +1,7 @@
 # Content plan — week of 2026-12-28 to 2027-01-03 (sent to Alejandro 2026-12-27, WAITING for his ok)
 
+Update 2026-12-30 09:30: still no reply (Gmail checked). N9 failed on YouTube (Buffer daily limit; IG/TikTok posted) → YouTube Sun 3 15:00 via Windsor. N8 uploaded for Thu 31 15:00 (Windsor + IG/TikTok Buffer). Left: N2 (Fri 1 15:00), Doomsday compilation (Sat 2 16:00), N9 YouTube (Sun 3). After Sun 3 nothing approved; T3/Y1 expire after Dec 31.
+
 Update 2026-12-29 09:30: still no reply (Gmail checked). N4 uploaded for Wed 30 15:00. Approved and unpublished left: N8 (Thu 31 13:00 Buffer), N2 (Fri 1) + the Doomsday compilation (Sat 2). F13-P2 does NOT qualify (N6 353 views at ~45 h, median ~1,040). After Sat 2 there is nothing approved.
 
 Update 2026-12-28 09:50: no reply from Alejandro yet (Gmail and session checked). Approved and unpublished after today: N4 (Wed 30), N8, N2 → only 3 left, so until he answers the channel runs at 1 YouTube video/day (also the safer choice during the YouTube dip).
@@ -331,7 +333,7 @@ Tentative calendar (Madrid time; reordered by data):
   - fly: "My new power for the week? Flying." / "I miss Gary."
   - END CARD: "Which grade power would you want?"
 
-## N8 — Soulmate Timer  [x] approved
+## N8 — Soulmate Timer  [x] approved — UPLOADED 2026-12-30 (25_soulmate_timer.mp4, J-571difYsM), publishes Thu 31 15:00 Windsor + IG/TikTok Buffer 15:00
 - Part: Part 1. YouTube + Instagram + TikTok. Voice af_bella, music romantic-tense, palette pink and teal.
 - Title: My soulmate timer hit zero. His said 3 days ago ❤️ #shorts
 - Description: Would you want a soulmate timer? ❤️ / Part 2 coming on the channel — subscribe! / #romance #storytime #inthisworld #plottwist #shorts — Tags: soulmate story, romance story, in this world, animated story
@@ -345,7 +347,7 @@ Tentative calendar (Madrid time; reordered by data):
   - photo: "A girl with my face. My eyes. My smile." / "He said, I met her three days ago. She told me she has a twin she's never met."
   - END CARD: "Would you want a soulmate timer?" + "PART 2 ON YOUTUBE"
 
-## N9 — The Lie Counter  [x] approved — SCHEDULED 2026-12-29 13:00 (23_lie_counter.mp4)
+## N9 — The Lie Counter  [x] approved — IG/TikTok POSTED 2026-12-29; YouTube FAILED (Buffer limit) → Windsor Sun 3 15:00 (23_lie_counter.mp4)
 - Part: standalone, bittersweet. YouTube + Instagram + TikTok. Voice af_nicole, music soft, palette kitchen morning light.
 - Title: In this world, you can see how many lies people tell 🔢 #shorts
 - Description: Would you want to see everyone's number? 🔢 / #inthisworld #storytime #emotional #animation #shorts — Tags: in this world, emotional story, animated story, storytime
