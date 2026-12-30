@@ -332,3 +332,6 @@ SCENE_FN11 = {
     "n4": dict(hook=f4_hook, forget=f4_forget, notes=f4_notes, mom=f4_mom, fireworks=f4_fireworks, morning=f4_morning,
                kitchen=f4_kitchen, who=f4_who),
 }
+
+from scenes12 import SCENE_FN12
+SCENE_FN11.update(SCENE_FN12)

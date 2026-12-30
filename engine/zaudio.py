@@ -298,6 +298,21 @@ def build(sid):
                 d = tt(2.0)
                 add(mus, np.sin(2 * np.pi * 73.4 * d) * np.exp(-d / 0.9) * np.minimum(d / 0.05, 1), tt0, 0.12)
             tt0 += 0.29; i += 1
+    elif st["music"] == "romance":
+        # original romantic-tense: plucked harp-like arpeggio (A minor -> F -> C -> E7) over a soft heartbeat pulse
+        prog = [(0, 3, 7), (-4, 0, 3), (3, 7, 10), (-1, 3, 6)]
+        tt0 = 0.35; i = 0
+        while tt0 < total - 3:
+            ch = prog[(i // 6) % 4]
+            j = i % 6
+            m = ch[[0, 1, 2, 1, 2, 1][j]] + (12 if j in (2, 4) else 0)
+            y = note(440.0 * 2 ** (m / 12) / 2, 1.4)
+            add(mus, y * np.exp(-tt(1.4)[:len(y)] / 0.35), tt0, 0.045)
+            if j == 0:
+                for k_, off in ((0, 0.0), (1, 0.22)):   # heartbeat lub-dub
+                    d = tt(0.35)
+                    add(mus, np.sin(2 * np.pi * (58 if k_ == 0 else 52) * d) * np.exp(-d / 0.08), tt0 + off, 0.16 if k_ == 0 else 0.11)
+            tt0 += 0.33; i += 1
     elif st["music"] == "piano":
         # soft original piano: slow major arpeggios (I-vi-IV-V in G), gentle and warm, no drums
         prog = [(0, 4, 7), (-3, 0, 4), (-7, -3, 0), (-5, -1, 2)]

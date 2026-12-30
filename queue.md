@@ -243,6 +243,12 @@ Buffer scheduled count after 2026-12-29 run: 5 of 10 (3 Tue 13:00 N9 + 2 Wed 15:
 | 2026-12-29 09:25 | 15 cinema_rules (~93 h) / 13 santa_skips | 1,204 / 1,357 | 137 / – | 0 |
 | 2026-12-29 09:25 | 01-12, 14 | 691 / 1,163 / 1,322 / 1,152 / 1,040 / 346 / 1,234 / 929 / 1,080 / 367 / 868 / 152 / 170 (flat) | – | 0 |
 
+| 2026-12-30 09:30 | **23 lie_counter (N9)** | **NOT PUBLISHED on YouTube**: Buffer refused it at 13:00 Tue 29 ("would go over this channel's daily posting limit") | 136 (reach 115, 15.6 s avg) | 0 |
+| 2026-12-30 09:30 | 21 biscuit (N5, ~45 h, 13:00 Buffer) | **633** (18 likes, 4 comments) — doubled on day 2 (306 → 633) | 128 (reach 114, 13.3 s) | 0 |
+| 2026-12-30 09:30 | 22 grade_powers (N7, ~43 h, 15:00 Windsor) | 901 (17 likes) | 143 (reach 108, 17.7 s) | 0 |
+| 2026-12-30 09:30 | 20 floor_13 / 17 four_wishes / 18 lottery_p2 / 16 immune_p2 / 19 compilation | 357 / 76 / 86 / 116 / 1 | – | 0 |
+| 2026-12-30 09:30 | 15 cinema_rules / 13 santa_skips / 01-12, 14 | 1,204 / 1,357 / flat (691 / 1,163 / 1,323 / 1,152 / 1,040 / 346 / 1,235 / 929 / 1,080 / 367 / 868 / 152 / 170) | – | 0 |
+
 ## Covers (miniaturas)
 - 2026-12-25: portadas por serie en covers/ (engine/covers.py). YouTube rechazó la miniatura de WIuboyMJ5GA: canal NO verificado (youtube.com/verify). Cuando se verifique, aplicar: 01→red_bracelet_p1, 06→red_bracelet_p2, 02→what_they_think_p1, 08→what_they_think_p2, 03→immune_p1, 16→immune_p2, 10→spoil_it_p1, 12→spoil_it_p2.
 - 2026-12-26: nuevas portadas floor_13_p1, everybody, santa_skips, four_wishes, every_version_p1, zombie_world_compilation (1280x720). Aplicadas en YouTube: 04 xBSICXISVq0 (lottery_p1), 05 -ILWrQKTDZo (333_p1). Después YouTube devolvió **HTTP 429 "too many thumbnails recently"** (límite diario de miniaturas; ayer se subieron 8). **Pendiente próximo run (máx ~5/día):** 9lT65GSjQEY→lottery_p2, joymETc3wmc (13)→santa_skips, FtbW_Yjgsfw (14)→everybody, NGelrcxkhNw (11)→every_version_p1, N1 four_wishes (id por buscar, Buffer 26-12 13:00), N6 floor_13_p1 (Buffer 27-12), compilación. Sin portada aún: 07 ZhGIXY_tQcE, 09 7X8UmWIcoY8, 15 AaY2GG8WpLI (crear portadas propias sin elementos Marvel).

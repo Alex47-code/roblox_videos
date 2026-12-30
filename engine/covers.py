@@ -66,6 +66,9 @@ SERIES = {
                                  hero=dict(who="npc1", colors=dict(shirt=(90, 170, 190), pants=(60, 60, 85), hair=(150, 90, 50), hairstyle="bun"),
                                            zombie=0.0, arms="down", face="o"), extra="nyfireworks", hero_y=1440, hero_s=2.0),
 
+    "soulmate_timer": dict(title=["SOULMATE", "TIMER"], top=(255, 150, 190), bottom=(60, 190, 195), accent=(255, 70, 150),
+                           hero=dict(who="npc1", colors=dict(shirt=(245, 120, 175), pants=(60, 70, 110), hair=(70, 40, 30), hairstyle="long"),
+                                     zombie=0.0, arms="down", face="o"), extra="soulwrist", hero_y=1500, hero_s=2.2),
 }
 
 def badge(d, text, accent):
@@ -148,6 +151,10 @@ def make(series, part, out):
     if ex == "nyfireworks":
         from scenes11 import sticky
         sticky(img, 860, 1080, "you have a SON. remember him.", 0.8, ang=8, col=(255, 250, 235), sz=44)
+    if ex == "soulwrist":
+        from scenes12 import wrist, heart_icon
+        wrist(img, W / 2 + 60, 655, 0.72, "00:00:00", col=(255, 70, 150), sleeve=(30, 160, 165))
+        heart_icon(img, 860, 1080, 60, (255, 70, 150))
     if ex.startswith("bubble:"):
         gfx.bubble(img, W / 2, 560, ex.split(":", 1)[1], 64, col=(255, 240, 160))
     d = ImageDraw.Draw(img)

@@ -334,3 +334,24 @@ STORIES2.update({
        ("heartbeat", "who", 0, 0.0), ("sting", "who", 0, 1.6)],
  ),
 })
+
+STORIES2.update({
+ "n8": dict(
+  title="SOULMATE TIMER", voice="af_bella", music="romance", speed=1.04, part1=True,
+  hook="Everyone has a timer counting down to their soulmate.", hook_sub="IN THIS WORLD", banner_col=(255, 170, 210),
+  end_q="Would you want a soulmate timer?", end_sub="",
+  scenes=[
+   ("hook",  ["In this world, everyone has a timer on their wrist,", "counting down to the second you meet your soulmate."]),
+   ("zero",  ["Mine hit zero today. In the middle of a math test."]),
+   ("door",  ["I looked up. The only person walking in was the new transfer student."]),
+   ("pale",  ["He looked at his wrist. Then at me. And went pale."]),
+   ("wrist", ["Because his timer didn't say zero.", "It said, met. Three days ago."]),
+   ("lunch", ["At lunch, he sat down across from me and showed me a photo on his phone."]),
+   ("photo", ["A girl with my face. My eyes. My smile.", "He said, I met her three days ago. She told me she has a twin she's never met."]),
+  ],
+  sfx=[("tick", "hook", 0, 0.2), ("heartbeat", "hook", 1, 0.4), ("tick", "zero", 0, 0.2), ("ding", "zero", 0, 1.3), ("sting", "zero", 0, 1.4),
+       ("creak", "door", 0, 0.5), ("steps", "door", 0, 1.6), ("heartbeat", "pale", 0, 0.8), ("sting", "pale", 0, 2.2),
+       ("ding", "wrist", 1, 0.0), ("sting", "wrist", 1, 0.9), ("steps", "lunch", 0, 0.2), ("paper", "lunch", 0, 2.6),
+       ("heartbeat", "photo", 0, 0.0), ("sting", "photo", 1, 3.2)],
+ ),
+})
