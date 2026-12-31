@@ -298,6 +298,24 @@ def build(sid):
                 d = tt(2.0)
                 add(mus, np.sin(2 * np.pi * 73.4 * d) * np.exp(-d / 0.9) * np.minimum(d / 0.05, 1), tt0, 0.12)
             tt0 += 0.29; i += 1
+    elif st["music"] == "hush":
+        # original hushed folk: slow plucked dulcimer-like melody in E minor (dorian colour) over a soft clock-tick pulse
+        mel = [0, None, 3, 5, 7, None, 5, 3, 2, None, None, None, 0, None, 3, 5, 9, None, 7, 5, 3, None, None, None]
+        tt0 = 0.4; i = 0
+        while tt0 < total - 3:
+            m = mel[i % len(mel)]
+            if m is not None:
+                f0 = 329.63 * 2 ** (m / 12)
+                y = note(f0, 1.6) + 0.35 * note(f0 * 2.003, 1.6)
+                add(mus, y * np.exp(-tt(1.6)[:len(y)] / 0.55), tt0, 0.04)
+            if i % 2 == 0:
+                m2 = int(0.02 * SR)
+                y3 = rng.standard_normal(m2); y3 = y3 - lowpass(y3, 3)
+                add(mus, y3 * np.exp(-np.arange(m2) / (0.003 * SR)), tt0, 0.035)
+            if i % 12 == 0:
+                d = tt(3.0)
+                add(mus, np.sin(2 * np.pi * 82.41 * d) * np.exp(-d / 1.2) * np.minimum(d / 0.2, 1), tt0, 0.09)
+            tt0 += 0.42; i += 1
     elif st["music"] == "romance":
         # original romantic-tense: plucked harp-like arpeggio (A minor -> F -> C -> E7) over a soft heartbeat pulse
         prog = [(0, 3, 7), (-4, 0, 3), (3, 7, 10), (-1, 3, 6)]

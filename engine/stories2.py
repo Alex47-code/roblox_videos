@@ -355,3 +355,24 @@ STORIES2.update({
        ("heartbeat", "photo", 0, 0.0), ("sting", "photo", 1, 3.2)],
  ),
 })
+
+STORIES2.update({
+ "n2": dict(
+  title="EVERY WORD COSTS A DAY", voice="af_nicole", music="hush", speed=1.02, part1=True,
+  hook="Every word you say out loud takes one day off your life.", hook_sub="IN THIS TOWN", banner_col=(250, 225, 170),
+  end_q="What would you say with one sentence?", end_sub="",
+  scenes=[
+   ("hook",    ["In this town, every word you say out loud takes one day off your life.", "So nobody talks."]),
+   ("eyes",    ["We learned to speak with our eyes.", "Wide eyes means help. A slow blink means I love you. Looking away means goodbye."]),
+   ("grandpa", ["My grandpa hasn't said a single word in sixty years.", "He's the oldest man in town."]),
+   ("night",   ["Last night, he came into my room and looked at me with wide eyes.", "Help."]),
+   ("talk",    ["Then he did something nobody here ever does. He talked.", "For an hour. Every story and every secret he had saved for sixty years."]),
+   ("mayor",   ["At the end, he said one more sentence.", "Ask yourself why the mayor talks all day, and never gets any older."]),
+   ("blink",   ["Then he blinked at me, slowly.", "And closed his eyes."]),
+  ],
+  sfx=[("ding", "hook", 0, 1.2), ("tick", "hook", 1, 0.0), ("paper", "eyes", 1, 0.0), ("ding", "eyes", 1, 1.4), ("ding", "eyes", 1, 3.2),
+       ("creak", "grandpa", 0, 0.2), ("bells", "grandpa", 1, 0.3), ("creak", "night", 0, 0.6), ("heartbeat", "night", 1, 0.0),
+       ("sting", "talk", 0, 2.2), ("paper", "talk", 1, 0.5), ("tick", "talk", 1, 1.5), ("bells", "mayor", 1, 0.2), ("sting", "mayor", 1, 2.6),
+       ("heartbeat", "blink", 0, 0.3), ("hum", "blink", 1, 0.0)],
+ ),
+})

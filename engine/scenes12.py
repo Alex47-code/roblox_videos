@@ -307,3 +307,6 @@ def s8_photo(img, t, T, L):
 SCENE_FN12 = {
     "n8": dict(hook=s8_hook, zero=s8_zero, door=s8_door, pale=s8_pale, wrist=s8_wrist, lunch=s8_lunch, photo=s8_photo),
 }
+
+from scenes13 import SCENE_FN13
+SCENE_FN12.update(SCENE_FN13)

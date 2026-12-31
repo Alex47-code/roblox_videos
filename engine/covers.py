@@ -69,6 +69,8 @@ SERIES = {
     "soulmate_timer": dict(title=["SOULMATE", "TIMER"], top=(255, 150, 190), bottom=(60, 190, 195), accent=(255, 70, 150),
                            hero=dict(who="npc1", colors=dict(shirt=(245, 120, 175), pants=(60, 70, 110), hair=(70, 40, 30), hairstyle="long"),
                                      zombie=0.0, arms="down", face="o"), extra="soulwrist", hero_y=1500, hero_s=2.2),
+    "every_word": dict(title=["EVERY WORD", "COSTS A DAY"], top=(120, 95, 80), bottom=(235, 205, 160), accent=(190, 70, 50),
+                       hero=None, extra="everyword"),
 }
 
 def badge(d, text, accent):
@@ -155,6 +157,11 @@ def make(series, part, out):
         from scenes12 import wrist, heart_icon
         wrist(img, W / 2 + 60, 655, 0.72, "00:00:00", col=(255, 70, 150), sleeve=(30, 160, 165))
         heart_icon(img, 860, 1080, 60, (255, 70, 150))
+    if ex == "everyword":
+        from scenes13 import bigface, day_tag, bubble13, GRAN13
+        bigface(img, W / 2, 1020, 1.15, hair=GRAN13["hair"], eyes="wide", mouth="flat", wrinkles=True)
+        bubble13(img, 290, 1790, "HELLO", sz=80)
+        day_tag(img, 800, 1810, 1, col=(190, 70, 50))
     if ex.startswith("bubble:"):
         gfx.bubble(img, W / 2, 560, ex.split(":", 1)[1], 64, col=(255, 240, 160))
     d = ImageDraw.Draw(img)
