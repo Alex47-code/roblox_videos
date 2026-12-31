@@ -21,6 +21,7 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 22 | 22_grade_powers.mp4 | In my school, your grade becomes your superpower 🤓 #shorts | 2026-12-28 09:27 | **2026-12-28 15:00 Madrid** (Windsor publish_at) — STANDALONE (N7); IG + TikTok via Buffer 15:00; thumbnail grade_powers set. Nothing at 19:00 → 18:56 IG task posts NOTHING | lvUNpl1i2Ic |
 | 24 | 24_new_years_forgetting.mp4 | At midnight on New Year's, everyone forgets one person 🎆 #shorts | 2026-12-29 09:28 | **2026-12-30 15:00 Madrid** (Windsor publish_at) — **PART 1** (N4); IG + TikTok via Buffer Wed 15:00. Nothing at 19:00 → 18:56 IG task posts NOTHING on Wed 30 | KPIE0arAjz4 |
 | 25 | 25_soulmate_timer.mp4 | My soulmate timer hit zero. His said 3 days ago ❤️ #shorts | 2026-12-30 09:30 | **2026-12-31 15:00 Madrid** (Windsor publish_at) — **PART 1** (N8, series soulmate_timer); IG + TikTok via Buffer Thu 15:00. Nothing at 19:00 → 18:56 IG task posts NOTHING on Thu 31 | J-571difYsM |
+| 26 | 26_every_word_costs_a_day.mp4 | In this town, every word costs a day of your life 👀 #shorts | 2026-12-31 09:27 | **2027-01-01 15:00 Madrid** (Windsor publish_at) — **PART 1** (N2, series every_word); IG + TikTok via Buffer Fri 15:00. Nothing at 19:00 → 18:56 IG task posts NOTHING on Fri 1 | HLqrWhKOx1s |
 
 ## Approved, pending (upload in this order, one per day)
 
@@ -42,7 +43,7 @@ All uploads: category 24, made_for_kids false, private with publish_at 19:00 Eur
 | 24_new_years_forgetting.mp4 | N4 New Year's Forgetting (46.4 s, cover first 2 frames) | **Part 1** | **Wed 30 15:00: Windsor YT (KPIE0arAjz4) + Buffer IG + TikTok 15:00** | UPLOADED + SCHEDULED 2026-12-29 |
 | 25_soulmate_timer.mp4 | N8 Soulmate Timer (39.0 s, cover first 2 frames) | **Part 1** | **Thu 31 15:00: Windsor YT (J-571difYsM) + Buffer IG + TikTok 15:00** | UPLOADED + SCHEDULED 2026-12-30 |
 | 23_lie_counter.mp4 (YouTube only) | N9 The Lie Counter — **YouTube post FAILED Tue 29 13:00** (Buffer: "would go over this channel's daily posting limit"); IG + TikTok did post | standalone | **Sun 3 15:00 via Windsor** (upload in the Sat 2 run) | PENDING on YouTube |
-| (to render) | N2 Every Word Costs a Day | Part 1 | Fri 1 15:00: Windsor YT (upload in the Thu 31 run) + Buffer IG + TikTok | TO RENDER Thu 31 |
+| 26_every_word_costs_a_day.mp4 | N2 Every Word Costs a Day (65.6 s, cover first 2 frames) | **Part 1** | **Fri 1 15:00: Windsor YT (HLqrWhKOx1s) + Buffer IG + TikTok 15:00** | UPLOADED + SCHEDULED 2026-12-31 |
 | 19b (to render) | Doomsday week compilation | compilation, YouTube only | Sat 2 16:00 Windsor (upload in the Fri 1 run) | TO RENDER |
 | — | P2-E 3:33 Part 2 | Part 2 | not this week | NOT qualified (05: 845 < median 1,118 at ~45 h) |
 
@@ -161,6 +162,10 @@ Buffer scheduled count after 2026-12-29 run: 5 of 10 (3 Tue 13:00 N9 + 2 Wed 15:
 ## Buffer 2026-12-31 15:00 — 25_soulmate_timer.mp4 (N8, PART 1) IG + TikTok only
 Buffer asset 6b34c12487c7f094fe87e8c9 (cover in first 2 frames, thumbnailOffset 0). Instagram 6b34c12e131484acae679bc2, TikTok 6b34c12ff825697b22ab7ce8 (Part 1 funnel captions: "Would you want a soulmate timer? ❤️ In this world, everyone has a timer counting down to their soulmate. Mine hit zero… his said "met, 3 days ago". / Part 2 coming on YouTube (robox-stories67) 👉 link in bio [IG] | 👉 youtube.com/@robox-stories67 [TikTok] / #romance #storytime #inthisworld #plottwist #reels|#fyp", isAiGenerated true). YouTube via Windsor (J-571difYsM, publish_at Thu 15:00; description "Would you want a soulmate timer? ❤️ / Part 2 is coming on this channel — subscribe so you don't miss it! / #romance #storytime #inthisworld #plottwist #shorts"; tags soulmate story, romance story, in this world, animated story, plot twist).
 
+## Buffer 2027-01-01 15:00 — 26_every_word_costs_a_day.mp4 (N2, PART 1) IG + TikTok only
+Buffer asset 6b3611f4a48f01aa3e22c851 (cover in first 2 frames, thumbnailOffset 0). Instagram 6b3611fe1ce30ac4b75d32a7, TikTok 6b3611ff066df54c82f5bd7b (Part 1 funnel captions: "What would you say if you only had one sentence? 👀 In this town, every word you say out loud takes one day off your life. My grandpa hasn't spoken in 60 years… until last night. / Part 2 coming on YouTube (robox-stories67) 👉 link in bio [IG] | 👉 youtube.com/@robox-stories67 [TikTok] / #mystery #storytime #inthistown #animation #reels|#fyp", isAiGenerated true). YouTube via Windsor (HLqrWhKOx1s, publish_at Fri 1 15:00; description "What would you say if you only had one sentence? 👀 / Part 2 is coming on this channel — subscribe so you don't miss it! / #mystery #storytime #inthistown #animation #shorts"; tags mystery story, in this town, animated story, storytime, plot twist; default language en).
+Buffer scheduled count after 2026-12-31 run: 4 of 10 (2 Thu 15:00 N8 + 2 Fri 15:00 N2).
+
 ## Buffer YouTube daily limit — failure 2026-12-29 (IMPORTANT)
 - Buffer YouTube post for N9 (6b321e36c62895d0de59e284, Tue 29 13:00) FAILED: "This post would go over this channel's daily posting limit". Buffer also lists the Windsor-uploaded N7 (published Mon 28 15:00) as a "sent" YouTube post on the channel (via network) → Buffer counts videos published outside Buffer, and the window looks like a rolling 24 h (N7 Mon 15:00 → N9 Tue 13:00 = 22 h).
 - Rule from now on: **YouTube uploads go through Windsor only** (one per day, publish_at 15:00), Buffer only for Instagram + TikTok. Use Buffer for YouTube only if no YouTube video was published in the previous ~26 h.
@@ -262,6 +267,12 @@ Buffer scheduled count after 2026-12-30 run: 4 of 10 (2 Wed 15:00 N4 + 2 Thu 15:
 | 2026-12-30 09:30 | 22 grade_powers (N7, ~43 h, 15:00 Windsor) | 901 (17 likes) | 143 (reach 108, 17.7 s) | 0 |
 | 2026-12-30 09:30 | 20 floor_13 / 17 four_wishes / 18 lottery_p2 / 16 immune_p2 / 19 compilation | 357 / 76 / 86 / 116 / 1 | – | 0 |
 | 2026-12-30 09:30 | 15 cinema_rules / 13 santa_skips / 01-12, 14 | 1,204 / 1,357 / flat (691 / 1,163 / 1,323 / 1,152 / 1,040 / 346 / 1,235 / 929 / 1,080 / 367 / 868 / 152 / 170) | – | 0 |
+
+| 2026-12-31 09:30 | **24 new_years_forgetting (N4, Part 1, ~18 h, 15:00 Windsor)** | **812** (13 likes) — 2nd strong start in a row after N7 | **179** (reach 140, **23.8 s avg — best IG watch time ever**) | 0 |
+| 2026-12-31 09:30 | 22 grade_powers (N7, ~66 h) / 21 biscuit (N5, ~69 h) | 978 (18 likes) / 682 (19 likes, 4 comments) | 143 (17.7 s) / 128 (13.3 s) | 0 |
+| 2026-12-31 09:30 | 23 lie_counter (N9) | not on YouTube yet (Sun 3) | 136 (reach 115, 15.6 s) | 0 |
+| 2026-12-31 09:30 | 25 soulmate_timer (N8) | publishes today 15:00 | scheduled 15:00 | scheduled |
+| 2026-12-31 09:30 | 20 floor_13 / 17 / 18 / 16 / 19 / 15 / 13 / 01-12, 14 | 357 / 76 / 86 / 116 / 1 / 1,204 / 1,357 / flat (691 / 1,163 / 1,323 / 1,152 / 1,040 / 346 / 1,235 / 929 / 1,080 / 367 / 868 / 152 / 170); 11 subscribers | – | 0 |
 
 ## Covers (miniaturas)
 - 2026-12-25: portadas por serie en covers/ (engine/covers.py). YouTube rechazó la miniatura de WIuboyMJ5GA: canal NO verificado (youtube.com/verify). Cuando se verifique, aplicar: 01→red_bracelet_p1, 06→red_bracelet_p2, 02→what_they_think_p1, 08→what_they_think_p2, 03→immune_p1, 16→immune_p2, 10→spoil_it_p1, 12→spoil_it_p2.

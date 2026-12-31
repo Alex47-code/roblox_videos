@@ -1,5 +1,7 @@
 # Content plan — week of 2026-12-28 to 2027-01-03 (sent to Alejandro 2026-12-27, WAITING for his ok)
 
+Update 2026-12-31 09:30: still no reply (Gmail checked). N2 rendered (65.6 s) and uploaded for Fri 1 15:00 (Windsor HLqrWhKOx1s + IG/TikTok Buffer). Left approved: Doomsday compilation (Sat 2 16:00, render in tomorrow's run) and N9 YouTube (Sun 3). From Mon 4 nothing is approved. Y1 and T3 expire today unused. N4 New Year's Forgetting is at 812 @ ~18 h (median 1,009): if it is above the median at 48 h, an N4 Part 2 gets top priority in the next plan. New trend-based proposal I1 below (time-sensitive, first week of January).
+
 Update 2026-12-30 09:30: still no reply (Gmail checked). N9 failed on YouTube (Buffer daily limit; IG/TikTok posted) → YouTube Sun 3 15:00 via Windsor. N8 uploaded for Thu 31 15:00 (Windsor + IG/TikTok Buffer). Left: N2 (Fri 1 15:00), Doomsday compilation (Sat 2 16:00), N9 YouTube (Sun 3). After Sun 3 nothing approved; T3/Y1 expire after Dec 31.
 
 Update 2026-12-29 09:30: still no reply (Gmail checked). N4 uploaded for Wed 30 15:00. Approved and unpublished left: N8 (Thu 31 13:00 Buffer), N2 (Fri 1) + the Doomsday compilation (Sat 2). F13-P2 does NOT qualify (N6 353 views at ~45 h, median ~1,040). After Sat 2 there is nothing approved.
@@ -134,6 +136,19 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
   - rule2: "My boss smiled and said, that's why you got the job." / "Rule two. Never ask who's wearing it."
   - END CARD: "What would you come looking for?"
 
+## I1 — My 2027 Intro Song (trend-based: "2026 exit song / 2027 intro song", TikTok, Fast Company 2026-12-30; time window ~Jan 1-7)  [ ] approved
+- Part 1, eerie-funny. YouTube + Instagram + TikTok. Voice am_eric (new), music: our own original jingle per character (no licensed songs), palette neon party → cold blue.
+- Title: In this world, everyone gets an intro song for the new year 🎵 #shorts
+- Description: What would your intro song sound like? 🎵 / Part 2 coming on the channel — subscribe! / #newyear #storytime #inthisworld #animation #shorts — Tags: new year story, in this world, animated story, storytime
+- Script:
+  - hook: "In this world, at midnight on New Year's, everyone hears their intro song for the year." / "It plays every time you walk into a room."
+  - songs: "My sister got a party anthem. My dad got a cheesy saxophone."
+  - mine: "Mine was silence. Total silence."
+  - school: "On January second, I walked into class. Nothing played."
+  - teacher: "But when my teacher walked in behind me, everyone heard it." / "A slow, sad violin. Her funeral song from every movie."
+  - look: "She looked at me, and whispered, you're the only one who can't hear it, aren't you?"
+  - END CARD: "What would your intro song be?" + "PART 2 ON YOUTUBE"
+
 ## Compilation — "Avengers: Doomsday week: 6 stories" (no new script; applies directly per rules)
 - Joins approved videos 07 D8, 09 D3, 10 D1, 12 D1-P2, 14 D2, 15 D7 (our original visuals only) into one horizontal video (~4:30, compile.py). YouTube regularVideo via Windsor, Sat 2 16:00. Title: "6 Avengers: Doomsday Stories — Theories, Rules & Twists 🍿 (compilation)". Counts toward watch hours.
 
@@ -244,7 +259,7 @@ Tentative calendar (Madrid time; reordered by data):
   - lamp: "Then everything went dark. I was inside the lamp." / "And through the glass, I watched him walk downstairs, calling my grandma in my voice."
   - END CARD: "Which wish would you make first?"
 
-## N2 — Every Word Costs a Day (trend-based: "Eye trend acting challenge", +21,800% creators week over week, still only ~220 creators = early)  [x] approved
+## N2 — Every Word Costs a Day (trend-based: "Eye trend acting challenge", +21,800% creators week over week, still only ~220 creators = early)  [x] approved — UPLOADED 2026-12-31 (26_every_word_costs_a_day.mp4, HLqrWhKOx1s), publishes Fri 1 15:00 Windsor + IG/TikTok Buffer 15:00
 - Part: Part 1. YouTube + Instagram + TikTok. Voice af_nicole (new), music tense-soft, palette pale sepia village.
 - Title: In this town, every word costs a day of your life 👀 #shorts
 - Description: What would you say if you only had one sentence? 👀 / Part 2 coming on the channel — subscribe! / #mystery #storytime #inthistown #animation #shorts — Tags: mystery story, in this town, animated story, storytime
