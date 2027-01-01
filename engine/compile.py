@@ -14,6 +14,15 @@ SETS = {
         items=[("01_the_red_bracelet.mp4", "The Red Bracelet"), ("02_what_they_think.mp4", "What They Think"),
                ("03_immune.mp4", "Immune"), ("04_the_lottery.mp4", "The Lottery"), ("05_333.mp4", "3:33")],
         outro=["Which story was your favourite?", "Part 2s are on the channel"]),
+    "doomsday_week": dict(
+        name="DOOMSDAY WEEK", accent=(255, 200, 60), top=(30, 12, 30), bottom=(120, 35, 55),
+        items=[("09_doomsday_in_60_seconds.mp4", "Doomsday in 60 Seconds", "no spoilers"),
+               ("15_cinema_rules.mp4", "Cinema Rules", None),
+               ("14_everybody_went_except_me.mp4", "Everybody Except Me", None),
+               ("10_spoil_it_you_vanish.mp4", "Spoil It, You Vanish", "Part 1"),
+               ("12_spoil_it_part2.mp4", "Spoil It, You Vanish", "Part 2"),
+               ("07_doom_thousands_of_starks.mp4", "The Doom Theory", "SPOILER WARNING: skip if you haven't seen it")],
+        outro=["Which story was your favourite?", "New stories every day on the channel"]),
 }
 
 def card(path, top, bottom, accent, big, small, sub=None):
@@ -24,6 +33,9 @@ def card(path, top, bottom, accent, big, small, sub=None):
     d.rounded_rectangle([960 - tw / 2 - 40, 300, 960 + tw / 2 + 40, 400], radius=26, fill=accent, outline=gfx.OUT, width=6)
     d.text((960 - tw / 2, 310), small, font=f2, fill=(255, 255, 255), stroke_width=5, stroke_fill=(0, 0, 0))
     tw = d.textlength(big, font=f1)
+    while tw > 1760:
+        f1 = gfx.font(f1.size - 6)
+        tw = d.textlength(big, font=f1)
     d.text((960 - tw / 2, 470), big, font=f1, fill=(255, 255, 255), stroke_width=10, stroke_fill=(0, 0, 0))
     if sub:
         tw = d.textlength(sub, font=f3)
@@ -40,9 +52,11 @@ def build(key, out):
     segs = []
     enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-r", "30",
            "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2"]
-    for i, (fn, title) in enumerate(S["items"]):
+    for i, it in enumerate(S["items"]):
+        fn, title = it[0], it[1]
+        sub = it[2] if len(it) > 2 else None
         cp = f"{tmp}/card{i}.png"
-        card(cp, S["top"], S["bottom"], S["accent"], title.upper(), f"{S['name']} · STORY {i + 1} OF {len(S['items'])}")
+        card(cp, S["top"], S["bottom"], S["accent"], title.upper(), f"{S['name']} · STORY {i + 1} OF {len(S['items'])}", sub)
         cs = f"{tmp}/card{i}.mp4"
         run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-t", "2.2", "-i", cp, "-f", "lavfi", "-t", "2.2",
              "-i", "anullsrc=r=48000:cl=stereo", "-vf", "fade=in:0:8,fade=out:st=1.9:d=0.3", *enc, "-shortest", cs])

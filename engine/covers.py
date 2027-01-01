@@ -177,3 +177,31 @@ def make(series, part, out):
 
 if __name__ == "__main__":
     make(sys.argv[1], int(sys.argv[2]), sys.argv[3])
+
+
+# ---- Landscape covers for long-form compilations (1280x720) ----
+def make_doomsday_week(out):
+    from zscenes import digital
+    from scenes2 import popcorn
+    from scenes5 import sock, SOCKS
+    LW, LH = 1280, 720
+    img = gfx.gradient(LW, LH, (30, 12, 30), (120, 35, 55))
+    stars(img, 0.0, seed=7, n=50, ymax=400)
+    g = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(g).ellipse([180, 560, 1100, 780], fill=(255, 200, 60, 80))
+    img.alpha_composite(g.filter(ImageFilter.GaussianBlur(40)))
+    # three heroes from the week's stories (our own characters only)
+    gfx.character(img, "npc1", 250, 760, 1.45, arms="hold", face="o",
+                  colors=dict(shirt=(80, 150, 220), pants=(40, 40, 60), hair=(120, 70, 40), hairstyle="pony"))
+    gfx.character(img, "npc1", 640, 790, 1.65, arms="down", face="flat",
+                  colors=dict(shirt=(230, 120, 60), pants=(50, 50, 80), hair=(40, 30, 25), hairstyle="short"))
+    gfx.character(img, "npc1", 1030, 760, 1.45, arms="hold", face="flat",
+                  colors=dict(shirt=(250, 250, 250), pants=(70, 70, 90), hair=(40, 30, 25), hairstyle="short"))
+    popcorn(img, 120, 690, 1.3)
+    sock(img, 1170, 660, SOCKS[4], 0.9)
+    d = ImageDraw.Draw(img)
+    f1, f2 = gfx.font(112), gfx.font(62)
+    for txt, f, y, col in (("6 DOOMSDAY STORIES", f1, 40, (255, 255, 255)), ("THEORIES · RULES · TWISTS", f2, 178, (255, 200, 60))):
+        tw = d.textlength(txt, font=f)
+        d.text((LW / 2 - tw / 2, y), txt, font=f, fill=col, stroke_width=10 if f is f1 else 7, stroke_fill=(0, 0, 0))
+    img.convert("RGB").save(out, quality=90)

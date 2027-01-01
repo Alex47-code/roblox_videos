@@ -1,5 +1,7 @@
 # Content plan — week of 2026-12-28 to 2027-01-03 (sent to Alejandro 2026-12-27, WAITING for his ok)
 
+Update 2027-01-01 09:30: still no reply (Gmail checked). Doomsday week compilation rendered and uploaded for Sat 2 16:00 (Windsor). Left approved: only N9 YouTube (Sun 3, upload in tomorrow's run). **From Mon 4 nothing is approved.** N4 New Year's Forgetting = 855 @ ~42 h (median ~970) → just below; final read at 48 h. N8 Soulmate Timer only 22 YouTube views @ ~18 h (published on New Year's Eve afternoon; IG normal at 156) → likely the holiday. Y1/T3 expired. New time-sensitive proposal P27 below (trend #2027predictions). Sunday run writes the plan for Jan 4-10.
+
 Update 2026-12-31 09:30: still no reply (Gmail checked). N2 rendered (65.6 s) and uploaded for Fri 1 15:00 (Windsor HLqrWhKOx1s + IG/TikTok Buffer). Left approved: Doomsday compilation (Sat 2 16:00, render in tomorrow's run) and N9 YouTube (Sun 3). From Mon 4 nothing is approved. Y1 and T3 expire today unused. N4 New Year's Forgetting is at 812 @ ~18 h (median 1,009): if it is above the median at 48 h, an N4 Part 2 gets top priority in the next plan. New trend-based proposal I1 below (time-sensitive, first week of January).
 
 Update 2026-12-30 09:30: still no reply (Gmail checked). N9 failed on YouTube (Buffer daily limit; IG/TikTok posted) → YouTube Sun 3 15:00 via Windsor. N8 uploaded for Thu 31 15:00 (Windsor + IG/TikTok Buffer). Left: N2 (Fri 1 15:00), Doomsday compilation (Sat 2 16:00), N9 YouTube (Sun 3). After Sun 3 nothing approved; T3/Y1 expire after Dec 31.
@@ -148,6 +150,17 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
   - teacher: "But when my teacher walked in behind me, everyone heard it." / "A slow, sad violin. Her funeral song from every movie."
   - look: "She looked at me, and whispered, you're the only one who can't hear it, aren't you?"
   - END CARD: "What would your intro song be?" + "PART 2 ON YOUTUBE"
+
+## P27 — The Prediction Wall (trend-based: #2027predictions, que.es 2026-12-30: 3,773 videos / 34.7M views, most posted in the last 3 days; window ~Jan 1-7)  [ ] approved
+- Part 1 (series prediction_wall) · platforms: YouTube + Instagram + TikTok · ~45 s · eerie-wholesome, no gore
+- Title (YouTube): "In my town, your wall predicts your year. Mine was wrong 📜 #shorts"
+- Script (narration, word for word):
+  "In my town, on January first, everyone wakes up with one prediction for the new year, written on their bedroom wall. They always come true. Dad's said: 'You will finally fix the fence.' He did. Mom's said: 'You will win a goldfish.' She did. Mine were always boring. 'You will grow two centimeters.' 'You will lose one sock.' This morning, my wall said: 'Don't let your sister open the door on January third.' I don't have a sister. Then I heard a little voice from the room next to mine. The room that has always been empty. 'Good morning, big brother.' Would you open the door?"
+- End card: PART 2 ON YOUTUBE · question "Would you open the door?"
+- YouTube description: "What did your wall say this year? 📜 / Part 2 is coming on this channel — subscribe so you don't miss it! / #newyear #2027predictions #mystery #storytime #shorts"; tags: new year story, prediction, mystery story, animated story, in my town
+- Instagram: "What did your wall say this year? 📜 In my town, every January 1st your wall predicts your year… / Part 2 coming on YouTube (robox-stories67) 👉 link in bio / #2027predictions #mystery #storytime #animation #reels"
+- TikTok: same hook + "Part 2 coming on YouTube 👉 youtube.com/@robox-stories67" + #2027predictions #mystery #storytime #animation #fyp
+- Why early: hashtag counted only ~3.8k videos but 34.7M views, most posted in 3 days (Dec 27-30) → accelerating; story versions are rare.
 
 ## Compilation — "Avengers: Doomsday week: 6 stories" (no new script; applies directly per rules)
 - Joins approved videos 07 D8, 09 D3, 10 D1, 12 D1-P2, 14 D2, 15 D7 (our original visuals only) into one horizontal video (~4:30, compile.py). YouTube regularVideo via Windsor, Sat 2 16:00. Title: "6 Avengers: Doomsday Stories — Theories, Rules & Twists 🍿 (compilation)". Counts toward watch hours.

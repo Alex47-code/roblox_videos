@@ -274,6 +274,11 @@ Buffer scheduled count after 2026-12-30 run: 4 of 10 (2 Wed 15:00 N4 + 2 Thu 15:
 | 2026-12-31 09:30 | 25 soulmate_timer (N8) | publishes today 15:00 | scheduled 15:00 | scheduled |
 | 2026-12-31 09:30 | 20 floor_13 / 17 / 18 / 16 / 19 / 15 / 13 / 01-12, 14 | 357 / 76 / 86 / 116 / 1 / 1,204 / 1,357 / flat (691 / 1,163 / 1,323 / 1,152 / 1,040 / 346 / 1,235 / 929 / 1,080 / 367 / 868 / 152 / 170); 11 subscribers | – | 0 |
 
+| 2027-01-01 09:30 | **25 soulmate_timer (N8, Part 1, ~18 h, 15:00 Windsor, published New Year's Eve)** | **22** (1 like) — weak start, likely the holiday | 156 (reach 122, 17.9 s avg) | 0 |
+| 2027-01-01 09:30 | 24 new_years_forgetting (N4, ~42 h) / 22 grade_powers / 21 biscuit | 855 (14 likes) / 992 (18 likes) / 684 (19 likes, 4 comments) | 180 (23.7 s) / 143 / 128 | 0 |
+| 2027-01-01 09:30 | 26 every_word (N2) | publishes today 15:00 | scheduled 15:00 | scheduled |
+| 2027-01-01 09:30 | 01-20 | flat (693 / 1,163 / 1,323 / 1,152 / 1,040 / 346 / 1,235 / 929 / 1,080 / 367 / 868 / 152 / 1,357 / 170 / 1,204 / 116 / 76 / 86 / 1 / 357); 11 subscribers | – | 0 |
+
 ## Covers (miniaturas)
 - 2026-12-25: portadas por serie en covers/ (engine/covers.py). YouTube rechazó la miniatura de WIuboyMJ5GA: canal NO verificado (youtube.com/verify). Cuando se verifique, aplicar: 01→red_bracelet_p1, 06→red_bracelet_p2, 02→what_they_think_p1, 08→what_they_think_p2, 03→immune_p1, 16→immune_p2, 10→spoil_it_p1, 12→spoil_it_p2.
 - 2026-12-26: nuevas portadas floor_13_p1, everybody, santa_skips, four_wishes, every_version_p1, zombie_world_compilation (1280x720). Aplicadas en YouTube: 04 xBSICXISVq0 (lottery_p1), 05 -ILWrQKTDZo (333_p1). Después YouTube devolvió **HTTP 429 "too many thumbnails recently"** (límite diario de miniaturas; ayer se subieron 8). **Pendiente próximo run (máx ~5/día):** 9lT65GSjQEY→lottery_p2, joymETc3wmc (13)→santa_skips, FtbW_Yjgsfw (14)→everybody, NGelrcxkhNw (11)→every_version_p1, N1 four_wishes (id por buscar, Buffer 26-12 13:00), N6 floor_13_p1 (Buffer 27-12), compilación. Sin portada aún: 07 ZhGIXY_tQcE, 09 7X8UmWIcoY8, 15 AaY2GG8WpLI (crear portadas propias sin elementos Marvel).
