@@ -1,5 +1,21 @@
 # Content plan — week of 2026-12-28 to 2027-01-03 (sent to Alejandro 2026-12-27, WAITING for his ok)
 
+APPROVED 2027-01-01 (~10:00): Alejandro replied "Ok" to the daily summary → Y2, P3-B, B1, H1, F1, J1, I1 and P27 are approved (one "ok" approves all). Y1 and T3 expired unpublished (Dec 31 passed). F13-P2 stays conditional and does NOT qualify (N6 353 < median).
+New calendar (1 YouTube/day at 15:00 via Windsor, uploaded the day before; Part 1s and standalones also on IG + TikTok via Buffer 15:00; time-sensitive New Year trends first):
+| Day | Story | Platforms |
+|---|---|---|
+| Sat 2 | Doomsday week compilation (vRtiOf6EgJ4, 16:00) | YouTube only |
+| Sun 3 | **P27 The Prediction Wall** (Part 1, #2027predictions, window Jan 1-7) | YT + IG + TikTok |
+| Mon 4 | **I1 My 2027 Intro Song** (Part 1, trend window Jan 1-7) | YT + IG + TikTok |
+| Tue 5 | **B1 365 Buttons** (Part 1, early-January premise) | YT + IG + TikTok |
+| Wed 6 | Y2 My 2027 Self Knocked on My Door (Part 1) | YT + IG + TikTok |
+| Thu 7 | H1 Everybody Gets a Dragon Except Me (Part 1) | YT + IG + TikTok |
+| Fri 8 | N9 The Lie Counter (YouTube catch-up; IG/TikTok already posted Dec 29) | YouTube only |
+| Sat 9 | P3-B What They Think, Part 3 | YouTube only |
+| Sun 10 | F1 Never Whistle After Dark (Part 1) | YT + IG + TikTok |
+| Mon 11 | J1 My First Day at the Lost and Found | YT + IG + TikTok |
+N9 moved from Sun 3 to Fri 8 so the trend-timed P27 gets Sunday (timing change only, allowed by the rules). The Sat 2 run renders P27 and uploads it for Sun 3 15:00. Sunday's plan adds Part 2s of whichever of these Part 1s beat the median.
+
 Update 2027-01-01 09:30: still no reply (Gmail checked). Doomsday week compilation rendered and uploaded for Sat 2 16:00 (Windsor). Left approved: only N9 YouTube (Sun 3, upload in tomorrow's run). **From Mon 4 nothing is approved.** N4 New Year's Forgetting = 855 @ ~42 h (median ~970) → just below; final read at 48 h. N8 Soulmate Timer only 22 YouTube views @ ~18 h (published on New Year's Eve afternoon; IG normal at 156) → likely the holiday. Y1/T3 expired. New time-sensitive proposal P27 below (trend #2027predictions). Sunday run writes the plan for Jan 4-10.
 
 Update 2026-12-31 09:30: still no reply (Gmail checked). N2 rendered (65.6 s) and uploaded for Fri 1 15:00 (Windsor HLqrWhKOx1s + IG/TikTok Buffer). Left approved: Doomsday compilation (Sat 2 16:00, render in tomorrow's run) and N9 YouTube (Sun 3). From Mon 4 nothing is approved. Y1 and T3 expire today unused. N4 New Year's Forgetting is at 812 @ ~18 h (median 1,009): if it is above the median at 48 h, an N4 Part 2 gets top priority in the next plan. New trend-based proposal I1 below (time-sensitive, first week of January).
@@ -29,7 +45,7 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
 
 ---
 
-## Y1 — I Didn't Do Much in 2026 (trend: "Haven't done much this year" montage, ends Dec 31)  [ ] approved
+## Y1 — I Didn't Do Much in 2026 (trend: "Haven't done much this year" montage, ends Dec 31)  [ ] EXPIRED (seasonal, Dec 31 passed) — not published
 - Standalone, deadpan comedy. YouTube + Instagram + TikTok. Voice bm_george (new, British), music light, palette 12 bright month cards.
 - Title: I didn't do much in 2026. Let me check… 📅 #shorts
 - Description: What did YOU do in 2026? 📅 / More stories on this channel — subscribe! / #2026recap #comedy #storytime #animation #shorts (IG …#reels, TikTok …#fyp) — Tags: 2026 recap, funny story, animated story, storytime
@@ -43,7 +59,7 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
   - end: "So no. Not much. Pretty quiet year."
   - END CARD: "What did YOU do in 2026?"
 
-## P3-B — What They Think, Part 3 (best Part 2 of the channel: P2-B 929 views)  [ ] approved
+## P3-B — What They Think, Part 3 (best Part 2 of the channel: P2-B 929 views)  [x] approved (Alejandro "Ok" 2027-01-01)
 - Part 3 of 02 What They Think / 08 Part 2. YouTube only. Voice af_heart (same narrator), music sad, palette warm dusk orange.
 - Title: I hear zombie thoughts, Part 3: they knelt 🥺 #shorts
 - Description: Would you have jumped? 🥺 / Part 3 of "I can hear what zombies are thinking" — Part 1 and Part 2 are on the channel. Subscribe for the ending! / #zombie #sadstory #storytime #zombieapocalypse #shorts — Tags: zombie story, sad story, animated story, part 3
@@ -67,7 +83,7 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
   - window: "I looked out the window. The street, the trees, our town. All perfect." / "Except the sky had no sun. Just a glowing green number. Thirteen."
   - END CARD: "Would you try the elevator again?" + "PART 3? COMMENT 13"
 
-## Y2 — My 2027 Self Knocked on My Door (trend: "Leaving my old self in 2026")  [ ] approved
+## Y2 — My 2027 Self Knocked on My Door (trend: "Leaving my old self in 2026")  [x] approved (Alejandro "Ok" 2027-01-01)
 - Part 1. YouTube + Instagram + TikTok. Voice am_eric (new), music mystery, palette midnight blue with fireworks.
 - Title: At midnight, my 2027 self knocked on my door 🚪 #shorts
 - Description: Would you listen to your future self? 🚪 / Part 2 is coming on this channel — subscribe! / #newyear #storytime #timetravel #plottwist #shorts — Tags: new year story, future self, time travel story, animated story
@@ -80,7 +96,7 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
   - twist: "But before he was gone, I saw it. Behind him, on the steps," / "a second me was waiting. Two years older. Shaking his head."
   - END CARD: "Would you listen to your future self?" + "PART 2 ON YOUTUBE"
 
-## B1 — 365 Buttons (New Year premise; the "365 buttons" idea was the first viral format of January 2026, so it should ring a bell on Jan 1-2)  [ ] approved
+## B1 — 365 Buttons (New Year premise; the "365 buttons" idea was the first viral format of January 2026, so it should ring a bell on Jan 1-2)  [x] approved (Alejandro "Ok" 2027-01-01)
 - Part 1. YouTube + Instagram + TikTok. Voice af_river (new), music eerie-light (mystery), palette clean white and red buttons.
 - Title: In this world, you get 365 buttons. Mine had 366 🔴 #shorts
 - Description: Would you press it? 🔴 / Part 2 is coming on this channel — subscribe! / #inthisworld #newyear #storytime #mystery #shorts — Tags: in this world, new year story, mystery story, animated story
@@ -93,7 +109,7 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
   - word: "Rewind."
   - END CARD: "Would you press it?" + "PART 2 ON YOUTUBE"
 
-## H1 — Everybody Gets a Dragon Except Me (trend: "In my hood everybody ___ but not me", first seen Dec 17, 0 → 230 creators/week; text premise only, no audio)  [ ] approved
+## H1 — Everybody Gets a Dragon Except Me (trend: "In my hood everybody ___ but not me", first seen Dec 17, 0 → 230 creators/week; text premise only, no audio)  [x] approved (Alejandro "Ok" 2027-01-01)
 - Part 1. YouTube + Instagram + TikTok. Voice am_michael, music mystic, palette green hills and dragon colours.
 - Title: In my town, everybody gets a dragon. Except me 🐉 #shorts
 - Description: What kind of dragon would you want? 🐉 / Part 2 is coming on this channel — subscribe! / #dragon #inmytown #storytime #fantasy #shorts — Tags: dragon story, in my town, fantasy story, animated story
@@ -107,10 +123,10 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
   - sky: "Every dragon in town was flying in circles above my house." / "Bowing their heads toward my window."
   - END CARD: "What kind of dragon would you want?" + "PART 2 ON YOUTUBE"
 
-## T3 — My New Year's Wish (trend: "What's your wish for 2027?")  [ ] approved
+## T3 — My New Year's Wish (trend: "What's your wish for 2027?")  [ ] EXPIRED (seasonal, Dec 31 passed) — not published
 - Script, title and description unchanged from the T3 section at the bottom of this file. Slot: Thu 31 13:00.
 
-## F1 — Never Whistle After Dark (reserve; folklore-style mystery is trending on TikTok, original creature)  [ ] approved
+## F1 — Never Whistle After Dark (reserve; folklore-style mystery is trending on TikTok, original creature)  [x] approved (Alejandro "Ok" 2027-01-01)
 - Part 1. YouTube + Instagram + TikTok. Voice bf_emma (new, British), music dark-soft, palette misty blue village and forest.
 - Title: In my grandma's village, you never whistle after dark 🌲 #shorts
 - Description: Would you whistle back? 🌲 / Part 2 is coming on this channel — subscribe! / #mystery #creepy #storytime #folklore #shorts — Tags: creepy story, folklore story, mystery story, animated story
@@ -124,7 +140,7 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
   - morning: "This morning, the postman was whistling outside." / "Three notes. Theo's notes."
   - END CARD: "Would you whistle back?" + "PART 2 ON YOUTUBE"
 
-## J1 — My First Day at the Lost and Found (reserve; "Boss vs New Guy" workplace format)  [ ] approved
+## J1 — My First Day at the Lost and Found (reserve; "Boss vs New Guy" workplace format)  [x] approved (Alejandro "Ok" 2027-01-01)
 - Standalone, deadpan comedy. YouTube + Instagram + TikTok. Voice am_puck, music light, palette dusty office browns with labelled shelves.
 - Title: My first day at the lost and found. Someone lost their shadow 👤 #shorts
 - Description: What would you come looking for? 👤 / More stories on this channel — subscribe! / #funny #storytime #firstday #animation #shorts — Tags: funny story, first day at work, animated story, storytime
@@ -138,7 +154,7 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
   - rule2: "My boss smiled and said, that's why you got the job." / "Rule two. Never ask who's wearing it."
   - END CARD: "What would you come looking for?"
 
-## I1 — My 2027 Intro Song (trend-based: "2026 exit song / 2027 intro song", TikTok, Fast Company 2026-12-30; time window ~Jan 1-7)  [ ] approved
+## I1 — My 2027 Intro Song (trend-based: "2026 exit song / 2027 intro song", TikTok, Fast Company 2026-12-30; time window ~Jan 1-7)  [x] approved (Alejandro "Ok" 2027-01-01)
 - Part 1, eerie-funny. YouTube + Instagram + TikTok. Voice am_eric (new), music: our own original jingle per character (no licensed songs), palette neon party → cold blue.
 - Title: In this world, everyone gets an intro song for the new year 🎵 #shorts
 - Description: What would your intro song sound like? 🎵 / Part 2 coming on the channel — subscribe! / #newyear #storytime #inthisworld #animation #shorts — Tags: new year story, in this world, animated story, storytime
@@ -151,7 +167,7 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
   - look: "She looked at me, and whispered, you're the only one who can't hear it, aren't you?"
   - END CARD: "What would your intro song be?" + "PART 2 ON YOUTUBE"
 
-## P27 — The Prediction Wall (trend-based: #2027predictions, que.es 2026-12-30: 3,773 videos / 34.7M views, most posted in the last 3 days; window ~Jan 1-7)  [ ] approved
+## P27 — The Prediction Wall (trend-based: #2027predictions, que.es 2026-12-30: 3,773 videos / 34.7M views, most posted in the last 3 days; window ~Jan 1-7)  [x] approved (Alejandro "Ok" 2027-01-01)
 - Part 1 (series prediction_wall) · platforms: YouTube + Instagram + TikTok · ~45 s · eerie-wholesome, no gore
 - Title (YouTube): "In my town, your wall predicts your year. Mine was wrong 📜 #shorts"
 - Script (narration, word for word):
