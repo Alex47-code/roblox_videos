@@ -316,6 +316,23 @@ def build(sid):
                 d = tt(3.0)
                 add(mus, np.sin(2 * np.pi * 82.41 * d) * np.exp(-d / 1.2) * np.minimum(d / 0.2, 1), tt0, 0.09)
             tt0 += 0.42; i += 1
+    elif st["music"] == "frost":
+        # original frosty music box: high celesta-like melody in D minor, sparse glassy chimes, soft low bell every bar
+        mel = [12, None, 15, 14, 12, None, 10, None, 9, None, 7, None, 9, 10, 12, None, 14, None, 12, 10, 9, None, None, None]
+        tt0 = 0.4; i = 0
+        while tt0 < total - 3:
+            m = mel[i % len(mel)]
+            if m is not None:
+                f0 = 293.66 * 2 ** (m / 12)
+                y = note(f0, 1.8)
+                add(mus, y * np.exp(-tt(1.8)[:len(y)] / 0.7), tt0, 0.035)
+            if i % 8 == 4:
+                d = tt(1.2)
+                add(mus, np.sin(2 * np.pi * 2349.3 * d) * np.exp(-d / 0.25) * np.minimum(d / 0.002, 1), tt0, 0.012)
+            if i % 12 == 0:
+                d = tt(3.5)
+                add(mus, (np.sin(2 * np.pi * 73.42 * d) + 0.3 * np.sin(2 * np.pi * 146.8 * d)) * np.exp(-d / 1.4) * np.minimum(d / 0.05, 1), tt0, 0.1)
+            tt0 += 0.38; i += 1
     elif st["music"] == "romance":
         # original romantic-tense: plucked harp-like arpeggio (A minor -> F -> C -> E7) over a soft heartbeat pulse
         prog = [(0, 3, 7), (-4, 0, 3), (3, 7, 10), (-1, 3, 6)]

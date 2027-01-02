@@ -71,6 +71,9 @@ SERIES = {
                                      zombie=0.0, arms="down", face="o"), extra="soulwrist", hero_y=1500, hero_s=2.2),
     "every_word": dict(title=["EVERY WORD", "COSTS A DAY"], top=(120, 95, 80), bottom=(235, 205, 160), accent=(190, 70, 50),
                        hero=None, extra="everyword"),
+    "prediction_wall": dict(title=["THE PREDICTION", "WALL"], top=(40, 50, 85), bottom=(150, 175, 215), accent=(230, 80, 70),
+                            hero=dict(who="npc1", colors=dict(shirt=(90, 170, 200), pants=(50, 60, 90), hair=(150, 95, 45), hairstyle="short"),
+                                      zombie=0.0, arms="down", face="o"), extra="predwall", hero_y=1700, hero_s=2.3),
 }
 
 def badge(d, text, accent):
@@ -162,6 +165,11 @@ def make(series, part, out):
         bigface(img, W / 2, 1020, 1.15, hair=GRAN13["hair"], eyes="wide", mouth="flat", wrinkles=True)
         bubble13(img, 290, 1790, "HELLO", sz=80)
         day_tag(img, 800, 1810, 1, col=(190, 70, 50))
+    if ex == "predwall":
+        from scenes14 import wall_text, door14
+        wall_text(img, W / 2, 560, ["DON'T LET", "YOUR SISTER", "OPEN THE DOOR"], col=(255, 130, 95), sz=110, glow_a=220)
+        card_ = __import__("scenes2").card
+        card_(img, 870, 1120, 250, 96, "JAN 3", (200, 60, 60), 62, ang=6)
     if ex.startswith("bubble:"):
         gfx.bubble(img, W / 2, 560, ex.split(":", 1)[1], 64, col=(255, 240, 160))
     d = ImageDraw.Draw(img)

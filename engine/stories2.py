@@ -376,3 +376,28 @@ STORIES2.update({
        ("heartbeat", "blink", 0, 0.3), ("hum", "blink", 1, 0.0)],
  ),
 })
+
+STORIES2.update({
+ "p27": dict(
+  title="THE PREDICTION WALL", voice="bm_fable", music="frost", speed=1.02, part1=True,
+  hook="Every January 1st, your bedroom wall predicts your year.", hook_sub="IN MY TOWN", banner_col=(255, 215, 120),
+  end_q="Would you open the door?", end_sub="",
+  line_voice={"hello_0": ("af_sky", 1.12)},
+  scenes=[
+   ("hook",   ["In my town, on January first, everyone wakes up with one prediction for the new year, written on their bedroom wall.", "They always come true."]),
+   ("dad",    ["Dad's said: You will finally fix the fence.", "He did."]),
+   ("mom",    ["Mom's said: You will win a goldfish.", "She did."]),
+   ("mine",   ["Mine were always boring.", "You will grow two centimeters.", "You will lose one sock."]),
+   ("wall",   ["This morning, my wall said:", "Don't let your sister open the door on January third."]),
+   ("sister", ["I don't have a sister."]),
+   ("voice",  ["Then I heard a little voice from the room next to mine.", "The room that has always been empty."]),
+   ("hello",  ["Good morning, big brother.", "Would you open the door?"]),
+  ],
+  sfx=[("bells", "hook", 0, 0.2), ("paper", "hook", 0, 1.0), ("ding", "hook", 1, 0.3),
+       ("paper", "dad", 0, 0.2), ("knock", "dad", 1, 0.0), ("ding", "dad", 1, 0.4),
+       ("paper", "mom", 0, 0.2), ("cheer", "mom", 1, 0.0), ("ding", "mom", 1, 0.4),
+       ("tick", "mine", 1, 0.0), ("paper", "mine", 2, 0.0),
+       ("birds", "wall", 0, 0.0), ("paper", "wall", 1, 0.0), ("sting", "wall", 1, 2.0), ("heartbeat", "sister", 0, 0.2),
+       ("creak", "voice", 0, 0.8), ("hum", "voice", 1, 0.0), ("heartbeat", "hello", 0, 0.0), ("creak", "hello", 1, 0.3), ("sting", "hello", 1, 1.2)],
+ ),
+})

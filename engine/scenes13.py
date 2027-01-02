@@ -340,3 +340,6 @@ def s2_blink(img, t, T, L):
 SCENE_FN13 = {
     "n2": dict(hook=s2_hook, eyes=s2_eyes, grandpa=s2_grandpa, night=s2_night, talk=s2_talk, mayor=s2_mayor, blink=s2_blink),
 }
+
+from scenes14 import SCENE_FN14
+SCENE_FN13.update(SCENE_FN14)
