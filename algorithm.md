@@ -1,6 +1,6 @@
 # Algorithm playbook (living document)
 
-Last full research: 2026-12-26. Next weekly re-check: 2027-01-02.
+Last full research: 2027-01-02. Next weekly re-check: 2027-01-09.
 
 ## Current rules applied to every video
 - Hook (rule / twist promise / question) spoken and shown as on-screen text in the first 1-2 s; no intro.
@@ -30,6 +30,16 @@ Last full research: 2026-12-26. Next weekly re-check: 2027-01-02.
 **AI labels**: no change found this week. Keep IG/TikTok isAiGenerated true (realistic AI voice), YouTube false (cartoon visuals).
 
 **Volume / spam**: no new official guidance found on posting caps. Stay at 2/day on YouTube, ≤2/day IG and TikTok.
+
+### 2027-01-02 (weekly re-check; research by sub-agent)
+**YouTube**
+- YPP rules re-confirmed on the official Help page (support.google.com/youtube/answer/12843009): from 2027-02-01 new applicants need 1,000 subs + 8,000 watch h/365 d or 20M Shorts views/90 d; Shorts Creator Pool payouts need 10M Shorts views/90 d; "active channel" = 1,000 watch h, or 1M Shorts views/90 d, or 5 Shorts / 2 long videos per 90 d; existing partners must accept the new terms in Studio by 2027-01-31 (not relevant to us yet). Fan-funding tier unchanged (500 subs + 3,000 h or 3M Shorts views).
+- Inauthentic content: no new policy, but press (India Today 2026-12-25) reports a wave of demonetisations, incl. a long-running animation channel; YouTube's line: AI use alone is not the problem, recurring formats are fine if each video "adds meaningful variation". → Keep every video different in setting, palette, music mode, voice and structure (P27: new frosty setting, new "frost" music mode, bm_fable narrator + a second voice for one line).
+- Shorts ranking / posting frequency / AI label: no change found since Dec 24 (last ranking change Oct 1: more weight on original content).
+**TikTok**: Creator Rewards list unchanged (US, UK, DE, JP, KR, FR, MX, BR) — Spain still not eligible. No AI-label change since Dec 4; no official statement on scheduler/API posts getting 0 views. TikTok "Next 2027" report (Tubefilter 2026-12-10) favours "lore-rich sagas" across multiple videos → supports our Part 1/2/3 series.
+**Instagram**: no confirmed ranking change (tracker Dec 26); Mosseri Dec 18: no banned-word list, "link in bio" doesn't limit reach (keep our caption). AI labels unchanged since Dec 2 (keep isAiGenerated true). Trial Reels: nothing new.
+**Volume**: no new guidance → max 2/day rule unchanged; we run 1/day (tool limit + approved stock).
+Sources: support.google.com/youtube/answer/12843009; searchenginejournal.com/youtube-updates-partner-program-terms-shorts-payout-rules/585331/; indiatoday.in (2026-12-25, YouTube demonetisation story); socialmediatoday.com (Shorts original-content update); tiktok.com/creator-academy/article/eligibility via abondy.app; keywordseverywhere.com/news/instagram-algorithm-updates/; creators.instagram.com (AI labels); tubefilter.com/2026/12/10/tiktok-next-2027-predictions-discovery-lore-drops/
 
 ### 2026-12-26 (weekly re-check; research by sub-agent, sources below)
 **YouTube**
@@ -147,3 +157,5 @@ Reading 2027-01-01: (1) **N8 Soulmate Timer weak on YouTube**: 22 views @ ~18 h 
 | T5 2026-12-30 | Single daily YouTube slot 15:00 Madrid via Windsor publish_at (N4 Wed, N8 Thu, N2 Fri, N9 Sun) | read each at ~21 h and 48 h vs median 970 |
 | T5 read 2026-12-31 | N4 812 @ ~18 h (15:00 Windsor); N7 790 @ 18 h earlier | 15:00 Madrid works: 2 of 2 strong starts; keep it |
 | T5 read 2027-01-01 | N8 22 @ ~18 h (15:00 Windsor, New Year's Eve) | holiday outlier, not a slot verdict; 2 of 3 strong starts at 15:00 |
+Reading 2027-01-02: (1) **N2 Every Word Costs a Day** (65.6 s, longest Short since the 40-52 s test): YouTube 389 @ ~18 h (Jan 1 15:00, New Year's Day), Instagram **496 views, reach 353, 30.6 s average watch** — best IG reel ever on all three metrics. On IG the longer, quiet mystery held people better, not worse → 60-70 s is fine when every line adds a beat; no reason to force 40 s. (2) N8 Soulmate Timer 26 @ ~42 h on YouTube (IG normal 161) → romance is our weakest YouTube genre so far; no romance in the next plan unless data changes. (3) N4 936 @ ~66 h, just under the ~970 median → no Part 2 priority. (4) P27 (49.7 s) uploaded for Sun 3 15:00. (5) No warning emails or policy notices (Gmail checked). TikTok still 0 on every post.
+| T5 read 2027-01-02 | N2 389 @ ~18 h (15:00 Windsor, New Year's Day) | mid start on a holiday; 15:00 keeps 2 strong / 2 holiday-weak starts |

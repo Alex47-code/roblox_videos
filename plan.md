@@ -16,6 +16,8 @@ New calendar (1 YouTube/day at 15:00 via Windsor, uploaded the day before; Part 
 | Mon 11 | J1 My First Day at the Lost and Found | YT + IG + TikTok |
 N9 moved from Sun 3 to Fri 8 so the trend-timed P27 gets Sunday (timing change only, allowed by the rules). The Sat 2 run renders P27 and uploads it for Sun 3 15:00. Sunday's plan adds Part 2s of whichever of these Part 1s beat the median.
 
+Update 2027-01-02 09:30: P27 rendered (49.7 s) and uploaded for Sun 3 15:00 (Windsor NvMP2QYh_PA + IG/TikTok Buffer). Approved and unpublished left: I1 (Mon 4), B1, Y2, H1, N9 YouTube, P3-B, F1, J1 = 8 → the Sunday run still writes the plan for Jan 11-17 (due weekly). Part 2 candidates so far: none above the ~970 median (N4 936 @ ~66 h is closest; N2 389 @ ~18 h but best Instagram reel ever: 496 views, 30.6 s avg).
+
 Update 2027-01-01 09:30: still no reply (Gmail checked). Doomsday week compilation rendered and uploaded for Sat 2 16:00 (Windsor). Left approved: only N9 YouTube (Sun 3, upload in tomorrow's run). **From Mon 4 nothing is approved.** N4 New Year's Forgetting = 855 @ ~42 h (median ~970) → just below; final read at 48 h. N8 Soulmate Timer only 22 YouTube views @ ~18 h (published on New Year's Eve afternoon; IG normal at 156) → likely the holiday. Y1/T3 expired. New time-sensitive proposal P27 below (trend #2027predictions). Sunday run writes the plan for Jan 4-10.
 
 Update 2026-12-31 09:30: still no reply (Gmail checked). N2 rendered (65.6 s) and uploaded for Fri 1 15:00 (Windsor HLqrWhKOx1s + IG/TikTok Buffer). Left approved: Doomsday compilation (Sat 2 16:00, render in tomorrow's run) and N9 YouTube (Sun 3). From Mon 4 nothing is approved. Y1 and T3 expire today unused. N4 New Year's Forgetting is at 812 @ ~18 h (median 1,009): if it is above the median at 48 h, an N4 Part 2 gets top priority in the next plan. New trend-based proposal I1 below (time-sensitive, first week of January).
@@ -167,7 +169,7 @@ Slots: 13:00 Madrid = Buffer (YouTube + Instagram + TikTok, Part 1s and standalo
   - look: "She looked at me, and whispered, you're the only one who can't hear it, aren't you?"
   - END CARD: "What would your intro song be?" + "PART 2 ON YOUTUBE"
 
-## P27 — The Prediction Wall (trend-based: #2027predictions, que.es 2026-12-30: 3,773 videos / 34.7M views, most posted in the last 3 days; window ~Jan 1-7)  [x] approved (Alejandro "Ok" 2027-01-01)
+## P27 — The Prediction Wall (trend-based: #2027predictions, que.es 2026-12-30: 3,773 videos / 34.7M views, most posted in the last 3 days; window ~Jan 1-7)  [x] approved (Alejandro "Ok" 2027-01-01) — UPLOADED 2027-01-02 (28_prediction_wall.mp4, NvMP2QYh_PA), publishes Sun 3 15:00 Windsor + IG/TikTok Buffer 15:00
 - Part 1 (series prediction_wall) · platforms: YouTube + Instagram + TikTok · ~45 s · eerie-wholesome, no gore
 - Title (YouTube): "In my town, your wall predicts your year. Mine was wrong 📜 #shorts"
 - Script (narration, word for word):
