@@ -306,4 +306,4 @@ Buffer scheduled count after 2026-12-30 run: 4 of 10 (2 Wed 15:00 N4 + 2 Thu 15:
 - 2026-12-31: nueva portada covers/every_word_p1.jpg (N2, serie con insignia PART). N2 HLqrWhKOx1s → every_word_p1 APLICADA 09:40. Pendiente: N9 lie_counter cuando se suba por Windsor (Sáb 2); compilación Doomsday (crear portada al renderizar).
 - 2027-01-01 (~10:00): Alejandro aprobó el plan ("Ok"). Calendario nuevo en plan.md: Dom 3 P27, Lun 4 I1, Mar 5 B1, Mié 6 Y2, Jue 7 H1, Vie 8 N9 (solo YouTube), Sáb 9 P3-B, Dom 10 F1, Lun 11 J1.
 - 2027-01-01: nueva portada covers/doomsday_week_compilation.jpg (1280x720, compilación). vRtiOf6EgJ4 → doomsday_week_compilation APLICADA 09:43. Pendiente: N9 lie_counter cuando se suba por Windsor (Sáb 2, para el Dom 3).
-- 2027-01-02: nueva portada covers/prediction_wall_p1.jpg (P27, serie con insignia PART). NvMP2QYh_PA → prediction_wall_p1: ver abajo.
+- 2027-01-02: nueva portada covers/prediction_wall_p1.jpg (P27, serie con insignia PART). NvMP2QYh_PA → prediction_wall_p1 APLICADA 09:41. Pendiente: N9 lie_counter cuando se suba por Windsor (Jue 7, para el Vie 8).
